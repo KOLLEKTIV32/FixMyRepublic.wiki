@@ -249,7 +249,7 @@ P steht für den Wert einer Sache oder die Valenz* eines Objekts im Lebensraum e
 Die Messung von P+ und P- anhand von Vernunftskriterien (siehe Abb. 3) dient der mög­lichst genauen Messung und Optimierung einer Diskussion hinsichtlich Informations­qualität, Vernunft und Gemeinwohl. Unser Modell beinhaltet 7 P-Vernunftskriterien, verbunden mit Fragen und Abwägeprozessen, die der Mensch für gemeinwohlorientiertes Entscheiden, vernüftiges Handeln und nachhaltiges Prob­lem­lösen braucht:
 
 _Abbildung 3. Fragen zum iP7-Modell mit 2 Dimensionen des Gemein­wohls P+ und P- und 7+i Kriterien für Vernunft._
-![Fragen zum iP7-Modell by Janonymous](http://www.bilder-hochladen.net/i/m0ha-4-9be5.jpeg)
+![Modell zur Messung von Vernunft & Gemeinwohl by Janonymous](http://www.bilder-hochladen.net/files/m0ha-4-9be5.jpeg)
 
 Diese 7+1 ganzheitlichen P-Vernunftskriterien werden auf extra P-Skalen (u.a. mit seman­tischen Differenzialen von -5 bis +5 beantwortet und sind in unserem Modell wiederum zwei gegensätzlichen (latenten) Valenz- oder Gemeinwohldimensionen P+ und P- zugeordnet, die im positiven und im negativen das Allgemeinbefinden oder Gemeinwohl einer Person oder Gemeinschaft bzw. den Wert von Objekten auf einer inneren Leinwand widerspiegeln. P+ und P- können nach der Feldtheorie mit mehr oder weniger starker (An-) Spannung und positiven oder negativen Gefühlen einhergehen.
 
