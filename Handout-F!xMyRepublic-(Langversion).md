@@ -146,7 +146,7 @@ Gemäß unserer Annahme kollektiven Intelligenz lässt sich die Unter­scheidung
 Wir integrieren in F!xMyRepublic sowohl den aktuellen Republik-Standard als auch das Systemische Konsensieren und erweitern beide um mehr bottom-up und die Messung von Vernunft und Gemeinwohl.
 
 _Abb. 2. Eisberg-Model zur Erweiterung des Republik-Standards_
-![Grafik zum Eisberg-Modell cc by Janonymous & Bestenfalls](http://www.bilder-hochladen.net/i/m0ha-6-0ff0.jpg)
+![Abb. 1: Grafik Eisberg-Modell cc by janonymous & bestenfalls](http://www.bilder-hochladen.net/files/big/m0ha-6-0ff0.jpg)
 _cc by Janonymous & Bestenfalls_
 
 Bei F!xMyRepublic gibt es mit dem Upgrade der Konsensarten 3*2(a/b) Intensitäts- und Komplexitätsstufen von Willensbildungsprozessen von top-down nach bottom-up:
