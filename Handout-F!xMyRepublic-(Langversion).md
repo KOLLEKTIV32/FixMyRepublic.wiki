@@ -31,21 +31,21 @@ Die Begrifflichkeit des Republik-Standards (IST) ergibt sich bei F!xMyRepublic (
 
 Das Mehrheitsprinzip sowie Diskussionen und Abstimungen anhand quaitätsunspezi­fischem Schwarz-Weiss steht als Grundlage für pluralistische, partizipative oder basis­demo­kra­tische Kon­sensprozesse in der Zivilgesellschaft und der wissenschaft­lichen Community seit längerem stark in der Kritik. In Bezug auf die Probleme mit und durch quali­täts­unspezifische/n Mehrheitsent­scheide/n lassen sich folgende kritische Kern­thesen aus der Literatur (z.B. Schrotta & Visotschnig 2008, Schrotta 2011 , Wehnert 2007, Asch 1951) zusammenfassen:
 
-    aktuelle Mehrheitsentscheide erzeugen falsche Dilemmata, haben niedrigestes Informations-/Messniveau, wirken polarisierend und desintegrierend,
+* aktuelle Mehrheitsentscheide erzeugen falsche Dilemmata, haben niedrigestes Informations-/Messniveau, wirken polarisierend und desintegrierend,
 
-    aktuelle Mehrheitsentscheide erzeugen Win-Lose und Lose-Lose-Szenarien (Räuber-Beute-System), künstliche Konflikte und Kampflogik,
+* aktuelle Mehrheitsentscheide erzeugen Win-Lose und Lose-Lose-Szenarien (Räuber-Beute-System), künstliche Konflikte und Kampflogik,
 
-    beruhen auf Entweder-Oder-Logik, d.h. es kann nur eine Wahrheit geben, wider­spricht Pluralismus, Entweder-oder-Logik läuft Fähigkeit zur Integration und Synthese (WinWin) entgegen
+* beruhen auf Entweder-Oder-Logik, d.h. es kann nur eine Wahrheit geben, wider­spricht Pluralismus, Entweder-oder-Logik läuft Fähigkeit zur Integration und Synthese (WinWin) entgegen
 
-    Mehrheitsentscheide messen nicht den wahren Widerstand oder die Qualität einer Lösung. Qualitätsunspezifische Mehrheitsentscheide messen nicht transparent Wille, Passung, Bedarf oder die Eignung einer Person, sondern wie gut die Manipulation (von oben) funktioniert hat. Problem: Fehlen innerer Leinwand für Bedarf, Ziele, Werte & deren Pervertierung.
+* Mehrheitsentscheide messen nicht den wahren Widerstand oder die Qualität einer Lösung. Qualitätsunspezifische Mehrheitsentscheide messen nicht transparent Wille, Passung, Bedarf oder die Eignung einer Person, sondern wie gut die Manipulation (von oben) funktioniert hat. Problem: Fehlen innerer Leinwand für Bedarf, Ziele, Werte & deren Pervertierung.
 
-    Zustandekommen qualitätsunspezifischer Mehrheiten ist mehr von Konformitäts­zwängen, Vorurteilen, Zufällen und sachfremden Motiven geprägt als von Vernunft und Gemeinwohl. Mehrheiten bestimmen, ohne damit Vernunft und Gemeinwohl zu messen, ist wie ein Wesen ohne Kopf, das weder Glück noch Schmerz empfindet (vgl. auch Frosch im Wasserglas).
+* Zustandekommen qualitätsunspezifischer Mehrheiten ist mehr von Konformitäts­zwängen, Vorurteilen, Zufällen und sachfremden Motiven geprägt als von Vernunft und Gemeinwohl. Mehrheiten bestimmen, ohne damit Vernunft und Gemeinwohl zu messen, ist wie ein Wesen ohne Kopf, das weder Glück noch Schmerz empfindet (vgl. auch Frosch im Wasserglas).
 
-    Mehrheitsentscheide bieten keinen Echtzeitschutz vor Desinformation und Werteverfall und es gibt durch mangelhafte Feedbackfunktionen im aktuellen Republik-Standard keine Rechenschaftsmittel für Grundwerte- und Gemeinwohl­orien­tierung sowie selbstgesteuertes Lernen.
+* Mehrheitsentscheide bieten keinen Echtzeitschutz vor Desinformation und Werteverfall und es gibt durch mangelhafte Feedbackfunktionen im aktuellen Republik-Standard keine Rechenschaftsmittel für Grundwerte- und Gemeinwohl­orien­tierung sowie selbstgesteuertes Lernen.
 
-    Mehrheitsentsche­ide bieten ab mehr als zwei Vergleichsalternativen keinen widerspruchs­freien und fairen Vergleich von Ideen und keinen Minderheitensschutz. Entweder-oder Mehrheitsentscheide sind nicht geeignet, um freie, pluralistische, vernunft- und gemeinwohlsorientierte Konsens- und freie Willensbildungsprozesse von unten abzubilden.
+* Mehrheitsentsche­ide bieten ab mehr als zwei Vergleichsalternativen keinen widerspruchs­freien und fairen Vergleich von Ideen und keinen Minderheitensschutz. Entweder-oder Mehrheitsentscheide sind nicht geeignet, um freie, pluralistische, vernunft- und gemeinwohlsorientierte Konsens- und freie Willensbildungsprozesse von unten abzubilden.
 
-    Politikverdrossenheit kann auch daher kommen, dass Meinungsfreiheit, Chancen­gleich­heit der Ideen, Gerechtigkeit, Gemeinwohlorientierung und Bürger­nähe mit dem aktuellen Republik-Standard nicht umfassend realisierbar sind, Qualität nicht belohnt wird und kein Echtzeitschutz vor der Pervertierung zentraler, persönlicher Werte besteht.
+* Politikverdrossenheit kann auch daher kommen, dass Meinungsfreiheit, Chancen­gleich­heit der Ideen, Gerechtigkeit, Gemeinwohlorientierung und Bürger­nähe mit dem aktuellen Republik-Standard nicht umfassend realisierbar sind, Qualität nicht belohnt wird und kein Echtzeitschutz vor der Pervertierung zentraler, persönlicher Werte besteht.
 
 Zur Verbesserung des Republik-Standards hin zu mehr Demokratie und transparenter, basisdemokratischer Selbstorganiation (SOLL) bedarf es daher...
 
@@ -74,20 +74,9 @@ Beim Systemischen Konsensieren werden 3. zunehmend vertiefende, Verfahrensarten 
 
 Beim Schnellkonsensieren wird ein Antrag eingebracht und statt nach Zustimmung, nach Einwänden oder Veto gefragt. Wenn keine Einwände bestehen, gilt die Lösung als konsensiert. Wenn es Einwände gibt, werden diese erfragt und dann via Auswahl­konsensieren mittels offener W-Frage alternative Lösungen gesammelt, diese mit Wider­ständen von 0 bis 10 bewertet und anhand der Gruppenwiderstände in eine Rangfolge gebracht. Beim vertieften Konsensieren kommt hinzu, dass Wiederholungen eingeplant sind, explizit Nulllösung sowie Pros und Contras gesammelt werden und, beim zweiten Durch­lauf des Verfahrens, Widerstandsanalysen zur Vorschlagsoptimierung gemacht werden.
 
-_Abbildung 2. Arten der Ursprungsform des Systemischen Konsensierens._
+Der Begriff Nulllösung steht für die Nichtlösung „Alles bleibt, wie es ist“ oder „Es ändert sich nichts“. Durch den expliziten Einbezug der Nulllösung kann der Widerstand zu den Lösungen im Vergleich zum IST-Zustand betrachtet werden. Man kann z.B. mit Hilfe eines Rangfolge-Bruchdiagramms die Nulllösung mit den Gruppenwiderständen der anderen Lösungen vergleichen. Dabei liegen alle Lösungen, die schlechter sind als die Nulllösung, unter der Zumutbarkeitsgrenze einer Gruppe. Damit kann man beim Systemischen Konsensieren absichern, dass man sich mit Blick auf die allgemeine Zufriedenheit nicht verschlechtert.
 
-Der Begriff Nulllösung steht für die Nichtlösung „Alles bleibt, wie es ist“ oder „Es ändert sich nichts“. Durch den expliziten Einbezug der Nulllösung kann der Widerstand zu den Lösungen im Vergleich zum IST-Zustand betrachtet werden.
-
-_Abbildung 3. Beispiel für ein Rangfolge-Bruchdiagramm mit Nulllösung als Zumutbar­keits­grenze._
-
-_Quelle: Institut für Systemisches Konsensieren http://isykonsens.a-bis.de/_
-
-Man kann mit Hilfe eines Rangfolge-Bruchdiagramms (siehe Abb. 3) die Nulllösung mit den Gruppenwiderständen der anderen Lösungen vergleichen. Dabei liegen alle Lösungen, die schlechter sind als die Nulllösung, unter der Zumutbarkeitsgrenze einer Gruppe. Damit kann man beim Systemischen Konsensieren absichern, dass man sich mit Blick auf die allgemeine Zufriedenheit nicht verschlechtert.
-
-Dem [Schnell- und Auswahlkonsensieren](http://isykonsens.a-bis.de/sk-kurz-erklaert/) liegt ein 2 Phasen- bzw. ein 4-Stationenkonzept im Sinne einer Infophase mit 1. Fragestellung und 2. Vorschlagssammlung und einer Diskussionsphase mit 3. Bewertung und 4. Meinungsbild zugrunde. Dem vertieften Konsensieren haben die Entwickler des Ursprungs-SK's ein 10-stufiges Stationenkonzept zugrunde gelegt. Die letzten 3 Stufen davon beinhalten einen erneuten Durchlauf des Verfahrens, der theroetisch beliebig wiederholt werden kann. Das Stationenkonzept des vertieften Konsensierens in seiner urprünglichen Fassung ist in Abbildung 4 dargestellt.
-
-_Abbildung 4. Stationenkonzept des vertieften Systemischen Konsensierens._
-_Quelle: Institut für Systemisches Konsensieren http://isykonsens.a-bis.de/_
+Dem [Schnell- und Auswahlkonsensieren](http://isykonsens.a-bis.de/sk-kurz-erklaert/) liegt ein 2 Phasen- bzw. ein 4-Stationenkonzept im Sinne einer Infophase mit 1. Fragestellung und 2. Vorschlagssammlung und einer Diskussionsphase mit 3. Bewertung und 4. Meinungsbild zugrunde. Dem vertieften Konsensieren haben die Entwickler des Ursprungs-SK's ein 10-stufiges Stationenkonzept zugrunde gelegt. Die letzten 3 Stufen davon beinhalten einen erneuten Durchlauf des Verfahrens, der theroetisch beliebig wiederholt werden kann (Schrotta 2011). 
 
 Das Systemische Konsensieren hat bezüglich einer intelligenten Selbstorganisation und selbstgesteuertem Lernen von Vernunft und Gemeinwohl an verschie­denen Stellen Verbesserungsbedarf.
 
@@ -158,7 +147,8 @@ Gemäß unserer Annahme kollektiven Intelligenz lässt sich die Unter­scheidung
 
 Wir integrieren in F!xMyRepublic sowohl den aktuellen Republik-Standard als auch das Systemische Konsensieren und erweitern beide um mehr bottom-up und die Messung von Vernunft und Gemeinwohl.
 
-_Abb. 5. Eisberg-Model zur Erweiterung des Republik-Standards_
+_Abb. 2. Eisberg-Model zur Erweiterung des Republik-Standards_
+![Grafik zum Eisberg-Modell cc by Janonymous & Bestenfalls](http://www.bilder-hochladen.net/i/m0ha-6-0ff0.jpg)
 
 Bei F!xMyRepublic gibt es mit dem Upgrade der Konsensarten 3*2(a/b) Intensitäts- und Komplexitätsstufen von Willensbildungsprozessen von top-down nach bottom-up:
 
@@ -209,7 +199,7 @@ Zudem ist auch der Übergang von einfacheren zu zunehmend intensiveren bottom-up
 
 In der Informationsphase wird die Fragestellung formuliert, entweder in Form einer geschlossenen oder Entweder-Oder Frage (Schnellkonsensieren 1 und 2) oder in Form einer (Auswahlkonsensieren, vertieftes Konsensieren) bzw. mehreren offenen W-Frage(n) (KonsensCafé). Gleichzeitig oder nacheinander werden in der Informationsphase in unterschiedlichem Maße Lösungsalternativen nebst Hintergrundwissen präsentiert und gesammelt (Brainstorming) und beim vertieften Konsensieren Widerstände analysiert. Ein zentrales Merkmal der Infophase ist, dass besonderer Wert auf eine möglichst wertfreie Beschäftigung mit der Intention des Senders und dem Verständnis des Empfängers gelegt wird. Dabei geht es seitens des Empfängers vor allem darum, via aktivem Zuhören (Verständnisfragen, Formulierung in eigenen Worten) die Intention oder Gründe für den Widerstand des Senders zu verstehen und herauszufinden, inwiefern man diese richtig bzw. umfassend verstanden hat und ob ggf. weiterer Informations- und Optimierungsbedarf in Richtung Verständnis und passgenauer, prägnanterer oder progressiverer Formulierung, Gestaltung etc. besteht. Problemlösungen, Pros und Cons und Formulierungs­vorschläge, die als unpassend, falsch oder pervertiert wahrgenommen werden, können in der Info­phase mittels aktivem Zuhören vorerst (nach außen wertfrei) idenfiziert und im nächsten Schritt in der Diskussionsphase eines Items mitgeteilt und diskutiert werden. Zuletzt wird beim P-Auswahlkonsensieren und vertieften P-Konsensieren in der Infophase die Informationsqualität abgefragt. Liegt diese unter Null, wird die Infophase item- oder personenbezogen in Richtung bottom-up vertieft.
 
-II. Diskussionsphase
+**II. Diskussionsphase**
 * Vorschläge und Argumente nach Ähnlichkeit sortieren und gruppieren
 * Diskussion: Vorschläge bewerten und optimieren
 * Diskussion': Argumente bewerten und optimieren
@@ -248,10 +238,10 @@ F!xMyRepublic ist ein flexibles, ganzheitliches Diskussions- und Bewertungssyste
 
 P steht für den Wert einer Sache oder die Valenz* eines Objekts im Lebensraum eines Menschen oder auf der virtuellen Leinwand einer Gemeinschaft und ist Ergebnis gewissenhafter, d.h. lösungsorientierter und qualitätsbezogener Abwäge-, Entscheidungs- und Handlungsprozesse. *Valenzen = P's (also P+ und P-) setzen sich in der Feldtheorie nach Lewin (1951) zusammen aus einer bestimmten Bedürfnisspannung in der Person und der Attraktivität einer bestimmten Region (auf einer virtuellen inneren Leinwand) und entsprechen dem Ausmaß der Anziehung (P+) und Abstoßung (P-) von Objekten im Lebensraum.
 
-Die Messung von P+ und P- anhand von Vernunftskriterien (siehe Abb. 6) dient der mög­lichst genauen Messung und Optimierung einer Diskussion hinsichtlich Informations­qualität, Vernunft und Gemeinwohl. Unser Modell beinhaltet 7 P-Vernunftskriterien, die der Mensch gemeinwohlorientiertes Entscheiden, vernüftiges Handeln und nachhaltiges Prob­lem­lösen braucht und zwar Prägnanz/Präzision, Progressivität, Priorität, Passung, Power, Potential und Pervertierung.
+Die Messung von P+ und P- anhand von Vernunftskriterien (siehe Abb. 3) dient der mög­lichst genauen Messung und Optimierung einer Diskussion hinsichtlich Informations­qualität, Vernunft und Gemeinwohl. Unser Modell beinhaltet 7 P-Vernunftskriterien, verbunden mit Fragen und Abwägeprozessen, die der Mensch für gemeinwohlorientiertes Entscheiden, vernüftiges Handeln und nachhaltiges Prob­lem­lösen braucht:
 
-_Abbildung 6. iP7-Modell zur Messung von G. anhand von 2 Dimensionen des Gemein­wohls P+ und P- und 7+i Kriterien für Vernunft._
-
+_Abbildung 3. Fragen zum iP7-Modell mit 2 Dimensionen des Gemein­wohls P+ und P- und 7+i Kriterien für Vernunft._
+![Fragen zum iP7-Modell by Janonymous](http://www.bilder-hochladen.net/i/m0ha-4-9be5.jpeg)
 
 
 Diese 7+1 ganzheitlichen P-Vernunftskriterien werden auf extra P-Skalen (u.a. mit seman­tischen Differenzialen von -5 bis +5 beantwortet und sind in unserem Modell wiederum zwei gegensätzlichen (latenten) Valenz- oder Gemeinwohldimensionen P+ und P- zugeordnet, die im positiven und im negativen das Allgemeinbefinden oder Gemeinwohl einer Person oder Gemeinschaft bzw. den Wert von Objekten auf einer inneren Leinwand widerspiegeln. P+ und P- können nach der Feldtheorie mit mehr oder weniger starker (An-) Spannung und positiven oder negativen Gefühlen einhergehen.
@@ -262,9 +252,10 @@ Zur transparenten Abbildung des Diskussionsverlaufs sind den P-Kriterien zudem u
 
 Das Modell für Vernunft und Gemeinwohl in F!xMyRepublic besagt, dass es für nach­haltiges, gemeinwohlorientiertes Entscheiden, insbesondere bei wichtigen Problemen und Fragestellungen, intensiverer Diskussion und Konsensfindung bedarf, die sich auf verschie­dene Vernunftskriterien, wie z.B. Wichtigkeit (P3a), Genauigkeit (P1), Passung (P3), Progressivität (P2) und Potential (P6) beziehen. Dabei messen wir mit F!xMy­Republic nicht nur Widerstände, sondern konkrete Qualitäten des psychologischen Feldes bzw. des Lebensraums (Lewin 1951) einer Person oder einer Grppe. Die (Veränderungs-) Motivation oder Prioritäten messen wir z.B. als zwei einander entgegengesetzte Kräfte: Dem Ausmaß der Abstoßung von einem unangenehen IST-Zustand und dem Ausmaß der Anziehung hin zu einem angestrebten, angenehmeren SOLL-Zustand.
 
-_Abbildung 7. iP7-Modell für Gemeinwohl (G.) anhand 7+i Vernunftskriterien und 2 Dimensionen des Gemeinwohls P+ und P-, inklusive einer Glücksformel._
+_Abbildung 4. iP7-Modell für Gemeinwohl (G.) anhand 7+i Vernunftskriterien und 2 Dimensionen des Gemeinwohls P+ und P-, inklusive einer Glücksformel._
+![iP7-Modell](http://www.bilder-hochladen.net/files/big/m0ha-8-55b3.jpeg)
 
-Das iP7-Modell für F!xMyRepublic (vgl. Abb. 7) enthält auch eine Glücksformel. Unter Implikation der Arithmetik von Strukturgleichungsmodellen in der Psychologie lautet die dem iP7-Modell zugrunde liegende Glücksfomel vereinfacht:
+Das iP7-Modell für F!xMyRepublic enthält auch eine Glücksformel. Unter Implikation der Arithmetik von Strukturgleichungsmodellen in der Psychologie lautet die dem iP7-Modell zugrunde liegende Glücksfomel vereinfacht:
 
 _„Glück entsteht aus einem Meer der Möglichkeiten (P6) durch Selbstaktualisierung (i) von konkretem (P1) Fortschritt (P2) in selbstrelevanter (P3), selbstähnlicher (P4) Kraft (P6).“_
 
