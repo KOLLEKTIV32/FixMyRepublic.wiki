@@ -162,53 +162,41 @@ _Abb. 5. Eisberg-Model zur Erweiterung des Republik-Standards_
 
 Bei F!xMyRepublic gibt es mit dem Upgrade der Konsensarten 3*2(a/b) Intensitäts- und Komplexitätsstufen von Willensbildungsprozessen von top-down nach bottom-up:
 
-                I.a P-Schnellkonsensieren1 (single top-down short)
+**I.a P-Schnellkonsensieren1 (single top-down short)**
 
-    bei 1 Alternative mit Zustimmungs- oder Einwandsabfrage, 1 Antwortoption, nur „ja, passt“ oder nur „nein, passt nicht“, ohne Nulllösung
+* bei 1 Alternative mit Zustimmungs- oder Einwandsabfrage, 1 Antwortoption, nur „ja, passt“ oder nur „nein, passt nicht“, ohne Nulllösung
+* Schnellkonsensieren1 ohne P-Skala, z.B. Krim-Votum, Republik-Standard
 
-    Schnellkonsensieren1 ohne P-Skala, z.B. Krim-Votum, Republik-Standard
+**I.a'+a'' P-Schnellkonsensieren2 und 3 (top-down extended)**
+* mit Entweder-Oder-Frage bei 1-2 Alternativen mit Zustimmungs- und  Einwandsabfrage und P+/P- Abfrage pro Option, z.B. „ja, passt“ oder  „nein, passt nicht“ oder Rangfolge mit vertikaler P-Ampelskalierung, ggf. Pro/Contra, ohne/mit NL=Null­lösung
+* Schnellkonsensierung2 ohne P-Skala, z.B. +1/-1/unentschieden, Republik-Standard
 
-                I.a'+a'' P-Schnellkonsensieren2 und 3 (top-down extended)
+**I.b-b'' Multiples P-Schnellkonsensieren (Multiple top-down)**
+* z.B. Soziokratie http://www.soziokratie.org = multiple I.a' ohne P-Skala
 
-    mit Entweder-Oder-Frage bei 1-2 Alternativen mit Zustimmungs- und  Einwandsabfrage und P+/P- Abfrage pro Option, z.B. „ja, passt“ oder  „nein, passt nicht“ oder Rangfolge mit vertikaler P-Ampelskalierung, ggf. Pro/Contra, ohne/mit NL=Null­lösung
+**II.a+a' P-Auswahlkonsensieren1 und 2 (single bottom-up short)**
+* ab 2+NL oder mehr als 3 Optionen mit offener W-Frage, horrizontaler P-Ampelskalierung (AK1) bis mehrstufiger/metrischer P-Skala (AK2), ggf. mit Pro/Contra (z.B. Prägnanz, Priorität oder Passung), mit Nulllösung
+* z.B. AK2 = www.konsensieren.eu ohne P-Skalen
 
-    Schnellkonsensierung2 ohne P-Skala, z.B. +1/-1/unentschieden, Republik-Standard
+**III.a+a' Vertieftes P-Konsensieren1 und 2 (single bottom-up medium)**
+* mit min. 2 Wiederholungen, offener W-Frage, horrizontaler P-Ampelskalierung  (VK1.1) bis 6 metrische P-Skalen (VK1.2), Pro/Contra, Nulllösung und Wider­standsanalysen
+* Bsp.: iP7-Upgrade; AK2 www.konsensieren.eu ohne Iteration und P-Skalen
 
-                I.b-b'' Multiples P-Schnellkonsensieren (Multiple top-down)
+**III.a'' Vertieftes P-Konsensieren3 (single bottom-up intensive)**
 
-    z.B. Soziokratie http://www.soziokratie.org = multiple I.a' ohne P-Skala
+* Mit min. 2 Wiederholungen, offener W-Frage, bis 6+i metrische P-Skalen (VK), Messung der Informationsqualität, Pro/Contra, Widerstandsanalysen sowie Konsens­maßstab und (Info-) Qualitätssicherung von Argumenten
+* iP7-Upgrade (ohne Personenwahl-Parameter zur Power)
 
-                II.a+a' P-Auswahlkonsensieren1 und 2 (single bottom-up short)
-
-    ab 2+NL oder mehr als 3 Optionen mit offener W-Frage, horrizontaler P-Ampelskalierung (AK1) bis mehrstufiger/metrischer P-Skala (AK2), ggf. mit Pro/Contra (z.B. Prägnanz, Priorität oder Passung), mit Nulllösung
-
-    z.B. AK2 = www.konsensieren.eu ohne P-Skalen
-
-                III.a+a' Vertieftes P-Konsensieren1 und 2 (single bottom-up medium)
-
-    mit min. 2 Wiederholungen, offener W-Frage, horrizontaler P-Ampelskalierung  (VK1.1) bis 6 metrische P-Skalen (VK1.2), Pro/Contra, Nulllösung und Wider­standsanalysen
-
-    Bsp.: iP7-Upgrade; AK2 www.konsensieren.eu ohne Iteration und P-Skalen
-
-                III.a'' Vertieftes P-Konsensieren3 (single bottom-up intensive)
-
-    Mit min. 2 Wiederholungen, offener W-Frage, bis 6+i metrische P-Skalen (VK), Messung der Informationsqualität, Pro/Contra, Widerstandsanalysen sowie Konsens­maßstab und (Info-) Qualitätssicherung von Argumenten
-
-    iP7-Upgrade (ohne Personenwahl-Parameter zur Power)
-
-                II.b - III.b'' P-KonsensCafé (multiple bottom-up short, medium, intensive)
-
-    fast vollständiges iP7-Upgrade für multiple transparente Konsensierungen zu Teilproblemen oder Textabschnitten, z.B. für IST, SOLL, Was tun? Und Barrieren?
-
-    als Grundlage zur intelligenten, basisdemokratischen Selbstorganisation von Ind­ivi­duen und Gruppen, zur max. bottom-up Realisierung von TOTE-Einheit und Selbst­steuerung
-
-    für bottom-up-Konsensierungen von Programmen und Texten, z.B. Presse, Ver­eins­statuten, Grassroots-Bewegungscodex, basisdemokratische Manifeste, Verfas­sungen, Gesetze, Mediation, Rechtsprechung etc. etc.
+**II.b - III.b'' P-KonsensCafé (multiple bottom-up short, medium, intensive)**
+* fast vollständiges iP7-Upgrade für multiple transparente Konsensierungen zu Teilproblemen oder Textabschnitten, z.B. für IST, SOLL, Was tun? Und Barrieren?
+* als Grundlage zur intelligenten, basisdemokratischen Selbstorganisation von Ind­ivi­duen und Gruppen, zur max. bottom-up Realisierung von TOTE-Einheit und Selbst­steuerung
+* für bottom-up-Konsensierungen von Programmen und Texten, z.B. Presse, Ver­eins­statuten, Grassroots-Bewegungscodex, basisdemokratische Manifeste, Verfas­sungen, Gesetze, Mediation, Rechtsprechung etc. etc.
 
 In der praktischen Umsetzung der intensiveren bottom-up-Verfahren fließen auch top-down-Verfahren mit ein, bspw. wenn in einer Optimierungsrunde eines Wortes oder Manifestabschnitts vorerst nur eine Alternative zur Änderung ansteht. Die Grundlagen der TOTE-Einheit können dabei mehr oder weniger bottom-up und top-down ermittelt oder realisiert werden. Schnellkonsensierungen finden also auch innerhalb der genannten bottom-up-Verfahren statt, sobald z.B. nur ein Optimierungsvorschlag zu einer Frage­stellung, Lösung oder sonstiger Argumentation konkret im Raum steht.
 
 Zudem ist auch der Übergang von einfacheren zu zunehmend intensiveren bottom-up-Verfahren bei F!xMyRepublic präzise geregelt. Vom weniger intensiven Auswahlkon­sensieren kommt man zum vertieften Konsensieren bzw. erneuten Vorschlags- und Optimierungsrunden, wenn im Fall eines „One-Winner-Problems“ beim ersten Konsen­sierungs­durchgang mehr als zwei Alternativen gleich auf sind, und/oder wenn ein vorher festgelegter Konsens- bzw. Qualitätsmaßstab (z.B. 75% Passung mit SOLL) beim ersten Durchgang nicht erreicht wurde. Mit höherer Komplexität des Problems und dessen Zerlegung in mehrere parallele Teilfragestellungen bzw. Konsensierungen, z.B. zu: Was stört (IST)? - Welche Ziele (SOLL)? - Was tun?, kommt das Konsens-Café in Form von multiplen bottom-up und Top-Down-Konsensierungen ins Spiel.
 
-Phasenkonzept
+### Phasen-/Stationenkonzept
 
 Ähnlich wie es in 2 der ursprünglichen Arten des Systemischen Konsensierens der Fall ist, legen wir allen Verfahren unabhängig von der Intensität ein Zwei-Phasenkonzept zugrunde, das zudem iteriert und verschachtelt eine Art fraktale Struktur anneh­men kann. Dies besteht jeweils aus einer Informationsphase und einer Diskussionsphase mit mehreren Stationen.
 
@@ -241,3 +229,47 @@ P steht für den Wert einer Sache oder die Valenz* eines Objekts im Lebensraum e
 Die Messung von P+ und P- anhand von Vernunftskriterien (siehe Abb. 6) dient der mög­lichst genauen Messung und Optimierung einer Diskussion hinsichtlich Informations­qualität, Vernunft und Gemeinwohl. Unser Modell beinhaltet 7 P-Vernunftskriterien, die der Mensch gemeinwohlorientiertes Entscheiden, vernüftiges Handeln und nachhaltiges Prob­lem­lösen braucht und zwar Prägnanz/Präzision, Progressivität, Priorität, Passung, Power, Potential und Pervertierung.
 
 _Abbildung 6. iP7-Modell zur Messung von G. anhand von 2 Dimensionen des Gemein­wohls P+ und P- und 7+i Kriterien für Vernunft._
+
+
+
+Diese 7+1 ganzheitlichen P-Vernunftskriterien werden auf extra P-Skalen (u.a. mit seman­tischen Differenzialen von -5 bis +5 beantwortet und sind in unserem Modell wiederum zwei gegensätzlichen (latenten) Valenz- oder Gemeinwohldimensionen P+ und P- zugeordnet, die im positiven und im negativen das Allgemeinbefinden oder Gemeinwohl einer Person oder Gemeinschaft bzw. den Wert von Objekten auf einer inneren Leinwand widerspiegeln. P+ und P- können nach der Feldtheorie mit mehr oder weniger starker (An-) Spannung und positiven oder negativen Gefühlen einhergehen.
+
+Die zugehörige, empirisch-fundierte Definition von echter Demokratie lautet: „In einer echten Demokratie strebt der Mensch gleichberechtigt, frei und solidarisch danach, Schmerz (P-) zu vermeiden und Glück (P+) zu vermehren.“ F!xMyRepublic enthält dafür 6 Vernunftskriterien zur Erfassung und Optimierung der Qualität von Ideen, die wiederum 2 übergreifenden Dimensionen des Gemeinwohls P+ und P- zugeordnet sind (siehe Abb. 7).
+
+Zur transparenten Abbildung des Diskussionsverlaufs sind den P-Kriterien zudem unter­schied­liche Farben zugeordnet, sodass sowohl die mögliche Komplexität als auch der Verlauf der Optimierung von Argumenten übersichtlich dargestellt werden können.
+
+Das Modell für Vernunft und Gemeinwohl in F!xMyRepublic besagt, dass es für nach­haltiges, gemeinwohlorientiertes Entscheiden, insbesondere bei wichtigen Problemen und Fragestellungen, intensiverer Diskussion und Konsensfindung bedarf, die sich auf verschie­dene Vernunftskriterien, wie z.B. Wichtigkeit (P3a), Genauigkeit (P1), Passung (P3), Progressivität (P2) und Potential (P6) beziehen. Dabei messen wir mit F!xMy­Republic nicht nur Widerstände, sondern konkrete Qualitäten des psychologischen Feldes bzw. des Lebensraums (Lewin 1951) einer Person oder einer Grppe. Die (Veränderungs-) Motivation oder Prioritäten messen wir z.B. als zwei einander entgegengesetzte Kräfte: Dem Ausmaß der Abstoßung von einem unangenehen IST-Zustand und dem Ausmaß der Anziehung hin zu einem angestrebten, angenehmeren SOLL-Zustand.
+
+_Abbildung 7. iP7-Modell für Gemeinwohl (G.) anhand 7+i Vernunftskriterien und 2 Dimensionen des Gemeinwohls P+ und P-, inklusive einer Glücksformel._
+
+Das iP7-Modell für F!xMyRepublic (vgl. Abb. 7) enthält auch eine Glücksformel. Unter Implikation der Arithmetik von Strukturgleichungsmodellen in der Psychologie lautet die dem iP7-Modell zugrunde liegende Glücksfomel vereinfacht:
+
+„Glück entsteht aus einem Meer der Möglichkeiten (P6) durch Selbstaktualisierung (i) von konkretem (P1) Fortschritt (P2) in selbstrelevanter (P3), selbstähnlicher (P4) Kraft (P6).“
+
+        Referenzen
+
+Astington, J.W. (2000). Wie Kinder das Denken entdecken. München, Basel: Reinhardt.
+
+Asch, S. E. (1951). Effects of group pressure upon the modification and distortion of judgement. In H. Guetzkow (ed.) Groups, leadership and men. Pittsburgh, PA: Carnegie Press.
+
+Dörner, D. 1999. Bauplan für eine Seele. 2. Auflage, Rowohlt Taschenbuch Verlag.
+
+Lewin 1951. Feldtheorie in den Sozialwissenschaften. In: Carl-Friedrich Graumann 1982 (Hrsg.). Feldtheorie. Band 4. Verlag Hans Huber Bern.
+
+Kuhl, J. & Quirin, M. (2011). Seven Steps Toward Freedom and Two Ways to Lose It: Overcoming Limitations of Intentionality Through Self-Confrontational Coping with Stress. In: Social Psychology, 42(1):74-84. online frei verfügbar unter:
+
+https://www.researchgate.net/publication/251707553_Seven_Steps_Toward_Freedom_and_Two_Ways_to_Lose_It_Overcoming_Limitations_of_Intentionality_Through_Self-Confrontational_Coping_with_Stress
+
+Miller, G. A./Galanter, E./Pribram, K. A. (1960) Plans and the structure of behavior, Holt, Rhinehart, & Winston. New York.
+
+Piaget, J. (1992). Biologie und Erkenntnis. Über die Beziehungen zwischen organischen Regulationen und kognitiven Prozessen, Frankfurt am Main 1992, 8-11.
+
+Schrotta, P. & Visotschnig (2009): Systemisches Konsensieren: Der Schlüssel zum gemeinsamen Erfolg, DANKE-Verlag.
+
+Schrotta (2011): Wie wir klüger entscheiden: einfach - schnell - konfliktlösend, Styria Print.
+
+Stöcker, H. (2000). Taschenbuch der Physik. 4. Auflage, Verlag Harri Deutsch, Frankfurt am Main.
+
+Tschacher, W. (1997). Prozessgestalten. Göttingen: Hogrefe.
+
+Wehner, B. (2007). Abschied von der Macht der Mehrheit? Online-Ressource: www.reformforum-neopolis.de/files/abschied_von_der_macht_der_mehrheit.pdf
