@@ -4,7 +4,7 @@
 
 **F!xMyRepublic** soll den aktuellen Republik-Standard um neue partizipative Konsensverfahren erweitern und die Qualität von Information, Diskussion und Entscheidungen verbessern. Dafür erweitern wir die Methode des Systemischen Konsensierens, die ihrerseits eine Erweiterung des Republik-Standards ist (siehe Abb.1). Mit zunehmend intensiven bottom-up Konsensverfahren nimmt dabei auch die Anzahl der kollektiven, geistigen Umdrehungen vor einer Entscheidung zu.
 
-![Abb. 1: Grafik Eisberg-Modell cc by janonymous & bestenfalls](http://www.bilder-hochladen.net/i/m0ha-1-fe9f.jpg)
+![Abb. 1: Grafik Eisberg-Modell cc by janonymous & bestenfalls](http://www.bilder-hochladen.net/files/big/m0ha-5-8bc0.jpg)
 
 **F!xMyRepublic** bildet dabei genau die sensible Phase einer freien Meinungs- und Willensbildung ab, die beim aktuellen Republik-Standard intransparent "im Dunkeln" abläuft (s. Abb. 1 Eisbergteil unter Wasser). 
 
