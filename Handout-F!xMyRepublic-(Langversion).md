@@ -192,22 +192,29 @@ In der praktischen Umsetzung der intensiveren bottom-up-Verfahren fließen jedoc
 Ähnlich wie beim Schnell- und Auswahlkonsensieren, legen wir allen Verfahren und Diskussionsgegenständen (Items) unabhängig von der Intensität ein Zwei-Phasenkonzept zugrunde, das zudem iteriert und verschachtelt eine Art fraktale Struktur anneh­men kann. Dies besteht aus einer Informationsphase und einer Diskussionsphase mit jeweils 2 bis 3 Stationen, die mit zunehmender Tiefe des Konsensverfahrens zunehmen, intensiver und umfangreicher werden:
 
 **I. Info-Phase**
-* Topic: Frage(n) stellen a-z (Item 1a-z)
-* + Brainstorming: a-z Vorschläge sammeln (Items 2a-z) 
-* o. Brainstorming': Vorschläge und Hintergrundinfos sammeln (Items 2+3 a-z)
-* o. Brainstorming'': Vorschläge, Hintergrundinfos, Stimmungsbilder und Begründungen aus vorauslaufenden Durchgängen sammeln und analysieren (bzgl. Items 1-3 a-z)
-* ggf. Kontrolle: Verständnis und Informationsqualität erfragen
+* Topic: Frage(n) formulieren a-z (Item 1a-z)
+* Brainstorming: 1-3 Vorschläge machen oder offen sammeln (Items 2a-z) 
+* o. Brainstorming': offen Vorschläge und Hintergrundinfos sammeln (Items 2+3 a-z)
+* u./o. Brainstorming'': offen Vorschläge, Hintergrundinfos, Stimmungsbilder und Begründungen aus vorauslaufenden Durchgängen sammeln (bzgl. Items 1-3 a-z)
+* ggf. Test: Verständnis und Informationsqualität erfragen
 
-In der Informationsphase wird die Fragestellung formuliert, entweder in Form einer geschlossenen oder Entweder-Oder Frage (Schnellkonsensieren 1 und 2) oder in Form einer (Auswahlkonsensieren, vertieftes Konsensieren) bzw. mehreren offenen W-Frage(n) (KonsensCafé). Gleichzeitig oder nacheinander werden in der Informationsphase in unterschiedlichem Maße Lösungsalternativen nebst Hintergrundwissen präsentiert und gesammelt (Brainstorming) und beim vertieften Konsensieren Widerstände analysiert. Ein zentrales Merkmal der Infophase ist, dass besonderer Wert auf eine möglichst wertfreie Beschäftigung mit der Intention des Senders und dem Verständnis des Empfängers gelegt wird. Dabei geht es seitens des Empfängers vor allem darum, via aktivem Zuhören (Verständnisfragen, Formulierung in eigenen Worten) die Intention oder Gründe für den Widerstand des Senders zu verstehen und herauszufinden, inwiefern man diese richtig bzw. umfassend verstanden hat und ob ggf. weiterer Informations- und Optimierungsbedarf in Richtung Verständnis und passgenauer, prägnanterer oder progressiverer Formulierung, Gestaltung etc. besteht. Problemlösungen, Pros und Cons und Formulierungs­vorschläge, die als unpassend, falsch oder pervertiert wahrgenommen werden, können in der Info­phase mittels aktivem Zuhören vorerst (nach außen wertfrei) idenfiziert und im nächsten Schritt in der Diskussionsphase eines Items mitgeteilt und diskutiert werden. Zuletzt wird beim P-Auswahlkonsensieren und vertieften P-Konsensieren in der Infophase die Informationsqualität abgefragt. Liegt diese unter Null, wird die Infophase item- oder personenbezogen in Richtung bottom-up vertieft.
+In der Informationsphase wird die Fragestellung formuliert, entweder in Form einer geschlossenen oder Entweder-Oder Frage (Schnellkonsensieren 1 und 2) oder in Form einer (Auswahlkonsensieren, vertieftes Konsensieren) bzw. mehreren offenen W-Frage(n) (KonsensCafé). Gleichzeitig oder nacheinander werden in der Informationsphase in unterschiedlichem Maße Lösungsalternativen nebst Hintergrundwissen präsentiert und gesammelt (Brainstorming) und beim vertieften Konsensieren vorhandene Stimmungsbilder und Widerstände analysiert.
+
+Ein zentrales Merkmal der Infophase ist, dass besonderer Wert auf eine möglichst wertfreie Beschäftigung mit der Intention des Senders und dem Verständnis des Empfängers gelegt wird. Dabei geht es seitens des Empfängers vor allem darum, via aktivem Zuhören (Verständnisfragen, Formulierung in eigenen Worten) die Intention oder Gründe für den Widerstand des Senders zu verstehen und herauszufinden, inwiefern man diese richtig bzw. umfassend verstanden hat und ob ggf. weiterer Informations- und Optimierungsbedarf in Richtung Verständnis und passgenauer, prägnanterer oder progressiverer Formulierung, Gestaltung etc. besteht.
+
+Problemlösungen, Pros und Cons und Formulierungs­vorschläge, die als unpassend, falsch oder pervertiert wahrgenommen werden, können in der Info­phase mittels aktivem Zuhören vorerst (nach außen wertfrei) idenfiziert und markiert und im nächsten Schritt in der Diskussionsphase eines Items mitgeteilt und diskutiert werden. Zuletzt wird beim P-Auswahlkonsensieren und vertieften P-Konsensieren in der Infophase die Informationsqualität abgefragt. Liegt diese unter Null, wird die Infophase item- oder personenbezogen in Richtung bottom-up vertieft.
+
+Auch die Diskussionsphase kann je nach Tiefe der Konsensvefahren 2 bis 3 Stationen haben, die bis zum vertieften Konsensieren2 mit höchster Differenzierung die Diskussion und Optimierung von Unterargumenten eröglichen.
 
 **II. Diskussionsphase**
-* Vorschläge und Argumente nach Ähnlichkeit sortieren und gruppieren
-* + Diskussion: Vorschläge abstimmen (Priorität/Passung)
-* o. Diskussion': Vorschläge bewerten, optimieren, dann abstimmen
-* o. Diskussion'': Vorschläge und Argumente bewerten, optimieren, dann abstimmen
-* ggf. Kontrolle der Informationsqualität
+* Vorschläge und Argumente (z.B. nach (Un-)Ähnlichkeit) sortieren
+* Diskussion: Vorschlag / Vorschläge abstimmen (Priorität/Passung)
+* o. Diskussion': Vorschlagsformulierung bewerten, optimieren, dann abstimmen
+* o. Diskussion'': Formulierung der Vorschläge und Argumente bewerten, optimieren, dann abstimmen
+* ggf. Test: Kontrolle der Diskussions-/Informationsqualität
 
-In der Diskussionsphase werden Nulllösung und Alternativen bewertet, optimiert und dazu Meinungsbilder erstellt. 
+In der Diskussionsphase werden Vorschläge (d.h.Nulllösung und Alternativen) sortiert, bewertet, optimiert und dann abgestimmt, d.h. via Priorität oder Passung ein Meinungsbild erstellt. 
+
 Zur Optimierung beim vertieften Konsensieren z.B. werden beim 1. Durchlauf die Lösungsvorschläge nach Ähnlichkeit sortiert, Pros und Contras gesammelt und anhand von optionalen Zwischenbewertungen mittels P-Kriterien hinsichtlich korrekter und prägnanter Formulierung und hinsichtlich Fortschritt und Erfolgserwartung verbessert. Beim vertieften P-Konsensieren2 können auch Pros und Contras diskutiert und optimiert werden. Die eigentliche Abstimmung für das Meinungsbild zur ziel- und werteorientierten Abstimmung erfolgt in der Regel anhand der Priorität oder Passung. Beim vertieften Konsensieren werden im 2. Durchlauf des Phasenkonzepts nach der Optimierung diejenigen Vorschläge anhand Priorität und Passung bewertet und sortiert, die nicht als (durchschnittlich) unwichtig und unpassend oder schlechter als die Nulllösung bewertet wurden. Aus den Mittelwerten zur Priorität oder Ziel-Passung wird final eine Rangfolge gebildet und das Problem bzw. diejenigen Lösungen bestimmt, die die höchsten Prioritäts- oder Pas­sungs­werte erreichen. Zusätzlich kann die Informationsqualität abgefragt und die Ergebnisse für unterschiedlich gut informierte Teilgruppen betrachtet werden.
 
 In der Diskussionsphase beim Auswahlkonsensieren werden nur Prioritäten und Ziel-Passung bewertet und sortiert. Beim vertieften Konsensieren2 gibt es in sich verschachtelt mehrere mögliche Wiederholungen des Phasenkonzepts für ein Item. Das heißt, es können wiederholt pro Item verschiedene Aktionen, z.B. Verständnisfragen oder Bewertungen anhand P-Kriterien vorgenommen werden, die sich mit optionaler Begründung auf a) Fragestellung, b) Lösungsvorschläge und c) unterge­ordnete Argumente beziehen und pro Item in der Diskussionsphase einer nacheinander abgefragt werden: 
