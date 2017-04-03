@@ -98,7 +98,7 @@ F!xMyRepublic ist ein Upgrade des Republik-Standards und des Systemischen Konsen
 
 Revolution ist in der Physik/Mechatronik definiert als die Anzahl der Umdrehungen pro Zeiteinheit, um ein Brett zu bohren (Stöcker 2000).
 
-In Bezug aufs online-unterstütze Problemlösen und Diskutieren definieren wir daher "Stille Revolution" als die Anzahl der Umdrehungen bzw. Iterationen des F!xMyRepublic-Stationenkonzepts (pro Thema, Verfahren und Diskussionskreis), um ein Problem zu lösen. Mehr stille Revolution verstehen wir synonym zu „Mehr (echte) Demokratie wagen“, also mehr bottom-up-Verfahren und vertiefte Konsensierungen mit werteorientierten Abstimmungen. Stille Revolution bezieht sich auf die kurzzeitigen Optimierungsdurchläufe pro Konsensverfahren bis ein Konsenskriterium erreicht wird. Stille Evolution bezieht sich dem gegenüber auf längerfristige Verbesserungen der Kollektiven Intelligenz und der Entscheidungsqualität bei bereichs- und organisationsübergreifende Nutzung von F!x­MyRepublic.
+In Bezug aufs online-unterstütze Problemlösen und Diskutieren definieren wir daher "Stille Revolution" als die Anzahl der Umdrehungen bzw. Iterationen des F!xMyRepublic-Phasenkonzepts (pro Thema, Verfahren und Diskussionskreis), um ein Problem zu lösen. Mehr stille Revolution verstehen wir synonym zu „Mehr (echte) Demokratie wagen“, also mehr bottom-up-Verfahren und vertiefte Konsensierungen mit werteorientierten Abstimmungen. Stille Revolution bezieht sich auf die kurzzeitigen Optimierungsdurchläufe pro Konsensverfahren bis ein Konsenskriterium erreicht wird. Stille Evolution bezieht sich dem gegenüber auf längerfristige Verbesserungen der Kollektiven Intelligenz und der Entscheidungsqualität bei bereichs- und organisationsübergreifende Nutzung von F!x­MyRepublic.
 
 Damit ist die zentrale Zielsetzung von F!xMyRepublic ein Upgrade der kollektiven Intel­ligenz des Republik-Standards: Wir wollen mit F!xMyRepublic transparent und nach­voll­ziehbar, vor allem bei wichtigen und komplexeren gesellschaftlichen Problemen, die Anzahl der geistigen Umdrehungen im Vorfeld einer Entscheidung steigern und zudem deren Qualität sichern.
 
@@ -159,3 +159,85 @@ Gemäß unserer Annahme kollektiven Intelligenz lässt sich die Unter­scheidung
 Wir integrieren in F!xMyRepublic sowohl den aktuellen Republik-Standard als auch das Systemische Konsensieren und erweitern beide um mehr bottom-up und die Messung von Vernunft und Gemeinwohl.
 
 _Abb. 5. Eisberg-Model zur Erweiterung des Republik-Standards_
+
+Bei F!xMyRepublic gibt es mit dem Upgrade der Konsensarten 3*2(a/b) Intensitäts- und Komplexitätsstufen von Willensbildungsprozessen von top-down nach bottom-up:
+
+                I.a P-Schnellkonsensieren1 (single top-down short)
+
+    bei 1 Alternative mit Zustimmungs- oder Einwandsabfrage, 1 Antwortoption, nur „ja, passt“ oder nur „nein, passt nicht“, ohne Nulllösung
+
+    Schnellkonsensieren1 ohne P-Skala, z.B. Krim-Votum, Republik-Standard
+
+                I.a'+a'' P-Schnellkonsensieren2 und 3 (top-down extended)
+
+    mit Entweder-Oder-Frage bei 1-2 Alternativen mit Zustimmungs- und  Einwandsabfrage und P+/P- Abfrage pro Option, z.B. „ja, passt“ oder  „nein, passt nicht“ oder Rangfolge mit vertikaler P-Ampelskalierung, ggf. Pro/Contra, ohne/mit NL=Null­lösung
+
+    Schnellkonsensierung2 ohne P-Skala, z.B. +1/-1/unentschieden, Republik-Standard
+
+                I.b-b'' Multiples P-Schnellkonsensieren (Multiple top-down)
+
+    z.B. Soziokratie http://www.soziokratie.org = multiple I.a' ohne P-Skala
+
+                II.a+a' P-Auswahlkonsensieren1 und 2 (single bottom-up short)
+
+    ab 2+NL oder mehr als 3 Optionen mit offener W-Frage, horrizontaler P-Ampelskalierung (AK1) bis mehrstufiger/metrischer P-Skala (AK2), ggf. mit Pro/Contra (z.B. Prägnanz, Priorität oder Passung), mit Nulllösung
+
+    z.B. AK2 = www.konsensieren.eu ohne P-Skalen
+
+                III.a+a' Vertieftes P-Konsensieren1 und 2 (single bottom-up medium)
+
+    mit min. 2 Wiederholungen, offener W-Frage, horrizontaler P-Ampelskalierung  (VK1.1) bis 6 metrische P-Skalen (VK1.2), Pro/Contra, Nulllösung und Wider­standsanalysen
+
+    Bsp.: iP7-Upgrade; AK2 www.konsensieren.eu ohne Iteration und P-Skalen
+
+                III.a'' Vertieftes P-Konsensieren3 (single bottom-up intensive)
+
+    Mit min. 2 Wiederholungen, offener W-Frage, bis 6+i metrische P-Skalen (VK), Messung der Informationsqualität, Pro/Contra, Widerstandsanalysen sowie Konsens­maßstab und (Info-) Qualitätssicherung von Argumenten
+
+    iP7-Upgrade (ohne Personenwahl-Parameter zur Power)
+
+                II.b - III.b'' P-KonsensCafé (multiple bottom-up short, medium, intensive)
+
+    fast vollständiges iP7-Upgrade für multiple transparente Konsensierungen zu Teilproblemen oder Textabschnitten, z.B. für IST, SOLL, Was tun? Und Barrieren?
+
+    als Grundlage zur intelligenten, basisdemokratischen Selbstorganisation von Ind­ivi­duen und Gruppen, zur max. bottom-up Realisierung von TOTE-Einheit und Selbst­steuerung
+
+    für bottom-up-Konsensierungen von Programmen und Texten, z.B. Presse, Ver­eins­statuten, Grassroots-Bewegungscodex, basisdemokratische Manifeste, Verfas­sungen, Gesetze, Mediation, Rechtsprechung etc. etc.
+
+In der praktischen Umsetzung der intensiveren bottom-up-Verfahren fließen auch top-down-Verfahren mit ein, bspw. wenn in einer Optimierungsrunde eines Wortes oder Manifestabschnitts vorerst nur eine Alternative zur Änderung ansteht. Die Grundlagen der TOTE-Einheit können dabei mehr oder weniger bottom-up und top-down ermittelt oder realisiert werden. Schnellkonsensierungen finden also auch innerhalb der genannten bottom-up-Verfahren statt, sobald z.B. nur ein Optimierungsvorschlag zu einer Frage­stellung, Lösung oder sonstiger Argumentation konkret im Raum steht.
+
+Zudem ist auch der Übergang von einfacheren zu zunehmend intensiveren bottom-up-Verfahren bei F!xMyRepublic präzise geregelt. Vom weniger intensiven Auswahlkon­sensieren kommt man zum vertieften Konsensieren bzw. erneuten Vorschlags- und Optimierungsrunden, wenn im Fall eines „One-Winner-Problems“ beim ersten Konsen­sierungs­durchgang mehr als zwei Alternativen gleich auf sind, und/oder wenn ein vorher festgelegter Konsens- bzw. Qualitätsmaßstab (z.B. 75% Passung mit SOLL) beim ersten Durchgang nicht erreicht wurde. Mit höherer Komplexität des Problems und dessen Zerlegung in mehrere parallele Teilfragestellungen bzw. Konsensierungen, z.B. zu: Was stört (IST)? - Welche Ziele (SOLL)? - Was tun?, kommt das Konsens-Café in Form von multiplen bottom-up und Top-Down-Konsensierungen ins Spiel.
+
+Phasenkonzept
+
+Ähnlich wie es in 2 der ursprünglichen Arten des Systemischen Konsensierens der Fall ist, legen wir allen Verfahren unabhängig von der Intensität ein Zwei-Phasenkonzept zugrunde, das zudem iteriert und verschachtelt eine Art fraktale Struktur anneh­men kann. Dies besteht jeweils aus einer Informationsphase und einer Diskussionsphase mit mehreren Stationen.
+
+In der Informationsphase wird die Fragestellung formuliert, entweder in Form einer geschlossenen oder Entweder-Oder Frage (Schnellkonsensieren 1 und 2) oder in Form einer (Auswahlkonsensieren, vertieftes Konsensieren) bzw. mehreren offenen W-Frage(n) (KonsensCafé). Zudem werden in der Informationsphase in unterschiedlichem Maße Lösungsalternativen nebst Hintergrundwissen präsentiert und gesammelt (Brainstorming). Ein zentrales Merkmal dieser Brainstormingphase ist, dass besonderer Wert auf eine möglichst wertfreie Beschäftigung mit de Intention des Senders und dem Verständnis des Empfängers gelegt wird. Dabei geht es seitens des Empfängers vor allem darum, via aktivem Zuhören (Verständnisfragen, Formulierung in eigenen Worten) die Intention des Senders zu verstehen und herauszufinden, inwiefern man diese richtig bzw. umfassend verstanden hat und ob ggf. weiterer Informations- und Optimierungsbedarf in Richtung Verständnis und passgenauer, prägnanterer oder progressiverer Formulierung, Gestaltung etc. besteht. Auch Problemlösungen, Pros und Cons und Formulierungs­vorschläge, die als unpassend, falsch oder pervertiert wahrgenommen werden, können in der Info­phase mittels aktivem Zuhören vorerst (nach außen wertfrei) idenfiziert und im nächsten Schritt in der Diskussionsphase als solche gekennzeichnet und diskutiert werden.
+
+In der Diskussionsphase gilt es weitere Informationen, ggf. auch Vorschläge und alter­native Formulierungen zu sammeln und sowohl Fragestellung, als auch ggf. Nulllösung und alternative Lösungsoptionen mit Hilfe der P-Vernunftskriterien zu bewerten und anhand Begründung oder Pros und Cons zu diskutieren, zu optimieren, sowie ähnliche oder gleiche Argumente zu gruppieren bzw. zusammen zu fassen. Zudem gibt es in der  Diskussionsphase beim vertieften Konsensieren in sich veschachtelt mehrere mögliche Wiederholungen des Minimalstationenkonzepts. Das heißt es können im aktuellen Durch­lauf verschiedene Bewertungen anhand P-Kriterien vorgenommen werden, die sich mit optionaler Begründung auf a) Fragestellung, b) Lösungsvorschläge und c) unterge­ordnete Argumente beziegen und in einer systemimmanenten Reihenfolge abgefragt werden: In einem ersten Schritt werden optional die Richtigkeit vs. Falschheit (Perver­tierung) und die Prägnanz der Argumente bewertet und ggf. dahingehend optimiert. In einem zweiten Schritt werden die Vorschläge optional sowohl nach Fortschrittlichkeit (Pro­gres­sivität) sowie Chancen, Risiken und Nebenwirkungen (Potential) bewertet und optimiert. Zuletzt geben möglichst alle Teilnehmer ihre Bewertungen und Begründungen zur Priorität oder Passung bezüglich derjenigen Vorschläge ab, die nicht als (durchschnittlich) falsch, unpräzise, rückschrittlich und mit wahrscheinlichem Misserfolg bewertet wurden. Aus den Mittelwerten zur Priorität oder Ziel-Passung wird anschließend eine Rangfolge gebildet und das Problem bzw. diejenige Lösung bestimmt, die die höchten Prioritäts- oder Pas­sungs­werte erreicht.
+
+
+## 7. Transparente Benutzerführung
+
+F!xMyRepublic stellt dem User eine Learning-by-Doing Anleitung und eine transparente  Benutzerführung zur Verfügung von bottom-up nach top-down zur Verfügung und unterliegt dadurch nicht den potentiellen Risiken und Nebenwirkungen des aktuellen Republik-Stand­ards.
+
+Eine top-down Entweder-Oder-Diskussion wird via F!xMyRepublic transparent mit prozessualen Fehlstellen im Konvergenzprozess angezeigt, insofern derjenige, der einen Top-Down-Diskussionsprozess zu einem bestimmten Thema entwirft, 1. offene W-Fragen sowie 2. die offene Sammlung von verschiedenen Problemmerkmalen, Zielen und Lösungs­alternativen übersprungen hat als auch 3. die Skalierung auf dem niedrigsten  Informations- und Messniveau gehalten wird.
+
+Den am Prozess beteiligten Mitdiskutanten wird bei F!xMyRepublic bei Bedarf an freier, gewissenhafter bottom-up-Diskussion die Möglichkeit gegeben, die freiheitseinschrän­kende Art der Top-Down-Fragestellung, des vorgesetzten Problemraums und die reduzierte Vorauswahl an Lösungen zu erkennen und im Konvergenzprozess der freien Willensbildung in Richtung bottom-up zurückzuspringen.
+
+Dabei entsteht ein extra Diskussionskreis, der jedoch später mit ähnlichen Diskussionskreisen zu gleichem Thema wieder zusammengeführt werden kann. Das ver­hin­dert, dass die Diskutanten unfreiwillig und unbewusst in ein falsches Dilemma inklusive Teile-und-Herrsche-Problematik gezwungen, in ihrer Meinungsfreiheit ausge­he­belt und ge­gen ihren Willen in Konflikte oder zum Kampf gegeneinander manipuliert werden.
+
+Dadurch wird eine Evolution der Diskussions- und Entscheidungskultur weg von den gewohnten, reduktionistischen Top-Down-Prozessen und schlechteren Gewohnheiten intrans­paren­ter Top-Down-Entscheidungen hin zu freiheitlicher, bedarfs- und werteorien­tierter Basisdemokratie in kleineren bis größen Gruppen möglich - frei nach dem Motto:
+
+#BeAware –> #HackTheSystem –> #LoadDemocracy –> F!xMyRepublic!
+
+
+## 8. Messung von Informationsqualität, Vernunft & Gemeinwohl
+
+F!xMyRepublic ist ein flexibles, ganzheitliches Diskussions- und Bewertungssystem für basisdemokratische Willensbildungsprozesse und eine teilnehmergrößen-unabhängige, frei­heit­lich-demokratische Selbstorganisation. Als ein theoriefundierter Mess- und Modell­bau­kasten soll F!xMyRepublic Individuuen und Gruppen eine intelligente Selbst­organi­sation und eine sach-, kultur- und kontextübergreifende Messung von Ver­nunft und Ge­mein­wohl­orientierung ermöglichen.
+
+P steht für den Wert einer Sache oder die Valenz* eines Objekts im Lebensraum eines Menschen oder auf der virtuellen Leinwand einer Gemeinschaft und ist Ergebnis gewissenhafter, d.h. lösungsorientierter und qualitätsbezogener Abwäge-, Entscheidungs- und Handlungsprozesse. *Valenzen = P's (also P+ und P-) setzen sich in der Feldtheorie nach Lewin (1951) zusammen aus einer bestimmten Bedürfnisspannung in der Person und der Attraktivität einer bestimmten Region (auf einer virtuellen inneren Leinwand) und entsprechen dem Ausmaß der Anziehung (P+) und Abstoßung (P-) von Objekten im Lebensraum.
+
+Die Messung von P+ und P- anhand von Vernunftskriterien (siehe Abb. 6) dient der mög­lichst genauen Messung und Optimierung einer Diskussion hinsichtlich Informations­qualität, Vernunft und Gemeinwohl. Unser Modell beinhaltet 7 P-Vernunftskriterien, die der Mensch gemeinwohlorientiertes Entscheiden, vernüftiges Handeln und nachhaltiges Prob­lem­lösen braucht und zwar Prägnanz/Präzision, Progressivität, Priorität, Passung, Power, Potential und Pervertierung.
+
+_Abbildung 6. iP7-Modell zur Messung von G. anhand von 2 Dimensionen des Gemein­wohls P+ und P- und 7+i Kriterien für Vernunft._
