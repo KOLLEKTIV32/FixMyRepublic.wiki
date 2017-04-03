@@ -147,6 +147,7 @@ Wir integrieren in F!xMyRepublic sowohl den aktuellen Republik-Standard als auch
 
 _Abb. 2. Eisberg-Model zur Erweiterung des Republik-Standards_
 ![Abb. 1: Grafik Eisberg-Modell cc by janonymous & bestenfalls](http://www.bilder-hochladen.net/files/big/m0ha-6-0ff0.jpg)
+
 _cc by Janonymous & Bestenfalls_
 
 Bei F!xMyRepublic gibt es mit dem Upgrade der Konsensarten 3*2(a/b) Intensitäts- und Komplexitätsstufen von Willensbildungsprozessen von top-down nach bottom-up:
