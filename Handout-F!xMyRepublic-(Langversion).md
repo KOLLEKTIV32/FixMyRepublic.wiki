@@ -62,4 +62,100 @@ Zur Verbesserung des Republik-Standards hin zu mehr Demokratie und transparenter
 
 Die Idee hinter dem Systemischen Konsensprinzip ist, so viele Vorschläge wie möglich zu entwickeln, um die Lösung zu finden, die den geringsten Widerstand erhält. Hohe Widerstände sollen dabei auch ein hohes Konfliktpotential widerspiegeln. Beim Sys­temischen Konsensieren kommt diejenige Lösung dem Konsens am nächsten, die den geringsten Gruppenwiderstand bzw. die höchste Gesamtzustimmung erhält (siehe Abb. 1).
 
+_Abb. 1. Das Systemische Konsensprinzip._
 ![SK-Prinzip mit freundlicher Genehmigung durch isykonsens](http://www.bilder-hochladen.net/files/big/m0ha-7-eef0.jpg)
+Quelle: Institut für Systemisches Konsensieren http://isykonsens.a-bis.de/
+
+Das allgemeine SK-Prinzip beruht auf einer freien, kreativen Vorschlagssammlung und Bewertung für die partizipative Entscheidungsvorbereitung und Konfliktmediation. Beim ursprünglichen Systemischen Konsensieren werden anschließend Gruppenwiderstände gebildet und in eine Rangfolge gebracht (Schrotta et al. 2012).
+
+### Arten des Systemischen Konsensierens
+
+Beim Systemischen Konsensieren werden 3. zunehmend vertiefende, Verfahrensarten für Themen und Probleme unterschiedlicher Sensibilität, Komplexität und Wichtigkeit unter­schieden, das Schnell- und Auswahlkonsensieren und das vertiefte Konsensieren.
+
+Beim Schnellkonsensieren wird ein Antrag eingebracht und statt nach Zustimmung, nach Einwänden oder Veto gefragt. Wenn keine Einwände bestehen, gilt die Lösung als konsensiert. Wenn es Einwände gibt, werden diese erfragt und dann via Auswahl­konsensieren mittels offener W-Frage alternative Lösungen gesammelt, diese mit Wider­ständen von 0 bis 10 bewertet und anhand der Gruppenwiderstände in eine Rangfolge gebracht. Beim vertieften Konsensieren kommt hinzu, dass Wiederholungen eingeplant sind, explizit Nulllösung sowie Pros und Contras gesammelt werden und, beim zweiten Durch­lauf des Verfahrens, Widerstandsanalysen zur Vorschlagsoptimierung gemacht werden.
+
+_Abbildung 2. Arten der Ursprungsform des Systemischen Konsensierens._
+
+Der Begriff Nulllösung steht für die Nichtlösung „Alles bleibt, wie es ist“ oder „Es ändert sich nichts“. Durch den expliziten Einbezug der Nulllösung kann der Widerstand zu den Lösungen im Vergleich zum IST-Zustand betrachtet werden.
+
+_Abbildung 3. Beispiel für ein Rangfolge-Bruchdiagramm mit Nulllösung als Zumutbar­keits­grenze._
+
+_Quelle: Institut für Systemisches Konsensieren http://isykonsens.a-bis.de/_
+
+Man kann mit Hilfe eines Rangfolge-Bruchdiagramms (siehe Abb. 3) die Nulllösung mit den Gruppenwiderständen der anderen Lösungen vergleichen. Dabei liegen alle Lösungen, die schlechter sind als die Nulllösung, unter der Zumutbarkeitsgrenze einer Gruppe. Damit kann man beim Systemischen Konsensieren absichern, dass man sich mit Blick auf die allgemeine Zufriedenheit nicht verschlechtert.
+
+Dem [Schnell- und Auswahlkonsensieren](http://isykonsens.a-bis.de/sk-kurz-erklaert/) liegt ein 2 Phasen- bzw. ein 4-Stationenkonzept im Sinne einer Infophase mit 1. Fragestellung und 2. Vorschlagssammlung und einer Diskussionsphase mit 3. Bewertung und 4. Meinungsbild zugrunde. Dem vertieften Konsensieren haben die Entwickler des Ursprungs-SK's ein 10-stufiges Stationenkonzept zugrunde gelegt. Die letzten 3 Stufen davon beinhalten einen erneuten Durchlauf des Verfahrens, der theroetisch beliebig wiederholt werden kann. Das Stationenkonzept des vertieften Konsensierens in seiner urprünglichen Fassung ist in Abbildung 4 dargestellt.
+
+_Abbildung 4. Stationenkonzept des vertieften Systemischen Konsensierens._
+_Quelle: Institut für Systemisches Konsensieren http://isykonsens.a-bis.de/_
+
+Das Systemische Konsensieren hat bezüglich einer intelligenten Selbstorganisation und selbstgesteuertem Lernen von Vernunft und Gemeinwohl an verschie­denen Stellen Verbesserungsbedarf.
+
+F!xMyRepublic ist ein Upgrade des Republik-Standards und des Systemischen Konsensierens. Optimiert und erweitert haben wir am Systemischen Konsensieren u.a. das Stationen­konzept, genauere Definitionen für bottom-up und top-down-Verfahren, ein Minimalprogramm für zielgerichtetes Problemlösen (TOTE-Einheit), die Methode des Konsens-Cafés und die Messung von Informations­qualität, Vernunft und Gemeinwohl. In den folgenden Kapiteln beschreiben wir die Grundlagen des Upgrades mit F!xMyRepublic.
+
+
+## 4. Mehr „Stille Revolution“ wagen
+
+Revolution ist in der Physik/Mechatronik definiert als die Anzahl der Umdrehungen pro Zeiteinheit, um ein Brett zu bohren (Stöcker 2000).
+
+In Bezug aufs online-unterstütze Problemlösen und Diskutieren definieren wir daher "Stille Revolution" als die Anzahl der Umdrehungen bzw. Iterationen des F!xMyRepublic-Stationenkonzepts (pro Thema, Verfahren und Diskussionskreis), um ein Problem zu lösen. Mehr stille Revolution verstehen wir synonym zu „Mehr (echte) Demokratie wagen“, also mehr bottom-up-Verfahren und vertiefte Konsensierungen mit werteorientierten Abstimmungen. Stille Revolution bezieht sich auf die kurzzeitigen Optimierungsdurchläufe pro Konsensverfahren bis ein Konsenskriterium erreicht wird. Stille Evolution bezieht sich dem gegenüber auf längerfristige Verbesserungen der Kollektiven Intelligenz und der Entscheidungsqualität bei bereichs- und organisationsübergreifende Nutzung von F!x­MyRepublic.
+
+Damit ist die zentrale Zielsetzung von F!xMyRepublic ein Upgrade der kollektiven Intel­ligenz des Republik-Standards: Wir wollen mit F!xMyRepublic transparent und nach­voll­ziehbar, vor allem bei wichtigen und komplexeren gesellschaftlichen Problemen, die Anzahl der geistigen Umdrehungen im Vorfeld einer Entscheidung steigern und zudem deren Qualität sichern.
+
+
+
+## 5. Von der individuellen zur kollektiven Intelligenz
+
+Zentral für die Erweiterung des Republik-Standards und des Systemischen Konsensierens ist die Grundannahme, dass die Grundlagen individueller Intelligenz auf eine Gemein­schaft im Sinne eines sozialen Organismus und dessen kollektive Intellligenz übertragen werden können. Wir wollen also die Fähigkeit des Individuums, kognitive Repräsentationen von sich selbst, Problemursachen, eigenen Zielen und Erwar­tungen mit Hilfe einer Art inneren Leinwand zu bilden, technisch und formal für kleine und große Gruppen bereitstellen. Die Fähigkeit, auf einer inneren Leinwand Ziele und Prioritäten abzubilden und diese mit den tatsächlichen Ergebnissen und Folgen des eigenen Handelns abzugleichen, soll mit F!xMyRepublic auch Gruppen helfen, sich besser selbst zu organi­sieren und gemeinwohlorientierte Entscheidungen zu fällen.
+
+In der Ursprungsform des Systemischen Konsensierens ist diese innere Leinwand zur Abbildung von Widerständen und Pluralität und zum intelligenten Problemlösen, im Vergleich zum Republik-Standard, zwar in Grundzügen schon vorhanden, jedoch nicht annähernd vollständig realisiert. Im Vorfeld der Suche und Identifikation von geeigneten Lösungen fehlt beispielsweise oft, dass überhaupt erst einmal transparent direkt gemes­sen wird, was die wichtigsten oder dringensten Probleme und Bedürfnisse einer Gruppe sind. Auch die Passung von Lösungen mit gemeinsamen Zielen und Werten wird nicht abgestimmt.
+
+Die Abstimmung und Konsensfindung anhand von Widerständen in Graustufen beinhaltet zwar schon wesentlich mehr Informationen zur Zufriedenheit und Lösungsqualität als im Republik-Standard. Beim Systemischen Konsensieren ist die empirische Messung der Qualität einer Lösung mittels einfacher Widerstände und Zustimmungswerte jedoch immer noch intransparent und ungenau und daher fehlerbehaftet.
+
+
+
+## 6. F!xMyRepublic: Upgrade des Republik-Standards, der Soziokratie und des Systemischen Konsensierens
+
+### TOTE-Einheit
+
+Wichtige Voraussetzungen für selbstgesteuertes Lernen, Selbstregulation, intelligentes Problemlösen und nachhaltiges Handeln sind:
+
+1. freie Information und qualitätsorientiertes, leistungsadäquates Feedback,
+
+2. die realitäts- und bedürfnisorientierte Ermittlung eines Handlungsbedarfs / Ziels (T),
+
+3. die Optimierung, Auswahl und Durchführung von passenden Lösungsstrategien (O),
+
+4. wenn Bedarf gedeckt oder Ziel erreicht ist (T), die Handlung oder Diskussion zu beenden (E).
+
+Diese Grundannahmen zum zielorientierten Problemlösen basieren auf verschiedenen empirischen Befunden und psychologischen Theorien, als auch der TOTE-Einheit (Miller et al. 1960). T-O-T-E steht für:
+
+TEST (Vergleich von IST1 und SOLL)
+
+OPERATE (Diskussion/Aktion initiieren zur Überwindung einer IST-SOLL Diskrepanz)
+
+TEST (Vergleich von IST2 und SOLL)
+
+EXIT (Diskussion/Aktion stoppen, wenn IST2 = SOLL oder wiederholen, wenn IST2 ungleich SOLL).
+
+Intelligente Selbstorganisation in Gruppen heißt demnach, dass im Vorfeld der Entschei­dung für eine Maßnahme und die Maßnahmenplanung abgestimmt wird, was das aktuell wichtigste Problem ist, welche Merkmale und Ursachen ein Problem hat (IST), welche Ziele mit einer Problemlösung angestrebt werden (SOLL) und anschließend welches die passenste Massnahme zur Überwindung des Problems ist (OPERATE). Mit F!xMy­Republic können zudem vorher Qualitätsstandards festgelegt werden, zum Bsp. 25% Verbesserung zum IST-Zustand. Ist dieses Konsenskriterium erreicht, wird die Dis­kus­sion beendet (Exit). Wenn nicht, wird das Verfahren erneut durchlaufen.
+
+
+### Bottom-up und Top-down
+
+Eine innere Leinwand zu haben, auf der ein Mensch Objekte, sich selbst und seine Bedürfnisse erkennen, Wissen strukturieren, Ziele bilden, planen und mögliche zukünftige Entwicklungen simulieren kann, ist eine zentrale Grundlage der menschlichen Intelligenz (Dörner 1999). Diese innere Leinwand füllt und strukturiert sich durch ein Wechselspiel von sogenannten Bottom-Up und Top-Down Prozessen.
+
+Neben der TOTE-Einheit liegt F!xMyRepublic auch eine Theorie zur selbstorganisierten Willensbildung zugrunde, die zwischen einer Phase der demokratischen Willensbildung (bottom-up) und einer Phase der diktatorischen Ziel- und Willensumsetzung (top-down) unterscheidet. Während bottom-up-Prozesse in einem Organismus dafür sorgen, dass dieser mit allen notwendigen Informationen über seine Innen- und Außenwelt (IST) ver­sorgt wird und unvoreingenommen neue Ziele oder neues Wissen bilden bzw. lernen kann, sorgen Top-Down-Prozesse dafür, dass via Aufmerksamkeitskontrolle bis Tunnelblick ein Ziel (SOLL) verfolgt wird bzw. ein konsenserter Plan oder eine Lösung umgesetzt werden, oder dass das bereits Gelernte (Schema oder Wissen) angewendet (Adaption nach Dörner 1999, Kuhl & Quirin 2011, Piaget 1967, Tschacher 1997).
+
+Zielorientierte Selbststeuerung (oder werteorientierte Basisdemokratie) basiert auf einem flexiblen und dynamischen Wechselspiel von Bottom-Up und Top-Down Prozessen, wobei die willentliche Effizienz und Selbststeuerung eines Individuums final darauf beruht, dass es in der Lage ist, bottom-up sensibel Verletzung und Bedarf zu erkennen und selbst­ähnlich Ziele zu bilden und diese top-down umzusetzen und zu kontrollieren. Für die willent­liche Umsetzung persönlicher Ziele nutzt ein Individuum sein Frontalhirn – die oberste Kontrollinstanz unseres Gehirns – weswegen man hier auch von top-down-Prozes­sen als Voraussetzung für die Handlungsfähigkeit, Selbststeuerung und willentliche Effizienz von Individuen spricht (vgl. Kuhl & Quirin 2011).
+
+Mit „F!xMyRepublic“ ist nun präzise definiert, wodurch genau sich Top-Down- und Bottom-Up-Prozesse kennzeichnen und wann sie zum Einsatz kommen. Während top-down-Prozesse vor allem bei einfachen Problemen mit ein bis zwei Alternativen zum Einsatz kommen, werden zunehmend komplexere Probleme ab mehr als zwei Ursachen und Lösungsalternativen mit zunehmend intensiveren Bottom-Up-Konsensprozessen geregelt. Während sich top-down-Verfahren wie das Schnellkonsen­sieren1 dadurch kenn­zeichnen, dass Entscheidungen mit geschlossenen Fragen (z.B. 1 Vorschlag + Einwandsabfrage) oder beim Schnellkonsensieren2 via Entweder-Oder-Fragen herbei­geführt werden und nur mit Einwand ja/nein bzw. passt/passt nicht beantwortet werden, kennzeichnen sich bottom-up-Verfahren wie das Auswahl- und vertiefte Konsensieren sowie das KonsensCafé dadurch, dass offene W-Fragen gestellt werden und dar­auf aufbauend eine offene Sammlung von Lösungs­optionen und eine Bewertung der Lösungs­qualität in Graustufen erfolgt.
+
+Gemäß unserer Annahme kollektiven Intelligenz lässt sich die Unter­scheidung von Bottom-Up- und Top-Down-Prozessen auch auf die Organisation einer Gesell­schaft über­tragen. Gesellschaftliche Steuerungsprozesse des Bottom-ups und Top-downs stehen jedoch eher umgekehrt proportional zur freien Selbstorganisation und -steuerung des Indiviuums. In einer Gemeinschaft mit zum größten Teil vertiefenden Bot­tom-Up-Pro­zessen, wie den Upgrades der Arten des Systemischen Konsensierens, kann man von einer zunehmenden vernunftsorientierten, herrschaftsfreien Basisdemokratie mit maximal freien Individuen sprechen. In einer Gesellschaft, in der jedoch vornehmlich durch Auto­ritä­ten von oben, also top-down, und ohne direkte Messung des Bedarfs diktiert wird, was Ziel und Gegenstand von Meinungsbildung und Arbeitsprozessen ist, wird das Individuum in seiner Freiheit und Selbstverwirklichung in Richtung Diktatur zunehmend unter­drückt.
+
+
+### Alte und neue Konsensverfahren
+
+Wir integrieren in F!xMyRepublic sowohl den aktuellen Republik-Standard als auch das Systemische Konsensieren und erweitern beide um mehr bottom-up und die Messung von Vernunft und Gemeinwohl.
+
+_Abb. 5. Eisberg-Model zur Erweiterung des Republik-Standards_
