@@ -1,0 +1,19 @@
+# Projekt F!xMyRepublic
+## Von der Stillen Revolution zur kollektiven Intelligenz
+**- Lightversion -**
+
+**F!xMyRepublic** soll den aktuellen Republik-Standard um neue partizipative Konsensverfahren erweitern und die Qualität von Information, Diskussion und Entscheidungen verbessern. Dafür erweitern wir die Methode des Systemischen Konsensierens, die ihrerseits eine Erweiterung des Republik-Standards ist (siehe Abb.1). Mit zunehmend intensiven bottom-up Konsensverfahren nimmt dabei auch die Anzahl der kollektiven, geistigen Umdrehungen vor einer Entscheidung zu.
+
+![Abb. 1: Grafik Eisberg-Modell cc by janonymous & bestenfalls](http://www.bilder-hochladen.net/i/m0ha-1-fe9f.jpg)
+
+**F!xMyRepublic** bildet dabei genau die sensible Phase einer freien Meinungs- und Willensbildung ab, die beim aktuellen Republik-Standard intransparent "im Dunkeln" abläuft (s. Abb. 1 Eisbergteil unter Wasser). 
+
+Für eine intelligente Selbstorganisation und nachhaltiges Handeln sowie zur Bewusstwerdung des Dunkelfelds – der Eisbergfläche unter Wasser – bdarf es einer virtuellen Leinwand für Vernunft und Gemeinwohl, die sensibel die wichtigsten Bedürfnisse, Problemmerkmale und Ziele der Basis abbildet und auf der man Lösungen anhand ihrer problem- und zielspezifischen Passung disktieren und abstimmen kann.
+
+Mit F!xMyRepublic wird die Qualität von Informationen, Vorschlägen und Argumenten anhand von 6+i Vernunftskriterien erfragt, gemessen und optimiert (siehe Abb.2), die wiederum 2 Dimensionen des Gemeinwohls zugeordnet werden können: P+ (Wohlsein/Glück) und P- (Unwohlsein/Schmerz). Die Eignung von Personen (P5) wird in der ersten Prototyp-Version von F!xMyRepublic noch nicht erfasst.
+
+![Modell zur Messung von Vernunft & Gemeinwohl by Janonymous](http://www.bilder-hochladen.net/files/m0ha-4-9be5.jpeg)
+
+Das Modell für's Gemeinwohl in F!xMyRepublic enthält auch eine Glücksformel. Unter Implikation der Arithmetik von Strukturgleichungsmodellen in der Psychologie lautet die dem iP7-Modell zugrunde liegende Glücksformel vereinfacht:
+
+„Glück entsteht aus einem Meer der Möglichkeiten (P6) durch Selbstaktualisierung (i) von konkretem (P1) Fortschritt (P2) in selbstrelevanter (P3), selbstähnlicher (P4) Kraft (P6).“
