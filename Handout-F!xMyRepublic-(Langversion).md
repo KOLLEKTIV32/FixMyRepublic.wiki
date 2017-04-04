@@ -2,7 +2,7 @@
 ## Über die Stille rEvolution der kollektiven Intelligenz
 
 Dipl.-Psych. Jana Buchmann et al.
-(d!sco ontology network)
+(d!sco ontology network, K32)
 
 ## 1. Einleitung
 
@@ -195,16 +195,16 @@ In der praktischen Umsetzung der intensiveren Bottom-Up-Verfahren fließen jedoc
 * Topic: Frage(n) formulieren a-z (Item 1a-z)
 * Brainstorming: 1-3 Vorschläge machen oder offen sammeln (Items 2a-z) 
 * o. Brainstorming': offen Vorschläge und Hintergrundinfos sammeln (Items 2+3 a-z)
-* u./o. Brainstorming'': offen Vorschläge, Hintergrundinfos, Stimmungsbilder und Begründungen aus vorauslaufenden Durchgängen sammeln (bzgl. Items 1-3 a-z)
+* o. Brainstorming'': offen Vorschläge, Hintergrundinfos, Stimmungsbilder und Begründungen aus vorauslaufenden Durchgängen sammeln (bzgl. Items 1-3 a-z)
 * ggf. Test: Verständnis und Informationsqualität erfragen
 
 In der Informationsphase wird die Fragestellung formuliert, entweder in Form einer geschlossenen bzw. Entweder-Oder Frage (top-down) oder in Form einer bzw. mehreren offenen W-Frage(n) (bottom-up). Gleichzeitig oder nacheinander werden in der Informationsphase in unterschiedlichem Maße Lösungsalternativen nebst Hintergrundwissen präsentiert und gesammelt (Brainstorming) und beim vertieften Konsensieren im 2. Durchlauf vorhandene Stimmungsbilder und Widerstände analysiert.
 
 Ein zentrales Merkmal der Infophase ist, dass besonderer Wert auf eine möglichst wertfreie Beschäftigung mit der Intention des Senders und dem Verständnis des Empfängers gelegt wird. Dabei geht es seitens des Empfängers vor allem darum, via aktivem Zuhören (Verständnisfragen, Formulierung in eigenen Worten) die Intention des Vorschlagenden oder die Gründe für den Widerstand des Senders zu verstehen und herauszufinden, inwiefern man diese richtig bzw. umfassend verstanden hat und ob ggf. weiterer Informations- und Optimierungsbedarf in Richtung Verständnis und passgenauer, prägnanterer oder progressiverer Formulierung, Gestaltung etc. besteht.
 
-Problemlösungen, Pros und Cons und Formulierungs­vorschläge, die als unpassend, falsch oder pervertiert wahrgenommen werden, können in der Info­phase mittels aktivem Zuhören vorerst (nach außen wertfrei) idenfiziert und markiert und im nächsten Schritt in der Diskussionsphase eines Items mitgeteilt und diskutiert werden. Zuletzt wird beim P-Auswahlkonsensieren und vertieften P-Konsensieren in der Infophase die Informationsqualität abgefragt. Liegt diese unter Null, wird die Infophase item- oder personenbezogen in Richtung bottom-up vertieft.
+Problemlösungen, Pros und Cons und Formulierungs­vorschläge, die als unpassend, falsch oder pervertiert wahrgenommen werden, können in der Info­phase mittels aktivem Zuhören vorerst (nach außen wertfrei) idenfiziert und markiert und im nächsten Schritt in der Diskussionsphase eines Items mitgeteilt und diskutiert werden. Zuletzt wird beim P-Auswahlkonsensieren und vertieften P-Konsensieren in der Infophase die Informationsqualität abgefragt. Liegt diese unter Null, wird die Infophase item- oder personenbezogen ggf. in Richtung bottom-up vertieft.
 
-Auch die Diskussionsphase kann je nach Tiefe der Konsensvefahren 2 bis 3 Stationen haben, die beim vertieften Konsensieren2 auch die Diskussion und Optimierung von Unterargumenten ermöglichen.
+Auch die Diskussionsphase kann je nach Tiefe der Konsensverfahren 2 bis 3 Stationen haben, die beim vertieften Konsensieren2 auch die Diskussion und Optimierung von Unterargumenten ermöglichen.
 
 **II. Diskussionsphase**
 * ggf. Vorschläge und Argumente (z.B. nach (Un-)Ähnlichkeit) sortieren
@@ -212,7 +212,7 @@ Auch die Diskussionsphase kann je nach Tiefe der Konsensvefahren 2 bis 3 Station
 * o. Diskussion': Vorschlagsformulierung bewerten, optimieren, dann abstimmen
 * o. Diskussion'': Formulierung der Vorschläge und Argumente bewerten, optimieren, dann abstimmen
 * Auswertung der Ergebnisse
-* o. Auswertung & Test: Kontrolle der Diskussions-/Informationsqualität
+* o. Auswertung'' & Test: Kontrolle der Diskussions-/Informationsqualität
 
 In der Diskussionsphase werden Vorschläge (d.h.Nulllösung und Alternativen) sortiert, bewertet, optimiert, dann abgestimmt und ausgewertet, d.h. es wird via Priorität oder Passung ein Meinungsbild erstellt. 
 
@@ -230,13 +230,13 @@ Zur Optimierung beim vertieften Konsensieren z.B. werden beim 1. Durchlauf die L
 
 F!xMyRepublic stellt dem User eine Learning-by-Doing Anleitung und eine transparente  Benutzerführung zur Verfügung von bottom-up nach top-down zur Verfügung und unterliegt dadurch nicht den potentiellen Risiken und Nebenwirkungen des aktuellen Republik-Stand­ards.
 
-Eine top-down Entweder-Oder-Diskussion wird via F!xMyRepublic transparent mit prozessualen Fehlstellen im Konvergenzprozess angezeigt, insofern derjenige, der einen Top-Down-Diskussionsprozess zu einem bestimmten Thema entwirft, 1. offene W-Fragen sowie 2. die offene Sammlung von verschiedenen Problemmerkmalen, Zielen und Lösungs­alternativen übersprungen hat als auch 3. die Skalierung auf dem niedrigsten  Informations- und Messniveau gehalten wird.
+Eine Top-Down bzw. Entweder-Oder-Diskussion wird via F!xMyRepublic transparent mit prozessualen Fehlstellen im Konvergenzprozess angezeigt, insofern derjenige, der einen Top-Down-Diskussionsprozess zu einem bestimmten Thema entwirft, 1. offene W-Fragen sowie 2. die offene Sammlung von verschiedenen Problemmerkmalen, Zielen und Lösungs­alternativen übersprungen hat als auch 3. die Skalierung auf dem niedrigsten Informations- und Messniveau gehalten wird.
 
-Den am Prozess beteiligten Mitdiskutanten wird bei F!xMyRepublic bei Bedarf an freier, gewissenhafter bottom-up-Diskussion die Möglichkeit gegeben, die freiheitseinschrän­kende Art der Top-Down-Fragestellung, des vorgesetzten Problemraums und die reduzierte Vorauswahl an Lösungen zu erkennen und im Konvergenzprozess der freien Willensbildung in Richtung bottom-up zurückzuspringen.
+Den am Prozess beteiligten Mitdiskutanten wird bei F!xMyRepublic bei Bedarf an freier, gewissenhafter Bottom-Up-Diskussion die Möglichkeit gegeben, die freiheitseinschrän­kende Art der Top-Down-Fragestellung, des vorgesetzten Problemraums und die reduzierte Vorauswahl an Lösungen zu erkennen und im Konvergenzprozess der freien Willensbildung in Richtung bottom-up zurückzuspringen.
 
 Dabei entsteht ein extra Diskussionskreis, der jedoch später mit ähnlichen Diskussionskreisen zu gleichem Thema wieder zusammengeführt werden kann. Das ver­hin­dert, dass die Diskutanten unfreiwillig und unbewusst in ein falsches Dilemma inklusive Teile-und-Herrsche-Problematik gezwungen, in ihrer Meinungsfreiheit ausge­he­belt und ge­gen ihren Willen in Konflikte oder zum Kampf gegeneinander manipuliert werden.
 
-Dadurch wird eine Evolution der Diskussions- und Entscheidungskultur weg von den gewohnten, reduktionistischen Top-Down-Prozessen und schlechteren Gewohnheiten intrans­paren­ter Top-Down-Entscheidungen hin zu freiheitlicher, bedarfs- und werteorien­tierter Basisdemokratie in kleineren bis größen Gruppen möglich - frei nach dem Motto:
+Dadurch wird eine Evolution der Diskussions- und Entscheidungskultur weg von den gewohnten, reduzierenden bis verslavenden Top-Down-Prozessen und schlechteren Gewohnheiten intrans­paren­ter Top-Down-Entscheidungen hin zu freiheitlicher, bedarfs- und werteorien­tierter Basisdemokratie in kleineren bis größen Gruppen möglich - frei nach dem Motto:
 
 #BeAware –> #HackTheSystem –> #LoadDemocracy –> F!xMyRepublic!
 
@@ -245,7 +245,7 @@ Dadurch wird eine Evolution der Diskussions- und Entscheidungskultur weg von den
 
 F!xMyRepublic ist ein flexibles, ganzheitliches Diskussions- und Bewertungssystem für basisdemokratische Willensbildungsprozesse und eine teilnehmergrößen-unabhängige, frei­heit­lich-demokratische Selbstorganisation. Als ein theoriefundierter Mess- und Modell­bau­kasten soll F!xMyRepublic Individuuen und Gruppen eine intelligente Selbst­organi­sation und eine sach-, kultur- und kontextübergreifende Messung von Ver­nunft und Ge­mein­wohl­orientierung ermöglichen.
 
-P steht für den Wert einer Sache oder die Valenz* eines Objekts im Lebensraum eines Menschen oder auf der virtuellen Leinwand einer Gemeinschaft und ist Ergebnis gewissenhafter, d.h. lösungsorientierter und qualitätsbezogener Abwäge-, Entscheidungs- und Handlungsprozesse. *Valenzen = P's (also P+ und P-) setzen sich in der Feldtheorie nach Lewin (1951) zusammen aus einer bestimmten Bedürfnisspannung in der Person und der Attraktivität einer bestimmten Region (auf einer virtuellen inneren Leinwand) und entsprechen dem Ausmaß der Anziehung (P+) und Abstoßung (P-) von Objekten im Lebensraum.
+P steht für den Wert einer Sache oder die Valenz* eines Objekts im Lebensraum eines Menschen oder auf der virtuellen Leinwand einer Gemeinschaft und ist Ergebnis gewissenhafter, d.h. lösungsorientierter und qualitätsbezogener Abwäge-, Entscheidungs- und Handlungsprozesse. *Valenzen = P's (also P+ und P-) setzen sich nach der Feldtheorie von Kurt Lewin (1951) zusammen aus einer bestimmten Bedürfnisspannung in der Person und der Attraktivität einer bestimmten Region (auf der virtuellen / inneren Leinwand) und entsprechen dem Ausmaß der Anziehung (P+) und Abstoßung (P-) von Objekten im Lebensraum.
 
 Die Messung von P+ und P- anhand von Vernunftskriterien (siehe Abb. 3) dient der mög­lichst genauen Messung und Optimierung einer Diskussion hinsichtlich Informations­qualität, Vernunft und Gemeinwohl. Unser Modell beinhaltet 7 P-Vernunftskriterien, verbunden mit Fragen und Abwägeprozessen, die der Mensch für gemeinwohlorientiertes Entscheiden, vernüftiges Handeln und nachhaltiges Prob­lem­lösen braucht:
 
