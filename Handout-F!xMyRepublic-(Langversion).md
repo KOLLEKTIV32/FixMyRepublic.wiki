@@ -204,7 +204,7 @@ Ein zentrales Merkmal der Infophase ist, dass besonderer Wert auf eine möglichs
 
 Problemlösungen, Pros und Cons und Formulierungs­vorschläge, die als unpassend, falsch oder pervertiert wahrgenommen werden, können in der Info­phase mittels aktivem Zuhören vorerst (nach außen wertfrei) idenfiziert und markiert und im nächsten Schritt in der Diskussionsphase eines Items mitgeteilt und diskutiert werden. Zuletzt wird beim P-Auswahlkonsensieren und vertieften P-Konsensieren in der Infophase die Informationsqualität abgefragt. Liegt diese unter Null, wird die Infophase item- oder personenbezogen ggf. in Richtung bottom-up vertieft.
 
-Auch die Diskussionsphase kann je nach Tiefe der Konsensverfahren 2 bis 3 Stationen haben, die beim vertieften Konsensieren2 auch die Diskussion und Optimierung von Unterargumenten ermöglichen.
+Die Diskussionsphase kann je nach Tiefe der Konsensverfahren 2 bis 5 Stationen haben, die beim vertieften Konsensieren2 auch die Diskussion und Optimierung von Unterargumenten ermöglichen.
 
 **II. Diskussionsphase**
 * ggf. Vorschläge und Argumente (z.B. nach (Un-)Ähnlichkeit) sortieren
@@ -214,9 +214,9 @@ Auch die Diskussionsphase kann je nach Tiefe der Konsensverfahren 2 bis 3 Statio
 * Auswertung der Ergebnisse
 * o. Auswertung' & Test: Kontrolle der Diskussions-/Informationsqualität
 
-In der Diskussionsphase werden Vorschläge (d.h.Nulllösung und Alternativen) sortiert, bewertet, optimiert, dann abgestimmt und ausgewertet, d.h. es wird via Priorität oder Passung ein Meinungsbild erstellt. 
+In der Diskussionsphase werden Vorschläge (d.h.Nulllösung und Alternativen) ggf. sortiert, bewertet, ggf. optimiert, dann abgestimmt und ausgewertet, d.h. es wird via Priorität oder Passung ein Meinungsbild erstellt. Ist ein ggf. vorher festgelegter Standard der Informationsqualität nicht erreicht, wird die Diskussionsphase in Richtung bottom up vertieft.
 
-In der Diskussionsphase beim Auswahlkonsensieren werden nur Prioritäten und Ziel-Passung bewertet und sortiert. Beim vertieften Konsensieren2 gibt es in sich verschachtelt mehrere mögliche Wiederholungen des Phasenkonzepts für ein Item. Das heißt, es können wiederholt pro Item verschiedene Aktionen, z.B. Verständnisfragen oder Bewertungen anhand P-Kriterien vorgenommen werden, die sich mit optionaler Begründung auf a) Fragestellung, b) Lösungsvorschläge und c) unterge­ordnete Argumente beziehen und pro Item in der Diskussionsphase nacheinander abgefragt werden: 
+In der Diskussionsphase beim Auswahlkonsensieren werden nur Prioritäten und Ziel-Passung bewertet und sortiert. Beim vertieften Konsensieren2 gibt es in sich verschachtelt mehrere mögliche Wiederholungen des Phasenkonzepts für ein Item. Das heißt, es können wiederholt pro Item verschiedene Aktionen, z.B. Verständnisfragen, Bewertungen und Optimierungen anhand P-Kriterien vorgenommen werden, die sich mit optionaler Begründung auf a) Fragestellung, b) Lösungsvorschläge und c) unterge­ordnete Argumente beziehen und pro Item in der Diskussionsphase nacheinander abgefragt werden: 
 * optional: Bewertung + Begründung für die Richtigkeit vs. Falschheit (Perver­tierung) und die Prägnanz des Arguments + ggf. Optimierung bei Durchschnitt oder Maximum < 0.
 * optional: Bewertung + Begründung von Fortschrittlichkeit (Pro­gres­sivität) sowie Chancen, Risiken und Nebenwirkungen (Potential) + ggf. Optimierung bei Durchschnitt oder Maximum < 0.
 * obligatorisch: Nach der Optimierung erfolgt final die zentrale Bewertung anhand Priorität und/oder Passung
@@ -238,7 +238,7 @@ Dabei entsteht ein extra Diskussionskreis, der jedoch später mit ähnlichen Dis
 
 Dadurch wird eine Evolution der Diskussions- und Entscheidungskultur weg von den gewohnten, reduzierenden bis verslavenden Top-Down-Prozessen und schlechteren Gewohnheiten intrans­paren­ter Top-Down-Entscheidungen hin zu freiheitlicher, bedarfs- und werteorien­tierter Basisdemokratie in kleineren bis größen Gruppen möglich - frei nach dem Motto:
 
-#BeAware –> #HackTheSystem –> #LoadDemocracy –> F!xMyRepublic!
+#BeAware –> #HackTheSystem –> #LoadDemocracy –> #FixMyRepublic
 
 
 ## 8. Messung von Informationsqualität, Vernunft & Gemeinwohl
@@ -254,7 +254,7 @@ _Abbildung 3. Fragen zum iP7-Modell mit 2 Dimensionen des Gemein­wohls P+ und P
 
 Diese 7+1 ganzheitlichen P-Vernunftskriterien werden auf extra P-Skalen (u.a. mit seman­tischen Differenzialen von -5 bis +5 beantwortet und sind in unserem Modell wiederum zwei gegensätzlichen (latenten) Valenz- oder Gemeinwohldimensionen P+ und P- zugeordnet, die im positiven und im negativen das Allgemeinbefinden oder Gemeinwohl einer Person oder Gemeinschaft bzw. den Wert von Objekten auf einer inneren Leinwand widerspiegeln. P+ und P- können nach der Feldtheorie mit mehr oder weniger starker (An-) Spannung und positiven oder negativen Gefühlen einhergehen.
 
-Die zugehörige, empirisch-fundierte Definition von echter Demokratie lautet: „In einer echten Demokratie strebt der Mensch gleichberechtigt, frei und solidarisch danach, Schmerz (P-) zu vermeiden und Glück (P+) zu vermehren.“ F!xMyRepublic enthält dafür 6 Vernunftskriterien zur Erfassung und Optimierung der Qualität von Ideen, die wiederum 2 übergreifenden Dimensionen des Gemeinwohls P+ und P- zugeordnet sind (siehe Abb. 7).
+Die zugehörige, empirisch-fundierte Definition von echter Demokratie lautet: „In einer echten Demokratie strebt der Mensch gleichberechtigt, frei und solidarisch danach, Schmerz (P-) zu vermeiden und Glück (P+) zu vermehren.“ F!xMyRepublic enthält dafür 6 Vernunftskriterien zur Erfassung und Optimierung der Qualität von Ideen, die wiederum 2 übergreifenden Dimensionen des Gemeinwohls P+ und P- zugeordnet sind.
 
 Zur transparenten Abbildung des Diskussionsverlaufs sind den P-Kriterien zudem unter­schied­liche Farben zugeordnet, sodass sowohl die mögliche Komplexität als auch der Verlauf der Optimierung von Argumenten übersichtlich dargestellt werden können.
 
