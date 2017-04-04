@@ -258,12 +258,12 @@ Die zugehörige, empirisch-fundierte Definition von echter Demokratie lautet: �
 
 Zur transparenten Abbildung des Diskussionsverlaufs sind den P-Kriterien zudem unter­schied­liche Farben zugeordnet, sodass sowohl die mögliche Komplexität als auch der Verlauf der Optimierung von Argumenten übersichtlich dargestellt werden können.
 
-Das Modell für Vernunft und Gemeinwohl in F!xMyRepublic besagt, dass es für nach­haltiges, gemeinwohlorientiertes Entscheiden, insbesondere bei wichtigen Problemen und Fragestellungen, intensiverer Diskussion und Konsensfindung bedarf, die sich auf verschie­dene Vernunftskriterien, wie z.B. Wichtigkeit (P3a), Genauigkeit (P1), Passung (P3), Progressivität (P2) und Potential (P6) beziehen. Dabei messen wir mit F!xMy­Republic nicht nur Widerstände, sondern konkrete Qualitäten des psychologischen Feldes bzw. des Lebensraums (Lewin 1951) einer Person oder einer Grppe. Die (Veränderungs-) Motivation oder Prioritäten messen wir z.B. als zwei einander entgegengesetzte Kräfte: Dem Ausmaß der Abstoßung von einem unangenehen IST-Zustand und dem Ausmaß der Anziehung hin zu einem angestrebten, angenehmeren SOLL-Zustand.
+Das Modell für Vernunft und Gemeinwohl in F!xMyRepublic besagt, dass es für nach­haltiges, gemeinwohlorientiertes Entscheiden, insbesondere bei wichtigen Problemen und Fragestellungen, intensiverer Diskussion und Konsensfindung bedarf, die sich auf verschie­dene Vernunftskriterien, wie z.B. Wichtigkeit (P3a), Genauigkeit (P1), Passung (P3), Progressivität (P2) und Potential (P6) beziehen. Dabei messen wir mit F!xMy­Republic nicht nur Widerstände, sondern konkrete Qualitäten des psychologischen Feldes bzw. des Lebensraums (Lewin 1951) einer Person oder Gruppe. Die (Veränderungs-) Motivation oder Prioritäten messen wir z.B. als zwei einander entgegengesetzte Kräfte: Dem Ausmaß der Abstoßung von einem unangenehen IST-Zustand und dem Ausmaß der Anziehung hin zu einem angestrebten, angenehmeren SOLL-Zustand.
 
 _Abbildung 4. iP7-Modell für Gemeinwohl (G.) anhand 7+i Vernunftskriterien und 2 Dimensionen des Gemeinwohls P+ und P-, inklusive einer Glücksformel._
 ![iP7-Modell](http://www.bilder-hochladen.net/files/big/m0ha-8-55b3.jpeg)
 
-Das iP7-Modell für F!xMyRepublic enthält auch eine Glücksformel. Unter Implikation der Arithmetik von Strukturgleichungsmodellen in der Psychologie lautet die dem iP7-Modell zugrunde liegende Glücksfomel vereinfacht:
+Das iP7-Modell für F!xMyRepublic enthält auch eine Glücksformel. Unter Implikation der Arithmetik von Strukturgleichungsmodellen in der Psychologie lautet die dem iP7-Modell zugrunde liegende Glücksformel vereinfacht:
 
 _„Glück entsteht aus einem Meer der Möglichkeiten (P6) durch Selbstaktualisierung (i) von konkretem (P1) Fortschritt (P2) in selbstrelevanter (P3), selbstähnlicher (P4) Kraft (P6).“_
 
