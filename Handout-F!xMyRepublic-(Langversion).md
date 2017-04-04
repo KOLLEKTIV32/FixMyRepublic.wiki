@@ -163,7 +163,7 @@ Bei F!xMyRepublic gibt es mit dem Upgrade der Konsensarten 3*2(a/b) Intensitäts
 * Schnellkonsensierung2 ohne P-Skala, z.B. +1/-1/unentschieden, Republik-Standard
 
 **I.b-b'' Multiples P-Schnellkonsensieren (Multiple top-down)**
-* z.B. Soziokratie http://www.soziokratie.org = multiple I.a' ohne P-Skala
+* z.B. [Soziokratie](www.soziokratie.org) = multiple I.a ohne P-Skala
 
 **II.a+a' P-Auswahlkonsensieren1 und 2 (single bottom-up short)**
 * ab 2+NL oder mehr als 3 Optionen mit offener W-Frage, horrizontaler P-Ampelskalierung (AK1) bis mehrstufiger/metrischer P-Skala (AK2), ggf. mit Pro/Contra (z.B. Prägnanz, Priorität oder Passung), mit Nulllösung
@@ -171,7 +171,7 @@ Bei F!xMyRepublic gibt es mit dem Upgrade der Konsensarten 3*2(a/b) Intensitäts
 
 **III.a+a' Vertieftes P-Konsensieren1 und 2 (single bottom-up medium)**
 * mit min. 2 Wiederholungen, offener W-Frage, horrizontaler P-Ampelskalierung  (VK1.1) bis 6 metrische P-Skalen (VK1.2), Pro/Contra, Nulllösung und Wider­standsanalysen
-* Bsp.: iP7-Upgrade; AK2 www.konsensieren.eu ohne Iteration und P-Skalen
+* Bsp.: iP7-Upgrade; vgl. AK2 www.konsensieren.eu ohne Iteration und P-Skalen
 
 **III.a'' Vertieftes P-Konsensieren3 (single bottom-up intensive)**
 
