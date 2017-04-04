@@ -12,16 +12,16 @@ _Abb. 1: Grafik Eisberg-Modell cc by Janonymous & Bestenfalls_
 
 Für eine intelligente Selbstorganisation und nachhaltiges Handeln sowie zur Bewusstwerdung des Dunkelfelds – der Eisbergfläche unter Wasser – bedarf es einer virtuellen Leinwand für Vernunft und Gemeinwohl, die sensibel die wichtigsten Bedürfnisse, Problemmerkmale und Ziele der Basis abbildet und auf der man Lösungen u.a. anhand ihrer Priorität und zielspezifischen Passung diskutieren, optimieren und abstimmen kann.
 
-Mit F!xMyRepublic wird die Qualität von Informationen, Vorschlägen und Argumenten anhand von 6+i Vernunftskriterien erfragt, gemessen und optimiert (siehe Abb.2), die wiederum 2 Dimensionen des Gemeinwohls (G.) zugeordnet werden können: P+ (Wohlsein/Glück) und P- (Unwohlsein/Schmerz). Die Eignung von Personen (P5) wird in der ersten Prototyp-Version von F!xMyRepublic noch nicht erfasst.
+Mit F!xMyRepublic wird die Qualität von Informationen, Vorschlägen und Argumenten anhand von 6+i Vernunftskriterien erfragt, gemessen und optimiert (siehe Abb.2), die wiederum 2 Dimensionen des Gemeinwohls (G.) zugeordnet werden: P+ (Wohlsein/Glück) und P- (Unwohlsein/Schmerz). Die Eignung von Personen (P5) wird in der ersten Prototyp-Version von F!xMyRepublic noch nicht erfasst.
 
 _Abb. 2. Modell und Fragen zur Messung von Vernunft (iP7) & Gemeinwohl (P+/P-) by Janonymous_
 
 ![Modell zur Messung von Vernunft & Gemeinwohl by Janonymous](http://www.bilder-hochladen.net/files/m0ha-4-9be5.jpeg)
 
-Das Modell für's Gemeinwohl in F!xMyRepublic enthält auch eine Glücksformel und eine Demokratiedefinition. Unter Implikation der Arithmetik von Strukturgleichungsmodellen in der Psychologie lautet die dem iP7-Modell zugrunde liegende Glücksformel vereinfacht:
+Das Modell für's Gemeinwohl in F!xMyRepublic enthält auch eine Glücksformel und eine Demokratie-Definition. Unter Implikation der Arithmetik von Strukturgleichungsmodellen in der Psychologie lautet die dem iP7-Modell zugrunde liegende Glücksformel vereinfacht:
 
 _„Glück entsteht aus einem Meer der Möglichkeiten (P6) durch Selbstaktualisierung (i) von konkretem (P1) Fortschritt (P2) in selbstrelevanter (P3), selbstähnlicher (P4) Kraft (P6).“_
 
-Damit einher geht ein allgemein humanistisches Verständnis von Mensch, Demokratie und Gemeinwohl:
+Damit einher geht ein Rational-Choice-Ansatz und ein allgemein humanistisches Verständnis von Mensch, Demokratie und Gemeinwohl:
 
 _"In einer echten Demokratie strebt der Mensch gleichberechtigt, frei und solidarisch danach, Schmerz zu vermeiden und Glück zu vermehren."_
