@@ -1,5 +1,5 @@
 # Projekt F!xMyRepublic
-## Von der Stillen Revolution der kollektiven Intelligenz
+## Über die Stille Revolution der kollektiven Intelligenz
 d!sco ontology network / K32
 
 **- Kurzversion -**
