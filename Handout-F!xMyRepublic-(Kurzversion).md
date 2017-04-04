@@ -10,7 +10,7 @@ _Abbildung 1: Grafik Eisberg-Modell cc by Janonymous & Bestenfalls_
 
 ![Abb. 1: Grafik Eisberg-Modell cc by janonymous & bestenfalls](http://www.bilder-hochladen.net/files/big/m0ha-6-0ff0.jpg)
 
-**F!xMyRepublic** bildet dabei genau die sensible Phase einer freien Meinungs- und Willensbildung ab, die beim aktuellen Republik-Standard intransparent "im Dunkeln" abläuft (s. Abb. 1 Eisbergteil unter Wasser). 
+**F!xMyRepublic** bildet genau die sensible Phase einer freien Meinungs- und Willensbildung ab, die beim aktuellen Republik-Standard intransparent "im Dunkeln" abläuft (s. Abb. 1 Eisbergteil unter Wasser). 
 
 Für eine intelligente Selbstorganisation und nachhaltiges Handeln sowie zur Bewusstwerdung des Dunkelfelds – der Eisbergfläche unter Wasser – bedarf es einer virtuellen Leinwand für Vernunft und Gemeinwohl, die sensibel die wichtigsten Bedürfnisse, Problemmerkmale und Ziele der Basis abbildet und auf der man Lösungen u.a. anhand ihrer problem- und zielspezifischen Qualität diskutieren, optimieren und abstimmen kann.
 
