@@ -255,19 +255,19 @@ _Abbildung 3. Fragen zum iP7-Modell mit 2 Dimensionen des Gemein­wohls P+ und P
 
 Diese 7+1 ganzheitlichen P-Vernunftskriterien werden auf extra P-Skalen (u.a. mit seman­tischen Differenzialen von -5 bis +5 beantwortet und sind in unserem Modell wiederum zwei gegensätzlichen (latenten) Valenz- oder Gemeinwohldimensionen P+ und P- zugeordnet, die im positiven und im negativen das Allgemeinbefinden oder Gemeinwohl einer Person oder Gemeinschaft bzw. den Wert von Objekten auf einer inneren Leinwand widerspiegeln. P+ und P- können nach der Feldtheorie mit mehr oder weniger starker (An-) Spannung und positiven oder negativen Gefühlen einhergehen.
 
-Die zugehörige, empirisch-fundierte Definition von echter Demokratie lautet: „In einer echten Demokratie strebt der Mensch gleichberechtigt, frei und solidarisch danach, Schmerz (P-) zu vermeiden und Glück (P+) zu vermehren.“ F!xMyRepublic enthält dafür 6 Vernunftskriterien zur Erfassung und Optimierung der Qualität von Ideen, die wiederum 2 übergreifenden Dimensionen des Gemeinwohls P+ und P- zugeordnet sind.
-
-Zur transparenten Abbildung des Diskussionsverlaufs sind den P-Kriterien zudem unter­schied­liche Farben zugeordnet, sodass sowohl die mögliche Komplexität als auch der Verlauf der Optimierung von Argumenten übersichtlich dargestellt werden können.
-
 Das Modell für Vernunft und Gemeinwohl in F!xMyRepublic besagt, dass es für nach­haltiges, gemeinwohlorientiertes Entscheiden, insbesondere bei wichtigen Problemen und Fragestellungen, intensiverer Diskussion und Konsensfindung bedarf, die sich auf verschie­dene Vernunftskriterien, wie z.B. Wichtigkeit (P3a), Genauigkeit (P1), Passung (P3), Progressivität (P2) und Potential (P6) beziehen. Dabei messen wir mit F!xMy­Republic nicht nur Widerstände, sondern konkrete Qualitäten des psychologischen Feldes bzw. des Lebensraums (Lewin 1951) einer Person oder Gruppe. Die (Veränderungs-) Motivation oder Prioritäten messen wir z.B. als zwei einander entgegengesetzte Kräfte: Dem Ausmaß der Abstoßung von einem unangenehen IST-Zustand und dem Ausmaß der Anziehung hin zu einem angestrebten, angenehmeren SOLL-Zustand.
 
 _Abbildung 4. iP7-Modell für Gemeinwohl (G.) anhand 7+i Vernunftskriterien und 2 Dimensionen des Gemeinwohls P+ und P-._
 
 ![iP7-Modell für Vernunft & Gemeinwohl by Janonymous](http://www.bilder-hochladen.net/files/big/m0ha-a-fcee.jpeg)
 
+F!xMyRepublic enthält dafür 6 Vernunftskriterien zur Erfassung und Optimierung der Qualität von Ideen, die wiederum 2 übergreifenden Dimensionen des Gemeinwohls P+ und P- zugeordnet sind. Zur transparenten Abbildung des Diskussionsverlaufs sind den P-Kriterien zudem unter­schied­liche Farben zugeordnet, sodass sowohl die mögliche Komplexität als auch der Verlauf der Optimierung von Argumenten übersichtlich dargestellt werden können.
+
 Das iP7-Modell für F!xMyRepublic enthält auch eine Glücksformel. Unter Implikation der Arithmetik von Strukturgleichungsmodellen in der Psychologie lautet die dem iP7-Modell zugrunde liegende Glücksformel vereinfacht:
 
 _„Glück entsteht aus einem Meer der Möglichkeiten (P6) durch Selbstaktualisierung (i) von konkretem (P1) Fortschritt (P2) in selbstrelevanter (P3), selbstähnlicher (P4) Kraft (P6).“_
+
+Dem zugrunde liegt ein ganzheitlicher Rational-Choice-Ansatz und ein allgemein humanistisches Verständnis von Mensch, Demokratie und Gemeinwohl:_ „In einer echten Demokratie strebt der Mensch gleichberechtigt, frei und solidarisch danach, Schmerz (P-) zu vermeiden und Glück (P+) zu vermehren.“ _
 
 ## Referenzen
 
