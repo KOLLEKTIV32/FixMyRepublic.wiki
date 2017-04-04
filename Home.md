@@ -1,1 +1,1 @@
-Welcome to the FixMyRepublic wiki!
+Welcome to the F!xMyRepublic wiki!
