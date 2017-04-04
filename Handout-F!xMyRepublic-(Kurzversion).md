@@ -18,7 +18,7 @@ Bei F!xMyRepublic wird die Qualität von Informationen, Vorschlägen und Argumen
 
 _Abbildung 2. Modell und Fragen zur Messung von Vernunft (iP7) & Gemeinwohl (P+/P-) by Janonymous_
 
-![Modell zur Messung von Vernunft & Gemeinwohl by Janonymous](http://www.bilder-hochladen.net/files/m0ha-4-9be5.jpeg)
+![Modell zur Messung von Vernunft & Gemeinwohl by Janonymous](http://www.bilder-hochladen.net/files/m0ha-9-6e99.jpeg)
 
 Das Modell für's Gemeinwohl in F!xMyRepublic enthält auch eine Glücksformel und eine Demokratie-Definition. Unter Implikation der Arithmetik von Strukturgleichungsmodellen in der Psychologie lautet die dem iP7-Modell zugrunde liegende Glücksformel vereinfacht:
 
