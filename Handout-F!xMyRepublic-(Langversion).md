@@ -190,7 +190,7 @@ In der praktischen Umsetzung der intensiveren Bottom-Up-Verfahren fließen jedoc
 
 ### Phasen-/Stationenkonzept
 
-Ähnlich wie beim Schnell- und Auswahlkonsensieren, legen wir allen Verfahren und Diskussionsgegenständen (Items) unabhängig von der Intensität ein Zwei-Phasenkonzept zugrunde. Dies besteht aus einer Informationsphase und einer Diskussionsphase mit jeweils 2 bis 3 Stationen, die mit zunehmender Tiefe des Konsensverfahrens zunehmend intensiver und umfangreicher werden:
+Ähnlich wie beim Schnell- und Auswahlkonsensieren, legen wir allen Verfahren und Diskussionsgegenständen (Items) unabhängig von der Intensität ein Zwei-Phasenkonzept zugrunde. Dies besteht aus einer Informationsphase und einer Diskussionsphase mit jeweils mehreren Stationen, die mit zunehmender Tiefe des Konsensverfahrens zunehmend intensiver und umfangreicher werden:
 
 **I. Info-Phase**
 * Topic: Frage(n) formulieren a-z (Item 1a-z)
@@ -215,12 +215,12 @@ Die Diskussionsphase kann je nach Tiefe der Konsensverfahren 2 bis 5 Stationen h
 * Auswertung der Ergebnisse
 * o. Auswertung' & Test: Kontrolle der Ergebnis-/Informationsqualität
 
-In der Diskussionsphase werden Vorschläge (d.h.Nulllösung und Alternativen) ggf. sortiert, bewertet und optimiert, dann abgestimmt und ggf. ausgewertet, d.h. es wird via Priorität oder Passung ein Meinungsbild erstellt. Wird ein ggf. vorher festgelegter Standard der Ergebnis- oder Informationsqualität nicht erreicht, wird das Phasenkonzept erneut durchlaufen und die Konsensierung zunehmend vertieft.
+In der Diskussionsphase werden Vorschläge (d.h.Nulllösung und Alternativen) ggf. sortiert, bewertet und optimiert, dann abgestimmt und ausgewertet, d.h. es wird via Priorität oder Passung ein Meinungsbild erstellt. Wird ein ggf. vorher festgelegter Standard der Ergebnis- oder Informationsqualität nicht erreicht, wird das Phasenkonzept erneut durchlaufen und die Konsensierung zunehmend vertieft.
 
-In der Diskussionsphase beim P-Auswahlkonsensieren werden nur Prioritäten oder Ziel-Passung abgestimmt und zu einem Meinungsbild verarbeitet. Beim vertieften P-Konsensieren gibt es zusätzliche Optimierungsrunden, durch die das Phasenkonzept bis zum finalen Stimmungsbild mehrmals durchlaufen wird. Beim vertieften Konsensieren1 z.B. werden in der Diskussionsphase beim 1. Durchlauf die Lösungsvorschläge nach Ähnlichkeit sortiert, Pros und Contras gesammelt und mittels P-Kriterien hinsichtlich korrekter und prägnanter Formulierung und hinsichtlich Fortschrittlichkeit und Erfolgserwartung verbessert. Erst beim 2. Durchlauf werden dann die Bewertungen für ein finales Stimmungsbild für diejenigen Optionen eingeholt, die im Durchschnitt nicht als falsch oder unpräzise bewertet wurden..
+In der Diskussionsphase beim P-Auswahlkonsensieren werden nur Prioritäten oder Ziel-Passung abgestimmt und zu einem Meinungsbild verarbeitet. Beim vertieften P-Konsensieren gibt es zusätzliche Optimierungsrunden, durch die das Phasenkonzept bis zum finalen Stimmungsbild mehrmals durchlaufen wird. Beim vertieften Konsensieren1 z.B. werden in der Diskussionsphase beim 1. Durchlauf die Lösungsvorschläge nach Ähnlichkeit sortiert, Pros und Contras gesammelt und mittels P-Kriterien hinsichtlich korrekter und prägnanter Formulierung und hinsichtlich Fortschrittlichkeit und Erfolgserwartung verbessert. Erst beim 2. Durchlauf werden dann die Bewertungen für ein finales Stimmungsbild für diejenigen Optionen eingeholt, die im Durchschnitt nicht als falsch oder unpräzise bewertet wurden.
 
 Beim vertieften P-Konsensieren2 können zudem auch Pros und Contras diskutiert und optimiert werden. Das heißt, es können verschiedene Aktionen, z.B. Verständnisfragen, Bewertungen und Optimierungen anhand der P-Kriterien vorgenommen werden, die sich mit Begründung auf a) Fragestellung, b) Lösungsvorschläge und c) unterge­ordnete Argumente beziehen: 
-* optional: Bewertung von Richtigkeit vs. Falschheit (Perver­tierung) und der Prägnanz des Arguments + ggf. Optimierung bei Durchschnitt oder Maximum < 0.
+* optional: Bewertung von Richtigkeit vs. Falschheit (Perver­tierung) und der Prägnanz des Arguments + ggf. Optimierung v.a. bei Durchschnitt oder Maximum < 0.
 * optional: Bewertung von Fortschrittlichkeit (Pro­gres­sivität) sowie Chancen, Risiken und Nebenwirkungen (Potential) + ggf. Optimierung bei Durchschnitt oder Maximum < 0.
 * obligatorisch: Nach der Optimierung erfolgt final die zentrale Bewertung anhand Priorität oder Passung.
 
