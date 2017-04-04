@@ -10,9 +10,9 @@ _Abb. 1: Grafik Eisberg-Modell cc by Janonymous & Bestenfalls_
 
 **F!xMyRepublic** bildet dabei genau die sensible Phase einer freien Meinungs- und Willensbildung ab, die beim aktuellen Republik-Standard intransparent "im Dunkeln" abläuft (s. Abb. 1 Eisbergteil unter Wasser). 
 
-Für eine intelligente Selbstorganisation und nachhaltiges Handeln sowie zur Bewusstwerdung des Dunkelfelds – der Eisbergfläche unter Wasser – bedarf es einer virtuellen Leinwand für Vernunft und Gemeinwohl, die sensibel die wichtigsten Bedürfnisse, Problemmerkmale und Ziele der Basis abbildet und auf der man Lösungen anhand ihrer Priorität und zielspezifischen Passung diskutieren, optimieren und abstimmen kann.
+Für eine intelligente Selbstorganisation und nachhaltiges Handeln sowie zur Bewusstwerdung des Dunkelfelds – der Eisbergfläche unter Wasser – bedarf es einer virtuellen Leinwand für Vernunft und Gemeinwohl, die sensibel die wichtigsten Bedürfnisse, Problemmerkmale und Ziele der Basis abbildet und auf der man Lösungen u.a. anhand ihrer Priorität und zielspezifischen Passung diskutieren, optimieren und abstimmen kann.
 
-Mit F!xMyRepublic wird die Qualität von Informationen, Vorschlägen und Argumenten anhand von 6+i Vernunftskriterien erfragt, gemessen und optimiert (siehe Abb.2), die wiederum 2 Dimensionen des Gemeinwohls zugeordnet werden können: P+ (Wohlsein/Glück) und P- (Unwohlsein/Schmerz). Die Eignung von Personen (P5) wird in der ersten Prototyp-Version von F!xMyRepublic noch nicht erfasst.
+Mit F!xMyRepublic wird die Qualität von Informationen, Vorschlägen und Argumenten anhand von 6+i Vernunftskriterien erfragt, gemessen und optimiert (siehe Abb.2), die wiederum 2 Dimensionen des Gemeinwohls (G.) zugeordnet werden können: P+ (Wohlsein/Glück) und P- (Unwohlsein/Schmerz). Die Eignung von Personen (P5) wird in der ersten Prototyp-Version von F!xMyRepublic noch nicht erfasst.
 
 _Abb. 2. Modell und Fragen zur Messung von Vernunft (iP7) & Gemeinwohl (P+/P-) by Janonymous_
 
