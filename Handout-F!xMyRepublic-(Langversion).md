@@ -267,7 +267,9 @@ Das iP7-Modell für F!xMyRepublic enthält auch eine Glücksformel. Unter Implik
 
 _„Glück entsteht aus einem Meer der Möglichkeiten (P6) durch Selbstaktualisierung (i) von konkretem (P1) Fortschritt (P2) in selbstrelevanter (P3), selbstähnlicher (P4) Kraft (P6).“_
 
-Dem zugrunde liegt ein ganzheitlicher Rational-Choice-Ansatz und ein allgemein humanistisches Verständnis von Mensch, Demokratie und Gemeinwohl:_ „In einer echten Demokratie strebt der Mensch gleichberechtigt, frei und solidarisch danach, Schmerz (P-) zu vermeiden und Glück (P+) zu vermehren.“ _
+Dem zugrunde liegt ein ganzheitlicher Rational-Choice-Ansatz und ein allgemein humanistisches Verständnis von Mensch, Demokratie und Gemeinwohl:
+
+_„In einer echten Demokratie strebt der Mensch gleichberechtigt, frei und solidarisch danach, Schmerz (P-) zu vermeiden und Glück (P+) zu vermehren.“_
 
 ## Referenzen
 
