@@ -3,7 +3,7 @@
 d!sco ontology network / K32
 **- Kurzversion -**
 
-**F!xMyRepublic** soll den aktuellen Republik-Standard um neue partizipative Konsensverfahren erweitern und die Qualität von Information, Diskussion und Entscheidungen verbessern. Dafür erweitern wir die Methode des Systemischen Konsensierens, die ihrerseits eine Erweiterung des Republik-Standards ist (siehe Abb.1). Mit zunehmend intensiven Bottom-Up-Konsensverfahren nimmt dabei transparent die Anzahl der kollektiven, geistigen Umdrehungen vor einer Entscheidung zu.
+**F!xMyRepublic** soll den aktuellen Republik-Standard um neue partizipative Konsensverfahren erweitern und die Qualität von Information, Diskussion und Entscheidungen verbessern. Dafür erweitern wir die Methode des Systemischen Konsensierens, die ihrerseits eine Erweiterung des Republik-Standards ist (siehe Abb.1). Mit zunehmend intensiven Bottom-Up-Konsensverfahren nimmt dabei transparent die Anzahl der kollektiven, geistigen Umdrehungen ("Stille Revolution") vor einer Entscheidung zu.
 
 _Abbildung 1: Grafik Eisberg-Modell cc by Janonymous & Bestenfalls_
 
