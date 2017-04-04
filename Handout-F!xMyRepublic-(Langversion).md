@@ -189,7 +189,7 @@ In der praktischen Umsetzung der intensiveren bottom-up-Verfahren fließen jedoc
 
 ### Phasen-/Stationenkonzept
 
-Ähnlich wie beim Schnell- und Auswahlkonsensieren, legen wir allen Verfahren und Diskussionsgegenständen (Items) unabhängig von der Intensität ein Zwei-Phasenkonzept zugrunde, das zudem iteriert und verschachtelt eine Art fraktale Struktur anneh­men kann. Dies besteht aus einer Informationsphase und einer Diskussionsphase mit jeweils 2 bis 3 Stationen, die mit zunehmender Tiefe des Konsensverfahrens zunehmend intensiver und umfangreicher werden:
+Ähnlich wie beim Schnell- und Auswahlkonsensieren, legen wir allen Verfahren und Diskussionsgegenständen (Items) unabhängig von der Intensität ein Zwei-Phasenkonzept zugrunde. Dies besteht aus einer Informationsphase und einer Diskussionsphase mit jeweils 2 bis 3 Stationen, die mit zunehmender Tiefe des Konsensverfahrens zunehmend intensiver und umfangreicher werden:
 
 **I. Info-Phase**
 * 1. Topic: Frage(n) formulieren a-z (Item 1a-z)
