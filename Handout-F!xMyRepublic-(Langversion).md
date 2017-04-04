@@ -192,11 +192,11 @@ In der praktischen Umsetzung der intensiveren Bottom-Up-Verfahren fließen jedoc
 Ähnlich wie beim Schnell- und Auswahlkonsensieren, legen wir allen Verfahren und Diskussionsgegenständen (Items) unabhängig von der Intensität ein Zwei-Phasenkonzept zugrunde. Dies besteht aus einer Informationsphase und einer Diskussionsphase mit jeweils 2 bis 3 Stationen, die mit zunehmender Tiefe des Konsensverfahrens zunehmend intensiver und umfangreicher werden:
 
 **I. Info-Phase**
-* 1) Topic: Frage(n) formulieren a-z (Item 1a-z)
-* 2) Brainstorming: 1-3 Vorschläge machen oder offen sammeln (Items 2a-z) 
+* Topic: Frage(n) formulieren a-z (Item 1a-z)
+* Brainstorming: 1-3 Vorschläge machen oder offen sammeln (Items 2a-z) 
 * o. Brainstorming': offen Vorschläge und Hintergrundinfos sammeln (Items 2+3 a-z)
 * u./o. Brainstorming'': offen Vorschläge, Hintergrundinfos, Stimmungsbilder und Begründungen aus vorauslaufenden Durchgängen sammeln (bzgl. Items 1-3 a-z)
-* ggf. 3.) Test: Verständnis und Informationsqualität erfragen
+* ggf. Test: Verständnis und Informationsqualität erfragen
 
 In der Informationsphase wird die Fragestellung formuliert, entweder in Form einer geschlossenen bzw. Entweder-Oder Frage (top-down) oder in Form einer bzw. mehreren offenen W-Frage(n) (bottom-up). Gleichzeitig oder nacheinander werden in der Informationsphase in unterschiedlichem Maße Lösungsalternativen nebst Hintergrundwissen präsentiert und gesammelt (Brainstorming) und beim vertieften Konsensieren im 2. Durchlauf vorhandene Stimmungsbilder und Widerstände analysiert.
 
@@ -207,11 +207,12 @@ Problemlösungen, Pros und Cons und Formulierungs­vorschläge, die als unpassen
 Auch die Diskussionsphase kann je nach Tiefe der Konsensvefahren 2 bis 3 Stationen haben, die beim vertieften Konsensieren2 auch die Diskussion und Optimierung von Unterargumenten ermöglichen.
 
 **II. Diskussionsphase**
-* 1) Vorschläge und Argumente (z.B. nach (Un-)Ähnlichkeit) sortieren
-* 2) Diskussion: Vorschlag / Vorschläge abstimmen (Priorität/Passung)
+* ggf. Vorschläge und Argumente (z.B. nach (Un-)Ähnlichkeit) sortieren
+* Diskussion: Vorschlag / Vorschläge abstimmen (Priorität/Passung)
 * o. Diskussion': Vorschlagsformulierung bewerten, optimieren, dann abstimmen
 * o. Diskussion'': Formulierung der Vorschläge und Argumente bewerten, optimieren, dann abstimmen
-* ggf. 3) Auswertung & Test: Kontrolle der Diskussions-/Informationsqualität
+* Auswertung der Ergebnisse
+* o. Auswertung & Test: Kontrolle der Diskussions-/Informationsqualität
 
 In der Diskussionsphase werden Vorschläge (d.h.Nulllösung und Alternativen) sortiert, bewertet, optimiert, dann abgestimmt und ausgewertet, d.h. es wird via Priorität oder Passung ein Meinungsbild erstellt. 
 
