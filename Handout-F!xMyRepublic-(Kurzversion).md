@@ -18,6 +18,10 @@ _Abb. 2. Modell und Fragen zur Messung von Vernunft (iP7) & Gemeinwohl (P+/P-) b
 
 ![Modell zur Messung von Vernunft & Gemeinwohl by Janonymous](http://www.bilder-hochladen.net/files/m0ha-4-9be5.jpeg)
 
-Das Modell für's Gemeinwohl in F!xMyRepublic enthält auch eine Glücksformel. Unter Implikation der Arithmetik von Strukturgleichungsmodellen in der Psychologie lautet die dem iP7-Modell zugrunde liegende Glücksformel vereinfacht:
+Das Modell für's Gemeinwohl in F!xMyRepublic enthält auch eine Glücksformel und eine Demokratiedefinition. Unter Implikation der Arithmetik von Strukturgleichungsmodellen in der Psychologie lautet die dem iP7-Modell zugrunde liegende Glücksformel vereinfacht:
 
 _„Glück entsteht aus einem Meer der Möglichkeiten (P6) durch Selbstaktualisierung (i) von konkretem (P1) Fortschritt (P2) in selbstrelevanter (P3), selbstähnlicher (P4) Kraft (P6).“_
+
+Damit einher geht ein allgemein humanistisches Verständnis von Mensch, Demokratie und Gemeinwohl:
+
+_"In einer echten Demokratie strebt der Mensch gleichberechtigt, frei und solidarisch danach, Schmerz zu vermeiden und Glück zu vermehren."_
