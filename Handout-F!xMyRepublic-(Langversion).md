@@ -154,28 +154,27 @@ _cc by Janonymous & Bestenfalls_
 Bei F!xMyRepublic gibt es mit dem Upgrade der Konsensarten 3*2(a/b) Intensitäts- und Komplexitätsstufen von Willensbildungsprozessen von top-down nach bottom-up:
 
 **I.a P-Schnellkonsensieren1 (single top-down short)**
-
 * bei 1 Alternative mit Zustimmungs- oder Einwandsabfrage, 1 Antwortoption, nur „ja, passt“ oder nur „nein, passt nicht“, ohne Nulllösung
 * Schnellkonsensieren1 ohne P-Skala, z.B. Krim-Votum, Republik-Standard
 
-**I.a'+a'' P-Schnellkonsensieren2 und 3 (top-down extended)**
-* mit Entweder-Oder-Frage bei 1-2 Alternativen mit Zustimmungs- und  Einwandsabfrage und P+/P- Abfrage pro Option, z.B. „ja, passt“ oder  „nein, passt nicht“ oder Rangfolge mit vertikaler P-Ampelskalierung, ggf. Pro/Contra, ohne/mit NL=Null­lösung
+**I.a'+a'' P-Schnellkonsensieren2.1 und 2.2 (top-down extended)**
+* mit Entweder-Oder-Frage bei 1-2 Alternativen mit Zustimmungs- und  Einwandsabfrage und P+/P- Abfrage pro Option, z.B. „ja, passt“ oder  „nein, passt nicht“ (SK2.1) oder Rangfolge mit vertikaler P-Ampelskalierung (SK2.2), ggf. Pro/Contra, ohne/mit NL=Null­lösung
 * Schnellkonsensierung2 ohne P-Skala, z.B. +1/-1/unentschieden, Republik-Standard
 
 **I.b-b'' Multiples P-Schnellkonsensieren (Multiple top-down)**
 * z.B. [Soziokratie](www.soziokratie.org) = multiple I.a ohne P-Skala
 
-**II.a+a' P-Auswahlkonsensieren1 und 2 (single bottom-up short)**
-* ab 2+NL oder mehr als 3 Optionen mit offener W-Frage, horrizontaler P-Ampelskalierung (AK1) bis mehrstufiger/metrischer P-Skala (AK2), ggf. mit Pro/Contra (z.B. Prägnanz, Priorität oder Passung), mit Nulllösung
+**II.a+a' P-Auswahlkonsensieren1.1 und 1.2 (single bottom-up short)**
+* ab 2+NL oder mehr als 3 Optionen mit offener W-Frage, horrizontaler P-Ampelskalierung (AK1.1) bis mehrstufiger/metrischer P-Skala (AK1.2), ggf. mit Pro/Contra (z.B. Prägnanz, Priorität oder Passung), mit Nulllösung
 * z.B. AK2 = www.konsensieren.eu ohne P-Skalen
 
-**III.a+a' Vertieftes P-Konsensieren1 und 2 (single bottom-up medium)**
+**III.a+a' Vertieftes P-Konsensieren1.1 und 1.2 (single bottom-up medium)**
 * mit min. 2 Wiederholungen, offener W-Frage, horrizontaler P-Ampelskalierung  (VK1.1) bis 6 metrische P-Skalen (VK1.2), Pro/Contra, Nulllösung und Wider­standsanalysen
 * Bsp.: iP7-Upgrade; vgl. AK2 www.konsensieren.eu ohne Iteration und P-Skalen
 
-**III.a'' Vertieftes P-Konsensieren3 (single bottom-up intensive)**
+**III.a'' Vertieftes P-Konsensieren2 (single bottom-up intensive)**
 
-* Mit min. 2 Wiederholungen, offener W-Frage, bis 6+i metrische P-Skalen (VK), Messung der Informationsqualität, Pro/Contra, Widerstandsanalysen sowie Konsens­maßstab und (Info-) Qualitätssicherung von Argumenten
+* Mit min. 2 Wiederholungen, offener W-Frage, bis 6+i metrische P-Skalen (VK2), Messung der Informationsqualität, Pro/Contra, Widerstandsanalysen sowie Konsens­maßstab und (Info-) Qualitätssicherung von Argumenten
 * iP7-Upgrade (ohne Personenwahl-Parameter zur Power)
 
 **II.b - III.b'' P-KonsensCafé (multiple bottom-up short, medium, intensive)**
