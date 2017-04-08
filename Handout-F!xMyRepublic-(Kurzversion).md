@@ -4,7 +4,7 @@ d!sco ontology network / K32
 
 **- Kurzversion -**
 
-**F!xMyRepublic** soll den aktuellen Republik-Standard um neue partizipative Konsensverfahren erweitern und die Qualität von Information, Diskussion und Entscheidungen verbessern. Dafür erweitern wir die Methode des Systemischen Konsensierens, die ihrerseits eine Erweiterung des Republik-Standards ist (siehe Abb.1). Mit zunehmend intensiven Bottom-Up-Konsensverfahren (von unten nach oben, der Wurzel ausgehend) nimmt dabei transparent die Anzahl der kollektiven, geistigen Umdrehungen ("Stille Revolution") vor einer Entscheidung zu.
+**F!xMyRepublic** soll den aktuellen Republik-Standard um neue partizipative Konsensverfahren erweitern und die Qualität von Information, Diskussion und Entscheidungen verbessern. Dafür erweitern wir die Methode des Systemischen Konsensierens, die ihrerseits eine Erweiterung des Republik-Standards ist (siehe Abb.1). Mit zunehmend intensiven Bottom-Up-Konsensverfahren (von.. unten nach oben, der Wurzel ausgehend) nimmt dabei transparent die Anzahl der kollektiven, geistigen Umdrehungen ("Stille Revolution") vor einer Entscheidung zu.
 
 _Abbildung 1: Eisberg-Modell cc by Janonymous & Bestenfalls_
 
@@ -16,7 +16,7 @@ Für eine intelligente Selbstorganisation und nachhaltiges Handeln sowie zur Bew
 
 Bei F!xMyRepublic wird die Qualität von Informationen, Vorschlägen und Argumenten anhand von 6+i Vernunftskriterien erfragt, gemessen und optimiert (siehe Abb.2), die wiederum 2 Dimensionen des Gemeinwohls (G.) zugeordnet werden: P+ (Wohlsein/Glück) und P- (Unwohlsein/Schmerz). Die Eignung von Personen (P5) wird in der ersten Prototyp-Version von F!xMyRepublic noch nicht erfasst.
 
-_Abbildung 2. Modell und Fragen zur Messung von Vernunft (iP7) & Gemeinwohl (P+/P-) _
+_Abbildung 2. Modell und Fragen zur Messung von Vernunft (iP7) & Gemeinwohl (P+/P-)_
 
 ![Modell zur Messung von Vernunft & Gemeinwohl by Janonymous](http://www.bilder-hochladen.net/files/m0ha-9-6e99.jpeg)
 
