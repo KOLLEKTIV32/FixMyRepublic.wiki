@@ -6,13 +6,13 @@ d!sco ontology network / K32
 
 **F!xMyRepublic** soll den aktuellen Republik-Standard um neue partizipative Konsensverfahren erweitern und die Qualität von Information, Diskussion und Entscheidungen verbessern. Dafür erweitern wir die Methode des Systemischen Konsensierens, die ihrerseits eine Erweiterung des Republik-Standards ist (siehe Abb.1). Mit zunehmend intensiven Bottom-Up-Konsensverfahren (von unten nach oben) nimmt dabei transparent die Anzahl der kollektiven, geistigen Umdrehungen ("Stille Revolution") vor einer Entscheidung zu.
 
-_Abbildung 1: Grafik Eisberg-Modell cc by Janonymous & Bestenfalls_
+_Abbildung 1: Eisberg-Modell cc by Janonymous & Bestenfalls_
 
 ![Abb. 1: Grafik Eisberg-Modell cc by janonymous & bestenfalls](http://www.bilder-hochladen.net/files/big/m0ha-6-0ff0.jpg)
 
 **F!xMyRepublic** bildet genau die sensible Phase einer freien Meinungs- und Willensbildung ab, die beim aktuellen Republik-Standard intransparent "im Dunkeln" abläuft (s. Abb. 1 Eisbergteil unter Wasser). 
 
-Für eine intelligente Selbstorganisation und nachhaltiges Handeln sowie zur Bewusstwerdung des Dunkelfelds – der Eisbergfläche unter Wasser – bedarf es einer virtuellen Leinwand für Vernunft und Gemeinwohl, die sensibel die wichtigsten Bedürfnisse, Problemmerkmale und Ziele der Basis abbildet und auf der man Lösungen u.a. anhand ihrer problem- und zielspezifischen Qualität diskutieren, optimieren und abstimmen kann.
+Für eine intelligente Selbstorganisation und nachhaltiges Handeln sowie zur Bewusstwerdung des Dunkelfelds – der Eisbergfläche unter Wasser – bedarf es einer virtuellen Leinwand für Vernunft und Gemeinwohl, die sensibel die wichtigsten Bedürfnisse, Problemmerkmale und Ziele der Basis abbildet und mit der man Lösungen transparent anhand ihrer problem- und zielspezifischen Passung diskutieren, optimieren und abstimmen kann.
 
 Bei F!xMyRepublic wird die Qualität von Informationen, Vorschlägen und Argumenten anhand von 6+i Vernunftskriterien erfragt, gemessen und optimiert (siehe Abb.2), die wiederum 2 Dimensionen des Gemeinwohls (G.) zugeordnet werden: P+ (Wohlsein/Glück) und P- (Unwohlsein/Schmerz). Die Eignung von Personen (P5) wird in der ersten Prototyp-Version von F!xMyRepublic noch nicht erfasst.
 
