@@ -16,7 +16,7 @@ Für eine intelligente Selbstorganisation und nachhaltiges Handeln sowie zur Bew
 
 Bei F!xMyRepublic wird die Qualität von Informationen, Vorschlägen und Argumenten anhand von 6+i Vernunftskriterien erfragt, gemessen und optimiert (siehe Abb.2), die wiederum 2 Dimensionen des Gemeinwohls (G.) zugeordnet werden: P+ (Wohlsein/Glück) und P- (Unwohlsein/Schmerz). Die Eignung von Personen (P5) wird in der ersten Prototyp-Version von F!xMyRepublic noch nicht erfasst.
 
-_Abbildung 2. Modell und Fragen zur Messung von Vernunft (iP7) & Gemeinwohl (P+/P-) by Janonymous_
+_Abbildung 2. Modell und Fragen zur Messung von Vernunft (iP7) & Gemeinwohl (P+/P-) _
 
 ![Modell zur Messung von Vernunft & Gemeinwohl by Janonymous](http://www.bilder-hochladen.net/files/m0ha-9-6e99.jpeg)
 
