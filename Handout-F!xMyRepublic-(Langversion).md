@@ -22,7 +22,7 @@ Für Lernen und Wissenserwerb, Medienkompetenz, Motivation, Zufriedenheit und Mo
 
 Wir wollen mit F!xMyRepublic transparent die Anzahl der geistigen Umdrehungen ( bzw. die „Stillen Revolutionen“) im Vorfeld einer Entscheidung steigern und mittels einer vir­tuellen Leinwand zum Lebensraum der Menschen die Qualität von Diskussionen und Entscheidungen verbessern.
 
-Im Folgenden stellen wir euch die zentralen Grundlangen für die F!xMyRepublic-Plattform vor und einen Teil der Verbesserungen.
+Im Folgenden stellen wir euch die zentralen Grundlagen für die F!xMyRepublic-Plattform vor und einen Teil der Verbesserungen.
 
 
 ## 2. Zum Republik-Standard
