@@ -264,7 +264,7 @@ F!xMyRepublic enthält 6 Vernunftskriterien zur Erfassung und Optimierung der Qu
 
 Das iP7-Modell für F!xMyRepublic enthält auch eine Glücksformel. Unter Implikation der Arithmetik von Strukturgleichungsmodellen in der Psychologie lautet die dem iP7-Modell zugrunde liegende Glücksformel vereinfacht:
 
-_„Glück entsteht aus einem Meer der Möglichkeiten (P6) durch Selbstaktualisierung (i) von konkretem (P1) Fortschritt (P2) in selbstrelevanter (P3), selbstähnlicher (P4) Kraft (P6).“_
+_„Glück entsteht aus einem Meer der Möglichkeiten (P6) durch Selbstaktualisierung (i) von konkretem (P1) Fortschritt (P2) in selbstrelevanter (P3), selbstähnlicher (P4) Kraft (P5).“_
 
 Dem zugrunde liegt ein ganzheitlicher Rational-Choice-Ansatz und ein allgemein humanistisches Verständnis von Mensch, Demokratie und Gemeinwohl:
 
