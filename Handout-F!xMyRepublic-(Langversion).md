@@ -280,9 +280,7 @@ Dörner, D. (1999). Bauplan für eine Seele. 2. Auflage, Rowohlt Taschenbuch Ver
 
 Lewin (1951). Feldtheorie in den Sozialwissenschaften. In: Carl-Friedrich Graumann 1982 (Hrsg.). Feldtheorie. Band 4. Verlag Hans Huber Bern.
 
-Kuhl, J. & Quirin, M. (2011). Seven Steps Toward Freedom and Two Ways to Lose It: Overcoming Limitations of Intentionality Through Self-Confrontational Coping with Stress. In: Social Psychology, 42(1):74-84. online frei verfügbar unter:
-
-https://www.researchgate.net/publication/251707553_Seven_Steps_Toward_Freedom_and_Two_Ways_to_Lose_It_Overcoming_Limitations_of_Intentionality_Through_Self-Confrontational_Coping_with_Stress
+Kuhl, J. & Quirin, M. (2011). Seven Steps Toward Freedom and Two Ways to Lose It: Overcoming Limitations of Intentionality Through Self-Confrontational Coping with Stress. In: Social Psychology, 42(1):74-84. [Online-Ressource](https://www.researchgate.net/publication/251707553_Seven_Steps_Toward_Freedom_and_Two_Ways_to_Lose_It_Overcoming_Limitations_of_Intentionality_Through_Self-Confrontational_Coping_with_Stress)
 
 Miller, G. A./Galanter, E./Pribram, K. A. (1960) Plans and the structure of behavior, Holt, Rhinehart, & Winston. New York.
 
@@ -294,8 +292,8 @@ Schrotta (2011): Wie wir klüger entscheiden: einfach - schnell - konfliktlösen
 
 Stöcker, H. (2000). Taschenbuch der Physik. 4. Auflage, Verlag Harri Deutsch, Frankfurt am Main.
 
-Tschacher, W. (1997). Prozessgestalten. Göttingen: Hogrefe.
+Tschacher, W. (1997). Prozessgestalten. Göttingen: Hogrefe. [Link Buchvorstellung](http://www.systemagazin.de/buecher/neuvorstellungen/2007/01/tschacher_prozessgestalten.php)
 
-Visotschnig, E. & Visotschnig, V. (2016). Einführung in Systemisches Konsensieren. Online-Ressource: http://www.sk-prinzip.eu/wp-content/uploads/2016/12/Einf%C3%BChrung-in-systemisches-Konsensieren-2.pdf
+Visotschnig, E. & Visotschnig, V. (2016). Einführung in Systemisches Konsensieren. [Online-Ressource](http://www.sk-prinzip.eu/wp-content/uploads/2016/12/Einf%C3%BChrung-in-systemisches-Konsensieren-2.pdf)
 
-Wehner, B. (2007). Abschied von der Macht der Mehrheit? Online-Ressource: www.reformforum-neopolis.de/files/abschied_von_der_macht_der_mehrheit.pdf
+Wehner, B. (2007). Abschied von der Macht der Mehrheit? [Online-Ressource](www.reformforum-neopolis.de/files/abschied_von_der_macht_der_mehrheit.pdf)
