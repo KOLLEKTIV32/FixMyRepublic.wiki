@@ -225,7 +225,7 @@ Beim vertieften P-Konsensieren2 können zudem auch Pros und Contras diskutiert u
 
 Diejenigen Probleme, Ziele und Aktionen, die den geringsten qualitätsspezifischen Widerstand haben bzw. die mit den höchsten Prioritäts- und Passungswerten, kommen dem Konsens am nächsten und haben den größten Stellenwert für die Behandlung und Umsetzung in der Praxis.
 
-Die resultierenden P-Werte aus den Bottom-Up-Konsensverfahren können in qualitätsspezifische Mehrheitsquoren auf niedrigster Informationsebene runtergebrochen werden. Der Unterschied zum Republik-Standard ist dabei der, dass vorher nicht künstlich polarisiert und Qualität gemessen wurde, und dass das resultierende Mehrheitsergebnis etwas über die Qualität des Abstimmungsgegenstands, also die Passgenauigkeit oder Wichtigkeit aussagt, während qualitätsunspezifische Mehrheiten nach Republik-Standard vor allem Auskunft darüber geben, wie gut (qualitätsunabhängig) die Manipulation funktioniert hat.
+Die resultierenden P-Werte aus den neuen P-Konsensverfahren können in qualitätsspezifische Mehrheitsergebnisse auf niedrigster Informationsebene runtergebrochen werden. Der Unterschied zum Republik-Standard ist dabei der, dass vorher nicht künstlich polarisiert und Qualität gemessen wurde, wodurch das resultierende Mehrheitsergebnis etwas über die Qualität des Abstimmungsgegenstands aussaget, also z.B. die Passgenauigkeit oder Wichtigkeit, während qualitätsunspezifische Mehrheiten nach Republik-Standard vor allem Auskunft darüber geben, wie gut (qualitätsunabhängig) die Manipulation von oben funktioniert hat.
 
 
 ## 7. Transparente Benutzerführung
