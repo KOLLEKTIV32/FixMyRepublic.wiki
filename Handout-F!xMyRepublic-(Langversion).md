@@ -207,7 +207,7 @@ Problemlösungen, Pros und Cons und Formulierungs­vorschläge, die als unpassen
 Die Diskussionsphase kann je nach Tiefe der Konsensverfahren 2 bis 5 Stationen haben, die beim vertieften Konsensieren2 auch die Diskussion und Optimierung von Unterargumenten ermöglichen.
 
 **II. Diskussionsphase**
-* ggf. Vorschläge und Argumente (z.B. nach (Un-)Ähnlichkeit) sortieren
+* ggf. Vorschläge und Argumente sortieren (z.B. nach Un-/Ähnlichkeit)
 * Diskussion: Vorschlag / Vorschläge abstimmen (Priorität/Passung)
 * o. Diskussion': Vorschlagsformulierung bewerten, optimieren, dann abstimmen
 * o. Diskussion'': Formulierung der Vorschläge und Argumente bewerten, optimieren, dann abstimmen
@@ -224,6 +224,8 @@ Beim vertieften P-Konsensieren2 können zudem auch Pros und Contras diskutiert u
 * obligatorisch: Nach der Optimierung erfolgt final die zentrale Bewertung anhand Priorität oder Passung.
 
 Diejenigen Probleme, Ziele und Aktionen, die den geringsten qualitätsspezifischen Widerstand haben bzw. die mit den höchsten Prioritäts- und Passungswerten, kommen dem Konsens am nächsten und haben den größten Stellenwert für die Behandlung und Umsetzung in der Praxis.
+
+Die resultierenden P-Werte aus den Bottom-Up-Konsensverfahren können in qualitätsspezifische Mehrheitsquoren auf niedrigster Informationsebene runtergebrochen werden. Der Unterschied zum Republik-Standard ist dabei der, dass vorher nicht künstlich polarisiert und Qualität gemessen wurde, und dass das resultierende Mehrheitsergebnis etwas über die Qualität des Abstimmungsgegenstands, also die Passgenauigkeit oder Wichtigkeit aussagt, während qualitätsunspezifische Mehrheiten nach Republik-Standard vor allem Auskunft darüber geben, wie gut (qualitätsunabhängig) die Manipulation funktioniert hat.
 
 
 ## 7. Transparente Benutzerführung
@@ -284,7 +286,7 @@ Kuhl, J. & Quirin, M. (2011). Seven Steps Toward Freedom and Two Ways to Lose It
 
 Miller, G. A./Galanter, E./Pribram, K. A. (1960) Plans and the structure of behavior, Holt, Rhinehart, & Winston. New York.
 
-Piaget, J. (1992). Biologie und Erkenntnis. Über die Beziehungen zwischen organischen Regulationen und kognitiven Prozessen, Frankfurt am Main 1992, 8-11.
+Piaget, J. (1992). Biologie und Erkenntnis. Über die Beziehungen zwischen organischen Regulationen und kognitiven Prozessen, Frankfurt am Main 1992.
 
 Schrotta, P. & Visotschnig (2009): Systemisches Konsensieren: Der Schlüssel zum gemeinsamen Erfolg, DANKE-Verlag.
 
