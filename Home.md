@@ -13,6 +13,6 @@ Eine freie Meinung haben, heißt also nicht, dass man alles sagen kann, was man 
 
 ### Referenzen
 
-Lewin, K. (1951). Feldtheorie in den Sozialwissenschaften. In: Carl-Friedrich Graumann 1982 (Hrsg.). Feldtheorie. Band 4. Verlag Hans Huber Bern., S. 174.
-
 Kuhl, J. & Quirin, M. (2011). Seven Steps Toward Freedom and Two Ways to Lose It: Overcoming Limitations of Intentionality Through Self-Confrontational Coping with Stress. In: Social Psychology, 42(1):74-84. [Online-Ressource](https://www.researchgate.net/publication/251707553_Seven_Steps_Toward_Freedom_and_Two_Ways_to_Lose_It_Overcoming_Limitations_of_Intentionality_Through_Self-Confrontational_Coping_with_Stress)
+
+Lewin, K. (1951). Feldtheorie in den Sozialwissenschaften. In: Carl-Friedrich Graumann 1982 (Hrsg.). Feldtheorie. Band 4. Verlag Hans Huber Bern., S. 174.
