@@ -6,10 +6,12 @@ Ein kleines Vorwort zur Meinungs- und Willenfreiheit:
 
 Meinungsfreiheit wird historisch mit dem Recht übersetzt, seine Meinung frei äußern zu dürfen, setzt aber auch voraus, dass diese frei gebildet wurde.
 
-Eine freie Meinung haben, heißt nicht, alles sagen können, was man auch furzt, sondern den Furz zurückhalten können, auch wenn er oben raus will.
+MEINungsfreiheit setzt voraus, dass sich etwas zu eigen gemacht wurde und sowohl Entwicklung als auch Ausdruck der Meinung frei, d.h. selbstgesteuert und nicht durch Konformitätszwang, Vorurteile, Automatismen und konditionierte Reflexe zustande kam (vgl. Kuhl & Quirin 2011).
 
-MEINungsfreiheit setzt voraus, dass sich etwas zu eigen gemacht wurde und sowohl Entwicklung als auch Ausdruck der Meinung frei, d.h. selbstgesteuert und nicht durch Konformitätszwang, Vorurteile, Automatismen und konditionierte Reflexe zustande kam." Janonymous
+Eine freie Meinung haben, heißt also nicht, alles sagen zu können, was man auch furzt, sondern den Furz zurückhalten zu können, auch wenn er oben raus will.
 
 _„Zunächst heißt Demokratie lernen, daß die Person selber etwas tun muss, anstatt passiv durch die ihr auferlegten Kräfte bewegt zu werden. […] Demokratie lernen [...] ist das Vertrautwerden mit bestimmten Verfahren, wie etwa demjenigen der [demokratisch selbstorganisierten] Gruppenentscheidung.“_ (prägnanzoptimiertes Zitat von K. Lewin 1951). 
 
-Quelle Zitat: Lewin, K. (1951). Feldtheorie in den Sozialwissenschaften. In: Carl-Friedrich Graumann 1982 (Hrsg.). Feldtheorie. Band 4. Verlag Hans Huber Bern., S. 174.
+Referenzen:
+Lewin, K. (1951). Feldtheorie in den Sozialwissenschaften. In: Carl-Friedrich Graumann 1982 (Hrsg.). Feldtheorie. Band 4. Verlag Hans Huber Bern., S. 174.
+Kuhl, J. & Quirin, M. (2011). Seven Steps Toward Freedom and Two Ways to Lose It: Overcoming Limitations of Intentionality Through Self-Confrontational Coping with Stress. In: Social Psychology, 42(1):74-84. [Online-Ressource](https://www.researchgate.net/publication/251707553_Seven_Steps_Toward_Freedom_and_Two_Ways_to_Lose_It_Overcoming_Limitations_of_Intentionality_Through_Self-Confrontational_Coping_with_Stress)
