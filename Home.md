@@ -6,7 +6,7 @@
 
 Meinungsfreiheit wird historisch mit dem Recht übersetzt, seine Meinung frei äußern zu dürfen, setzt aber auch voraus, dass diese frei gebildet wurde. MEINungsfreiheit beruht darauf, dass sich ein Mensch etwas zu eigen gemacht hat und sowohl Entwicklung als auch Ausdruck der Meinung frei, d.h. selbstgesteuert und nicht durch (Konformitäts-) Zwang, Vorurteile, Automatismen und konditionierte Reflexe zustande kam (vgl. Kuhl & Quirin 2011). 
 
-Eine freie Meinung haben, heißt also nicht, dass man alles sagen kann, was man sonst auch pupst, sondern dass man den Pups zurückhalten kann, auch wenn er oben raus will.
+Eine freie Meinung haben, heißt also nicht, dass man alles sagen kann, was man sonst auch pupst, sondern dass man den Pups auch zurückhalten kann, wenn er oben raus will.
 
 „Zunächst heißt [daher] Demokratie lernen, daß die Person selber etwas tun muss, anstatt passiv durch die ihr auferlegten Kräfte bewegt zu werden. [...] Demokratie lernen [...] ist das Vertrautwerden mit bestimmten Verfahren, wie etwa demjenigen der [demokratisch selbstorganisierten] Gruppenentscheidung" (prägnanz- & passungsoptimiert nach K. Lewin 1951).
 
