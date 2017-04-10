@@ -4,7 +4,7 @@
 
 ### Ein kleines Vorwort zur Meinungs- und Willensfreiheit
 
-Meinungsfreiheit wird historisch mit dem Recht übersetzt, seine Meinung frei äußern zu dürfen, setzt aber auch voraus, dass diese frei gebildet wurde. MEINungsfreiheit beruht darauf, dass sich ein Mensch etwas zu eigen gemacht hat und sowohl Entwicklung als auch Ausdruck der Meinung frei, d.h. selbstgesteuert und nicht durch Konformitätszwang, Vorurteile, Automatismen und konditionierte Reflexe zustande kam (vgl. Kuhl & Quirin 2011). 
+Meinungsfreiheit wird historisch mit dem Recht übersetzt, seine Meinung frei äußern zu dürfen, setzt aber auch voraus, dass diese frei gebildet wurde. MEINungsfreiheit beruht darauf, dass sich ein Mensch etwas zu eigen gemacht hat und sowohl Entwicklung als auch Ausdruck der Meinung frei, d.h. selbstgesteuert und nicht durch (Konformitäts-) Zwang, Vorurteile, Automatismen und konditionierte Reflexe zustande kam (vgl. Kuhl & Quirin 2011). 
 
 Eine freie Meinung haben, heißt also nicht, alles sagen zu können, was man sonst auch pupst, sondern den Pups auch dann zurückhalten zu können, wenn er oben raus will.
 
