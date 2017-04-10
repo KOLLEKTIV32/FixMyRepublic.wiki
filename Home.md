@@ -8,7 +8,7 @@ Meinungsfreiheit wird historisch mit dem Recht übersetzt, seine Meinung frei ä
 
 Eine freie Meinung haben, heißt also nicht, alles sagen zu können, was man sonst auch pupst, sondern den Pups auch zurückhalten zu können, wenn er oben raus will.
 
-_„Zunächst heißt Demokratie lernen, daß die Person selber etwas tun muss, anstatt passiv durch die ihr auferlegten Kräfte bewegt zu werden. […] Demokratie lernen [...] ist das Vertrautwerden mit bestimmten Verfahren, wie etwa demjenigen der [demokratisch selbstorganisierten] Gruppenentscheidung.“_ (prägnanzoptimiertes Zitat von K. Lewin 1951). 
+_„Zunächst heißt [daher] Demokratie lernen, daß die Person selber etwas tun muss, anstatt passiv durch die ihr auferlegten Kräfte bewegt zu werden. […] Demokratie lernen [...] ist das Vertrautwerden mit bestimmten Verfahren, wie etwa demjenigen der [demokratisch selbstorganisierten] Gruppenentscheidung.“_ (prägnanz- & passungsoptimiertes Zitat von K. Lewin 1951). 
 
 
 **Referenzen**
