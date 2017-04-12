@@ -41,7 +41,7 @@ Das Mehrheitsprinzip sowie Diskussionen und Abstimmungen anhand qualitätsunspez
 
 * Zustandekommen qualitätsunspezifischer Mehrheiten ist mehr von Konformitäts­zwängen, Vorurteilen, Zufällen und sachfremden Motiven geprägt als von Vernunft und Gemeinwohl. Mehrheiten bestimmen, ohne damit Vernunft und Gemeinwohl zu messen, ist wie ein Wesen ohne Kopf, das weder Glück noch Schmerz empfindet (vgl. auch Frosch im Wasserglas).
 
-* Mehrheitsentscheide bieten keinen Echtzeitschutz vor Desinformation und Werteverfall und es gibt durch mangelhafte Feedbackfunktionen im aktuellen Republik-Standard keine Rechenschaftsmittel für Grundwerte- bzw. Gemeinwohl­orien­tierung und kein selbstgesteuertes Lernen von Vernunft und Gemeinwohl.
+* Aktuelle Mehrheitsentscheide bieten keinen Echtzeitschutz vor Desinformation und Werteverfall und es gibt durch mangelhafte Feedbackfunktionen im aktuellen Republik-Standard keine Rechenschaftsmittel für Grundwerte- bzw. Gemeinwohl­orien­tierung und kein selbstgesteuertes Lernen von Vernunft und Gemeinwohl.
 
 * Mehrheitsentsche­ide bieten ab mehr als zwei Vergleichsalternativen keinen widerspruchs­freien und fairen Vergleich von Ideen und keinen Minderheitensschutz. Entweder-oder Mehrheitsentscheide sind nicht geeignet, um freie, pluralistische, vernunft- und gemeinwohlsorientierte Konsens- und freie Willensbildungsprozesse von unten abzubilden.
 
@@ -94,7 +94,7 @@ Damit ist die zentrale Zielsetzung von F!xMyRepublic ein Upgrade der kollektiven
 
 ## 5. Von der individuellen zur kollektiven Intelligenz
 
-Zentral für die Erweiterung des Republik-Standards und des Systemischen Konsensierens ist die Grundannahme, dass die Grundlagen individueller Intelligenz auf eine Gemein­schaft im Sinne eines sozialen Organismus und dessen kollektive Intelligenz übertragen werden können. Wir wollen also die Fähigkeit des Individuums, kognitive Repräsentationen von sich selbst, Problemursachen, eigenen Zielen und Erwar­tungen mit Hilfe einer Art inneren Leinwand zu bilden, technisch und formal für kleine und große Gruppen bereitstellen. Die Fähigkeit, auf einer inneren Leinwand Ziele und Prioritäten abzubilden und diese mit den tatsächlichen Ergebnissen und Folgen des eigenen Handelns abzugleichen, soll mit F!xMyRepublic auch Gruppen helfen, sich besser selbst zu organi­sieren und gemeinwohlorientierte Entscheidungen zu fällen.
+Zentral für die Erweiterung des Republik-Standards und des Systemischen Konsensierens ist die Grundannahme, dass die Grundlagen individueller Intelligenz auf eine Gemein­schaft im Sinne eines sozialen Organismus und dessen kollektive Intelligenz übertragen werden können. Wir wollen also die Fähigkeit des Individuums, kognitive Repräsentationen von sich selbst, Problemursachen, eigenen Zielen und Erwar­tungen mit Hilfe einer Art inneren Leinwand zu bilden, technisch und formal für kleine und große Gruppen bereitstellen. Die Fähigkeit, auf einer inneren Leinwand Ziele und Prioritäten zu bilden und diese mit den tatsächlichen Ergebnissen und Folgen des eigenen Handelns abzugleichen, soll bei F!xMyRepublic auch Gruppen helfen, sich besser selbst zu organi­sieren und gemeinwohlorientierte Entscheidungen zu fällen.
 
 In der Ursprungsform des Systemischen Konsensierens ist diese innere Leinwand zur Abbildung von Widerständen und Pluralität und zum intelligenten Problemlösen, im Vergleich zum Republik-Standard, zwar in Grundzügen schon vorhanden, jedoch nicht annähernd vollständig realisiert. Im Vorfeld der Suche und Identifikation von geeigneten Lösungen fehlt beispielsweise oft, dass überhaupt erst einmal transparent direkt gemes­sen wird, was die wichtigsten oder dringensten Probleme und Bedürfnisse einer Gruppe sind. Auch die Passung von Lösungen mit gemeinsamen Zielen und Werten wird nicht abgestimmt.
 
@@ -118,13 +118,13 @@ Wichtige Voraussetzungen für selbstgesteuertes Lernen, Selbstregulation, intell
 
 Diese Grundannahmen zum zielorientierten Problemlösen basieren auf verschiedenen empirischen Befunden und psychologischen Theorien, als auch der TOTE-Einheit (Miller et al. 1960). T-O-T-E steht für:
 
-TEST (Vergleich von IST1 und SOLL)
+  TEST (Vergleich von IST1 und SOLL)
 
-OPERATE (Diskussion/Aktion initiieren zur Überwindung einer IST-SOLL Diskrepanz)
+  OPERATE (Diskussion/Aktion initiieren zur Überwindung einer IST-SOLL Diskrepanz)
 
-TEST (Vergleich von IST2 und SOLL)
+  TEST (Vergleich von IST2 und SOLL)
 
-EXIT (Diskussion/Aktion stoppen, wenn IST2 = SOLL oder wiederholen, wenn IST2 ungleich SOLL).
+  EXIT (Diskussion/Aktion stoppen, wenn IST2 = SOLL oder wiederholen, wenn IST2 ungleich SOLL).
 
 Intelligente Selbstorganisation in Gruppen heißt demnach, dass im Vorfeld der Entschei­dung für eine Maßnahme und die Maßnahmenplanung abgestimmt wird, was das aktuell wichtigste Problem ist, welche Merkmale und Ursachen ein Problem hat (IST), welche Ziele mit einer Problemlösung angestrebt werden (SOLL) und anschließend welches die passenste Massnahme zur Überwindung des Problems ist (OPERATE). Mit F!xMy­Republic können zudem vorher Qualitätsstandards festgelegt werden, zum Bsp. 25% Verbesserung zum IST-Zustand. Ist dieses Konsenskriterium erreicht, wird die Dis­kus­sion beendet (Exit). Wenn nicht, wird das Verfahren erneut durchlaufen.
 
