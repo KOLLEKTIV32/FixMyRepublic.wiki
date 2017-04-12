@@ -1,4 +1,4 @@
-## Willkommen bei F!xMyRepublic!
+## Willkommen bei F!xMyRepublic
 
 ![Gehirn als App](http://www.bilder-hochladen.net/files/m0ha-b-166b.jpg)
 
