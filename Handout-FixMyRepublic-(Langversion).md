@@ -6,7 +6,7 @@ Dipl.-Psych. Jana Buchmann et al.
 
 ## 1. Einleitung
 
-Mit F!xMyRepublic soll der aktuelle Republik-Standard mittels neuer partizipativer Bottom-up-Verfahren erweitert werden. Diese neuen Konsens-Methoden basieren auf psycho­lo­gischen Theorien des Lernen, zur Motivation und Selbststeuerung sowie zur Selbst­organi­sation, Vernunft und Messung des Gemeinwohls.
+Mit F!xMyRepublic soll der aktuelle Republik-Standard mittels neuer partizipativer Bottom-up-Verfahren (von... unten nach oben, von der Wurzel ausgehend) erweitert werden. Diese neuen Konsens-Methoden basieren auf psycho­lo­gischen Theorien des Lernen, zur Motivation und Selbststeuerung sowie zur Selbst­organi­sation, Vernunft und Messung des Gemeinwohls.
 
 Der aktuelle Republik-Standard und das Systemische Konsensieren haben hinsichtlich...
 
@@ -35,11 +35,11 @@ Das Mehrheitsprinzip sowie Diskussionen und Abstimmungen anhand qualitätsunspez
 
 * aktuelle Mehrheitsentscheide erzeugen Win-Lose und Lose-Lose-Szenarien (Räuber-Beute-System), künstliche Konflikte und Kampflogik,
 
-* beruhen auf Entweder-Oder-Logik, d.h. es kann nur eine Wahrheit geben, wider­spricht Pluralismus, Entweder-oder-Logik läuft Fähigkeit zur Integration und Synthese (WinWin) entgegen
+* beruhen auf Entweder-Oder-Logik, d.h. es kann nur eine Wahrheit geben, wider­spricht Pluralismus, Entweder-oder-Logik läuft Fähigkeit zur Integration und Synthese (WinWin) entgegen.
 
-* Mehrheitsentscheide messen nicht den wahren Widerstand oder die Qualität einer Lösung. Qualitätsunspezifische Mehrheitsentscheide messen nicht transparent Wille, Passung, Bedarf oder die Eignung einer Person, sondern wie gut die Manipulation (von oben) funktioniert hat. Problem: Fehlen innerer Leinwand für Bedarf, Ziele, Werte & deren Pervertierung.
+* Mehrheitsentscheide messen nicht den wahren Widerstand oder die Qualität einer Lösung. Qualitätsunspezifische Mehrheitsentscheide messen nicht transparent Wille, d.h. Bedarf, Passung oder die Eignung einer Person, sondern wie gut die Manipulation (von oben) funktioniert hat. Problem: Fehlen innerer Leinwand für Bedarf, Ziele, Werte & deren Pervertierung.
 
-* Zustandekommen qualitätsunspezifischer Mehrheiten ist mehr von Konformitäts­zwängen, Vorurteilen, Zufällen und sachfremden Motiven geprägt als von Vernunft und Gemeinwohl. Mehrheiten bestimmen, ohne damit Vernunft und Gemeinwohl zu messen, ist wie ein Wesen ohne Kopf, das weder Glück noch Schmerz empfindet (vgl. auch Frosch im Wasserglas).
+* das Zustandekommen qualitätsunspezifischer Mehrheiten ist mehr von Konformitäts­zwängen, Vorurteilen, Zufällen und sachfremden Motiven geprägt als von Vernunft und Gemeinwohl. Mehrheiten bestimmen, ohne damit Vernunft und Gemeinwohl zu messen, ist wie ein Wesen ohne Kopf, das weder Glück noch Schmerz empfindet (vgl. auch Frosch im Wasserglas).
 
 * Aktuelle Mehrheitsentscheide bieten keinen Echtzeitschutz vor Desinformation und Werteverfall und es gibt durch mangelhafte Feedbackfunktionen im aktuellen Republik-Standard keine Rechenschaftsmittel für Grundwerte- bzw. Gemeinwohl­orien­tierung und kein selbstgesteuertes Lernen von Vernunft und Gemeinwohl.
 
@@ -230,7 +230,7 @@ Die resultierenden P-Werte aus den neuen P-Konsensverfahren können in qualität
 
 ## 7. Transparente Benutzerführung
 
-F!xMyRepublic stellt dem User eine Learning-by-Doing Anleitung und eine transparente  Benutzerführung zur Verfügung von bottom-up nach top-down zur Verfügung und unterliegt dadurch nicht den potentiellen Risiken und Nebenwirkungen des aktuellen Republik-Stand­ards.
+F!xMyRepublic stellt dem User eine Learning-by-Doing Anleitung und eine transparente  Benutzerführung von bottom-up nach top-down zur Verfügung und unterliegt dadurch nicht den potentiellen Risiken und Nebenwirkungen des aktuellen Republik-Stand­ards.
 
 Eine Top-Down bzw. Entweder-Oder-Diskussion wird via F!xMyRepublic transparent mit prozessualen Fehlstellen im Konvergenzprozess angezeigt, insofern derjenige, der einen Top-Down-Diskussionsprozess zu einem bestimmten Thema entwirft, 1. offene W-Fragen sowie 2. die offene Sammlung von verschiedenen Problemmerkmalen, Zielen und Lösungs­alternativen übersprungen hat als auch 3. die Skalierung auf dem niedrigsten Informations- und Messniveau gehalten wird.
 
