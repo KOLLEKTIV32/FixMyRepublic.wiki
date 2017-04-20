@@ -4,7 +4,7 @@ Entscheidungen erfolgen im aktuellen Republik-Standard nicht transparent nach Ei
 
 Um dies zu verdeutlichen, ein kleines Gedankenexperiment:
 
-Stelle dir eine stark veraltete Kamera vor, die nur komplett weiße oder schwarze Bilder machen kann von einem komplexen Naturmotiv - nennen wir es Baum der Erkenntnis.
+Stelle dir eine stark veraltete Kamera vor, die nur komplett weiße oder schwarze Bilder von einem komplexen Naturmotiv machen kann - nennen wir es Baum der Erkenntnis.
 
 ![Baume im Mondschein](http://www.bilder-hochladen.net/files/big/m0ha-g-cd8e.jpg)
 
