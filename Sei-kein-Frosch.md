@@ -4,13 +4,13 @@ Entscheidungen erfolgen im aktuellen Republik-Standard nicht transparent nach Ei
 
 Um dies zu verdeutlichen, ein kleines Gedankenexperiment:
 
-Stelle dir eine stark veraltete Kamera vor, die nur komplett weiße oder schwarze Bilder von einem komplexen Naturmotiv machen kann - nennen wir es Baum der Erkenntnis.
+Stelle dir eine stark veraltete Kamera vor, die nur komplett weiße oder schwarze Bilder von einem komplexen Naturmotiv machen kann - nennen wir es sinnbildlich "Sterbender Baum der Erkenntnis":
 
 ![Baume im Mondschein](http://www.bilder-hochladen.net/files/big/m0ha-g-cd8e.jpg)
 
-Sinnbild vom Baum der Erkenntnis: cc, Quelle s.u.
+_Sinnbild vom Baum der Erkenntnis. cc, Quelle s.u._
 
-Mit dieser Kamera werden 100 Bilder (stehen für 100 Abstimmende) vom Baum der Erkenntnis, die jedoch je nach Lichteinfall entweder absolut schwarz oder absolut weiß sind. Diese 100 Bilder werden anschließend für das Gesamtergebnis zusammenaddiert. Heraus kommt ein graues Bild, auf dem das ursprüngliche Motiv oder die Realität völlig entfremdet und nachträglich in seiner Qualität nicht mehr zu erkennen ist. Das etwa kommt in beim aktuellen Republik-Standard dabei heraus:
+Mit dieser Kamera werden (sinnbildlich für 100 Abstimmende) 100 Bilder vom sterbenden Baum der Erkenntnis gemacht, die jedoch je nach Lichteinfall entweder absolut schwarz oder absolut weiß sind. Diese 100 Bilder werden anschließend für das Gesamtergebnis zusammenaddiert. Heraus kommt ein graues Bild, auf dem das ursprüngliche Motiv oder die Realität völlig entfremdet und nachträglich in seiner Qualität nicht mehr zu erkennen ist. Das etwa kommt in beim aktuellen Republik-Standard dabei heraus:
 
 ![grau](http://www.bilder-hochladen.net/files/big/m0ha-f-b885.png)
 
