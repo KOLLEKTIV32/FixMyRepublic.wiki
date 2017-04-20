@@ -1,4 +1,4 @@
-### Warum der Souverän im aktuellen Republik-Standard fremdgesteuert wird
+### Wie der Souverän im aktuellen Republik-Standard fremdgesteuert wird
 
 Entscheidungen erfolgen im aktuellen Republik-Standard nicht transparent nach Eignung, Bedarf/Priorität und Passung mit unseren Grundwerten, sondern in qualitätsunspezifischem Schwarz-Weiß anhand qualitätsunanhängiger Mehrheiten. Dabei sagt das Ergebnis dieser Abstimmungen nichts darüber aus, wie gut sich eine Lösung oder ein Kandidat tatsächlich eignet, um ein ggf. dringendes Problem zu lösen. Der Republik-Standard eignet sich nicht dazu, um gültig und zuverlässig die wichtigsten Probleme und passgenaue Lösungen zu erkennen.
 
