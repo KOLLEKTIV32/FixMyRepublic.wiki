@@ -39,7 +39,7 @@ Das Mehrheitsprinzip sowie Diskussionen und Abstimmungen anhand qualitätsunspez
 
 * Mehrheitsentscheide messen nicht den wahren Widerstand oder die Qualität einer Lösung. Qualitätsunspezifische Mehrheitsentscheide messen nicht transparent Wille, d.h. Bedarf, Passung oder die Eignung einer Person, sondern wie gut die Manipulation (von oben) funktioniert hat. Problem: Fehlen innerer Leinwand für Bedarf, Ziele, Werte & deren Pervertierung.
 
-* das Zustandekommen qualitätsunspezifischer Mehrheiten ist mehr von Konformitäts­zwängen, Vorurteilen, Zufällen und sachfremden Motiven geprägt als von Vernunft und Gemeinwohl. Mehrheiten bestimmen, ohne damit Vernunft und Gemeinwohl zu messen, ist wie ein Wesen ohne Kopf, das weder Glück noch Schmerz empfindet (vgl. auch Frosch im Wasserglas).
+* das Zustandekommen qualitätsunspezifischer Mehrheiten ist mehr von Konformitäts­zwängen, Vorurteilen, Zufällen und sachfremden Motiven geprägt als von Vernunft und Gemeinwohl. Mehrheiten bestimmen, ohne damit Vernunft und Gemeinwohl zu messen, ist wie ein Wesen ohne Kopf, das weder Glück noch Schmerz empfindet (vgl. auch [Frosch im Wasserglas](https://github.com/KOLLEKTIV32/FixMyRepublic/wiki/Sei-kein-Frosch)).
 
 * Aktuelle Mehrheitsentscheide bieten keinen Echtzeitschutz vor Desinformation und Werteverfall und es gibt durch mangelhafte Feedbackfunktionen im aktuellen Republik-Standard keine Rechenschaftsmittel für Grundwerte- bzw. Gemeinwohl­orien­tierung und kein selbstgesteuertes Lernen von Vernunft und Gemeinwohl.
 
