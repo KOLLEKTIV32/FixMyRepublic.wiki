@@ -8,7 +8,7 @@ Dipl.-Psych. Jana Buchmann et al.
 
 Mit F!xMyRepublic soll der aktuelle Republik-Standard mittels neuer partizipativer Bottom-up-Verfahren (von... unten nach oben, von der Wurzel ausgehend) erweitert werden. Diese neuen Konsens-Methoden basieren auf psycho­lo­gischen Theorien des Lernen, zur Motivation und Selbststeuerung sowie zur Selbst­organi­sation, Vernunft und Messung des Gemeinwohls.
 
-Der aktuelle Republik-Standard und das Systemische Konsensieren haben hinsichtlich...
+Der aktuelle Republik-Standard und das [Systemische Konsensieren](www.konsensieren.eu) haben hinsichtlich...
 
 1. Transparenz und einer empirisch fundierten, intelligenten Selbstorganisation,
 
