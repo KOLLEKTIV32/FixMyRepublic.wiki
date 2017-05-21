@@ -17,13 +17,13 @@ Die bisher transparenten und formalisierten Entscheidungsprozesse des aktuellen 
 
 Der Kohärenzsinn ist die Fähigkeit des Menschen, mit sich, seiner Umwelt und der Natur im Einklang (d.h. bedarfsorientiert, passgenau und vorausschauend) zu handeln. Im aktuellen Republik-Standard ohne Kohärenzsinn (marktkonforme Demonkratie) wird der Mensch jedoch zwangsläufig auf niedere, instrumentelle Steuerungsebenen degradiert (d.h. lernt eher machtgetriebenes oder reflexartiges, durch Belohnung und Bestrafung affektkonditioniertes Verhalten).
 
-Dazu eine kleine Kurzgeschichte von Jano:
+Dazu eine kleine Kurzgeschichte:
 
      "Begebenheit auf einer grünen Wiese
 
-     Mehrere Schafe stehen fressend in privilegierten Klüngelbünden
-     auf einem bürokratiezerfurchten Feldabschnitt und behaupten,
-     das Wesen des Republik-Standards würde sich mit "Gottes Hilfe"
+     Mährere Schafe stehen fressend in privilegierten Klüngelbünden
+     auf einem bürokratiezerfurchten Feldabschnitt
+     und behaupten, der Republik-Standard würde sich mit "Gottes Hilfe"
      der Allmende, Vielfalt und dem Gemeinwohl widmen
      und sich vorausschauend selbstorganisieren...
 
