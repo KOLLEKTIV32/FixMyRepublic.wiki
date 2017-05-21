@@ -18,15 +18,15 @@ Jedoch sehr viele Schafe, die in privilegierten Klüngel-Gründen auf der grüne
     
       Kurzgeschichte zu einer Begebenheit auf einer grünen Wiese:
 
-      Schwarzes Schaf (in den Himmel schauend):
+      Schwarzes Schaf (nachdenklich in den Himmel schauend):
            "Warum ist die Wiese grün? Wie wirklich ist die Wirklichkeit"?
       Antwort von Gott:
            "So wirklich, wie sie sich durch deinen Darm oder dein Gehirn drängt.
-            Es hängt davon ab, wieviel man jeweils darin hat."
+            Es hängt davon ab, wieviel man jeweils von beidem hat und wieviel davon aktiv ist."
       Herde:
-           "Meins, meins, meins, meins, ...." (Gras total weg, alles braun)
+           "Meins, meins, meins, meins, ...." (Wiese weg, alles braun)
       Schwarzes Schaf:
-           "Shit!"
+           "Shit"
 
 ![Schafe und Mehrheiten](http://www.bilder-hochladen.net/files/big/m0ha-h-2bdf.jpg)
 
