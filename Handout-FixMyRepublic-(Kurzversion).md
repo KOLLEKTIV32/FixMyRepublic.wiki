@@ -19,8 +19,8 @@ Dazu eine kleine Kurzgeschichte:
      "Begebenheit auf einer grünen Wiese"
 
      Sehr viele Schafe stehen in privilegierten Klüngelbünden auf der grünen Wiese
-     und behaupten, ES -  also das Wesen des Republik-Standards - würde sich (mit Gottes Hilfe)
-     dem Gemeinwohl widmen und sich werteorientiert selbstregulieren.
+     und behaupten, das Wesen des Republik-Standards würde sich
+     (mit Gottes Hilfe) dem Gemeinwohl widmen und sich selbstorganisieren.
 
 ![Schafe und Mehrheiten](http://www.bilder-hochladen.net/files/big/m0ha-h-2bdf.jpg)
 
