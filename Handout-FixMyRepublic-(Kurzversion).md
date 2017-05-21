@@ -17,7 +17,9 @@ Jedoch sehr viele Schafe, die in priviligierten Klüngel-Gründen auf der grüne
 
 ![Schafe und Mehrheiten](http://www.bilder-hochladen.net/files/big/m0ha-h-2bdf.jpg)
 
-F!xMyRepublic soll den aktuellen Republik-Standard zum Wohle aller Wesen mit Kopf mit substantiell mehr Hirn, Empathie und Bewusstsein ausstatten. Wir erweitern dafür den Republik-Standard um neue partizipative Konsensverfahren und wollen damit die Qualität von Information, Diskussion und Entscheidungen verbessern. Dafür erweitern wir die Methode des Systemischen Konsensierens, die ihrerseits eine Erweiterung des Republik-Standards ist (siehe Abb.1). Mit zunehmend intensiver, transparent formalisierter Bottom-Up-Konsensverfahren (von.. unten nach oben, der Wurzel ausgehend) nimmt dabei transparent die Anzahl der kollektiven, geistigen Umdrehungen ("Stille Revolution") vor einer Entscheidung zu.
+F!xMyRepublic soll den aktuellen Republik-Standard zum Wohle aller Wesen mit Kopf mit substantiell mehr Hirn, Empathie und Bewusstsein ausstatten. Wir erweitern dafür den Republik-Standard um neue partizipative Konsensverfahren und wollen damit die Qualität von Information, Diskussion und Entscheidungen verbessern.
+
+Dafür erweitern wir die Methode des Systemischen Konsensierens, die ihrerseits eine Erweiterung des Republik-Standards ist (siehe Abb.1). Mit zunehmend intensiver, transparent formalisierter Bottom-Up-Konsensverfahren (von.. unten nach oben, der Wurzel ausgehend) nimmt dabei transparent die Anzahl der kollektiven, geistigen Umdrehungen ("Stille Revolution") vor einer Entscheidung zu.
 
 _Abbildung 1: Eisberg-Modell cc by Janonymous & Bestenfalls_
 
