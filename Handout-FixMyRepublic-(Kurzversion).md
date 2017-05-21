@@ -12,11 +12,17 @@ Die bisher transparenten und formalisierten Entscheidungsprozesse des aktuellen 
 * Entweder-Oder-Fragen (= oft mit Zwang in [falsche Dilemmata](https://de.wikipedia.org/wiki/Falsches_Dilemma)) und
 * Entscheidungen anhand "Hat die Haare schön" mit Zwang in qualitätsunspezifisches "Quak" (Ja) oder Nicht Quak" (Nein), siehe auch "[Sei kein Frosch](https://github.com/KOLLEKTIV32/FixMyRepublic/wiki/Sei-kein-Frosch)"
 
-... sind übertragenermaßen wie ein Wesen ohne Kopf, das in seiner Logik nur eine Wahrheit, Gegeneinander und Kampf kennt und das weder Glück noch Schmerz empfindet!
+... ergeben übertragenermaßen ein Wesen ohne Kopf, das in seiner Logik nur eine Wahrheit, Gegeneinander und Kampf kennt und das weder Glück noch Schmerz empfindet.
 
-Jedoch sehr viele Schafe, die in privilegierten Klüngelbünden auf der grünen Wiese stehen, behaupten, ES - also das Wesen des Republik-Standards - würde sich (mit Gottes Hilfe) dem Gemeinwohl widmen und sich werteorientiert selbstregulieren. Dazu eine kleine Kurzgeschichte:
-    
-      "Begebenheit auf einer grünen Wiese":
+Dazu eine kleine Kurzgeschichte:
+
+  "Begebenheit auf einer grünen Wiese"
+
+  Sehr viele Schafe stehen in privilegierten Klüngelbünden auf der grünen Wiese und behaupten,
+  ES -  also das Wesen des Republik-Standards - würde sich (mit Gottes Hilfe)
+  dem Gemeinwohl widmen und sich werteorientiert selbstregulieren und -kontrollieren.
+
+![Schafe und Mehrheiten](http://www.bilder-hochladen.net/files/big/m0ha-h-2bdf.jpg)
 
       Schwarzes Schaf (nachdenklich in den Himmel schauend):
         "Warum ist die Wiese grün? Wie wirklich ist die Wirklichkeit"?
@@ -27,8 +33,6 @@ Jedoch sehr viele Schafe, die in privilegierten Klüngelbünden auf der grünen 
         "Meins, meins, meins, meins, ...." (Wiese weg, alles braun)
       Schwarzes Schaf (hungrig):
         "Shit!"
-
-![Schafe und Mehrheiten](http://www.bilder-hochladen.net/files/big/m0ha-h-2bdf.jpg)
 
 F!xMyRepublic soll zum Wohle aller Wesen mit Kopf den aktuellen Republik-Standard mit substantiell mehr Hirn, Empathie und Bewusstsein ausstatten. Wir erweitern dafür den Republik-Standard um verbessertes [Systemisches Konsensierens](http://www.sk-prinzip.eu/) und wollen damit die Qualität von Information, Diskussion und politischen Entscheidungen direkt in Richtung mehr Demokratie, Gemeinwohl und Menschenrechte verbessern.
 
