@@ -2,7 +2,7 @@
 ## Über die Stille Revolution der kollektiven Intelligenz
 d!sco ontology network / K32
 
-**- Kurzversion [mit Musik](https://www.youtube.com/watch?v=BydBT6pEqz4&list=RDL-I1x5Ic9Dw&index=5) -**
+**- Kurzversion [mit Musik](https://www.youtube.com/watch?v=L-I1x5Ic9Dw&index=1&list=RDL-I1x5Ic9Dw) -**
 
 
 Die bisher transparenten und formalisierten Entscheidungsprozesse des aktuellen Republik-Standards, d.h. ...
@@ -32,11 +32,11 @@ Dazu eine kleine Kurzgeschichte:
       Schwarzes Schaf (nachdenklich in den Himmel schauend):
         "Warum ist die Wiese grün? Wie wirklich ist die Wirklichkeit"?
       Antwort von Gott (amüsiert):
-        "So wirklich, wie sie sich durch den Darm und das Gehirn drängt.
+        "So wirklich, wie sie sich durch den Darm oder das Gehirn drängt.
          Es hängt damit zusammen, wieviel es davon hat und wieviel jeweils aktiv ist."
       Herde (kennt kein Morgen):
         "Mäins, meins, meins, meins, ...." (Wiese weg, alles total braun)
-      Schwarzes Schaf (wird Journalist):
+      Schwarzes Schaf (hungrig, wird Journalist):
         "Shit!"
 
 F!xMyRepublic soll zum Wohle aller Wesen mit Kopf den aktuellen Republik-Standard mit substantiell mehr Hirnfunktionen, d.h. mehr Teilhabe, Weitsicht, Empathie und [Bewusstsein](http://flexikon.doccheck.com/de/Koh%C3%A4renzsinn) ausstatten. Wir erweitern dafür den Republik-Standard um verbessertes [Systemisches Konsensierens](http://www.sk-prinzip.eu/) und wollen die Qualität von Information, Diskussion und politischen Entscheidungen direkt in Richtung mehr Demokratie, Gemeinwohl und Menschenrechte verbessern.
