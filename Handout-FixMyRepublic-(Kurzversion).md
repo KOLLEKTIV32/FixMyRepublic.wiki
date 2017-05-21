@@ -38,11 +38,11 @@ _Eisberg-Modell cc by Janonymous & Bestenfalls_
 
 ![Grafik Eisberg-Modell cc by janonymous & bestenfalls](http://www.bilder-hochladen.net/files/big/m0ha-6-0ff0.jpg)
 
-Mit zunehmend intensiver, transparent formalisierter Willensbildung (bottom up, d.h. von.. unten nach oben, der Wurzel ausgehend) nimmt dabei transparent die Bürgernähe, Bedarfsorientierung und die Anzahl der kollektiven, geistigen Umdrehungen ("Stille Revolution") vor einer Entscheidung zu.
-
 Für eine intelligente Selbstorganisation und nachhaltiges Handeln sowie zur Bewusstwerdung des Dunkelfelds – der Eisbergfläche unter Wasser – bedarf es einer virtuellen Leinwand für Vernunft und Gemeinwohl, die sensibel die wichtigsten Bedürfnisse, Problemmerkmale sowie Ziele und Werte der Basis abbildet und mit der man Lösungen transparent anhand ihrer problem- und zielspezifischen Passung diskutieren, optimieren und abstimmen kann.
 
-Bei F!xMyRepublic wird die Qualität von Informationen, Vorschlägen und Argumenten anhand von Vernunftskriterien, wie Priorität, Prägnanz und Passung erfragt, gemessen und optimiert, die wiederum 2 Dimensionen des Gemeinwohls (G.) zugeordnet werden: P+ (Wohlsein/Glück) und P- (Unwohlsein/Schmerz). Die Eignung von Personen (P5) wird in der ersten Prototyp-Version von F!xMyRepublic noch nicht erfasst.
+Mit zunehmend intensiver, transparent formalisierter Willensbildung (bottom up, d.h. von.. unten nach oben, der Wurzel ausgehend) nimmt dabei transparent die Bürgernähe, Bedarfsorientierung und die Anzahl der kollektiven, geistigen Umdrehungen ("Stille Revolution") vor einer Entscheidung zu.
+
+Bei F!xMyRepublic wird die Qualität von Informationen, Vorschlägen und Argumenten zudem anhand von Vernunftskriterien, wie Priorität, Prägnanz und Passung erfragt, gemessen und optimiert, die wiederum 2 Dimensionen des Gemeinwohls (G.) zugeordnet werden: P+ (Wohlsein/Glück) und P- (Unwohlsein/Schmerz). Die Eignung von Personen (P5) wird in der ersten Prototyp-Version von F!xMyRepublic noch nicht erfasst.
 
 _Modell und Fragen zur Messung von Vernunft (iP7) & Gemeinwohl (P+/P-)_
 
