@@ -8,10 +8,10 @@ Die bisher transparenten und formalisierten Entscheidungsprozesse des aktuellen 
 
 * intransparente, nicht konsensierte Probleme und Prioritäten,
 * von oben intransparent herbeigeführte Reduktion der Lösungen
-* Entweder-Oder-Fragen (= Zwang in [falsche Dilemmata](https://de.wikipedia.org/wiki/Falsches_Dilemma)) und
+* Entweder-Oder-Fragen (= meist Zwang in [falsche Dilemmata](https://de.wikipedia.org/wiki/Falsches_Dilemma)) und
 * Entscheidungen anhand "Hat die Haare schön" bzw. "Quak" oder Nicht Quak"
 
-...entsprechen übertragenermaßen einem Wesen ohne Kopf, das in seiner Logik nur Gegeneinander und Kampf kennt und dass weder Glück noch Schmerz empfinden kann. Jedoch sehr viele Schafe, die aus priviligierten Klüngel-Gründen heraus auf der grünen Wiese stehen, behaupten, dass es - also das Wesen des Republik-Standards - würde sich (mit Gottes Hilfe) dem Gemeinwohl widmen, aus Fehlern lernen, sich werteorientiert selbstregulieren und ein freies und friedliches, plurales Zusammenleben ermöglichen...
+...sind übertragenermaßen wie ein Wesen ohne Kopf, das in seiner Logik nur Gegeneinander und Kampf kennt und dass weder Glück noch Schmerz empfinden kann. Jedoch sehr viele Schafe, die aus priviligierten Klüngel-Gründen heraus auf der grünen Wiese stehen, behaupten, dass es - also das Wesen des Republik-Standards - würde sich (mit Gottes Hilfe) dem Gemeinwohl widmen, aus Fehlern lernen, sich werteorientiert selbstregulieren und ein freies und friedliches, plurales Zusammenleben ermöglichen...
 
 **F!xMyRepublic** soll den aktuellen Republik-Standard zum Wohle aller Wesen mit Kopf mit substantiell mehr Hirn, Empathie und Bewusstsein ausstatten. Wir erweitern dafür den Republik-Standard um neue partizipative Konsensverfahren und wollen damit die Qualität von Information, Diskussion und Entscheidungen verbessern. Dafür erweitern wir die Methode des Systemischen Konsensierens, die ihrerseits eine Erweiterung des Republik-Standards ist (siehe Abb.1). Mit zunehmend intensiver, transparent formalisierter Bottom-Up-Konsensverfahren (von.. unten nach oben, der Wurzel ausgehend) nimmt dabei transparent die Anzahl der kollektiven, geistigen Umdrehungen ("Stille Revolution") vor einer Entscheidung zu.
 
