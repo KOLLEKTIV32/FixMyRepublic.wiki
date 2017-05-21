@@ -18,9 +18,10 @@ Dazu eine kleine Kurzgeschichte:
 
      "Begebenheit auf einer grünen Wiese"
 
-     Einige Schafe stehen in privilegierten Klüngelbünden auf einem bürokratiezerfurchten Feld
-     und behaupten, das Wesen des Republik-Standards würde sich
-     (mit Gottes Hilfe) dem Gemeinwohl aller widmen und sich vorausschauend selbst steuern.
+     Einige Schafe stehen in privilegierten Klüngelbünden
+     auf einem bürokratiezerfurchten Feld und behaupten,
+     das Wesen des Republik-Standards würde sich mit Gottes Hilfe
+     dem Gemeinwohl aller widmen und sich vorausschauend selbststeuern.
 
 ![Schafe und Mehrheiten](http://www.bilder-hochladen.net/files/big/m0ha-h-2bdf.jpg)
 
@@ -34,7 +35,7 @@ Dazu eine kleine Kurzgeschichte:
       Schwarzes Schaf (wird Journalist):
         "Shit!"
 
-F!xMyRepublic soll zum Wohle aller Wesen mit Kopf den aktuellen Republik-Standard mit substantiell mehr Hirn, Empathie und Bewusstsein ausstatten. Wir erweitern dafür den Republik-Standard um verbessertes [Systemisches Konsensierens](http://www.sk-prinzip.eu/) und wollen damit die Qualität von Information, Diskussion und politischen Entscheidungen direkt in Richtung mehr Demokratie, Gemeinwohl und Menschenrechte verbessern.
+F!xMyRepublic soll zum Wohle aller Wesen mit Kopf den aktuellen Republik-Standard mit substantiell mehr Hirnfunktionen, d.h. mehr Teilhabe, Weitsicht, Empathie und [Bewusstsein](http://flexikon.doccheck.com/de/Koh%C3%A4renzsinn) ausstatten. Wir erweitern dafür den Republik-Standard um verbessertes [Systemisches Konsensierens](http://www.sk-prinzip.eu/) und wollen die Qualität von Information, Diskussion und politischen Entscheidungen direkt in Richtung mehr Demokratie, Gemeinwohl und Menschenrechte verbessern.
 
 F!xMyRepublic bildet auf einer virtuellen Leinwand genau die sensible Phase einer freien und gewissenhaften Meinungs- und Willensbildung ab, die beim aktuellen Republik-Standard intransparent "im Dunkeln" abläuft (siehe Eisbergteil unter Wasser). 
 
