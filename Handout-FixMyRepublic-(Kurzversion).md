@@ -18,7 +18,7 @@ Dazu eine kleine Kurzgeschichte:
 
      "Begebenheit auf einer grünen Wiese"
 
-     Sehr viele Schafe stehen in privilegierten Klüngelbünden auf einem Feld
+     Einige Schafe stehen in privilegierten Klüngelbünden auf einem bürokratiezerfurchten Feld
      und behaupten, das Wesen des Republik-Standards würde sich
      (mit Gottes Hilfe) dem Gemeinwohl aller widmen und sich vorausschauend selbst steuern.
 
@@ -27,10 +27,10 @@ Dazu eine kleine Kurzgeschichte:
       Schwarzes Schaf (nachdenklich in den Himmel schauend):
         "Warum ist die Wiese grün? Wie wirklich ist die Wirklichkeit"?
       Antwort von Gott (amüsiert):
-        "So wirklich, wie sie sich durch Darm oder Gehirn drängt.
+        "So wirklich, wie sie sich durch den Darm oder das Gehirn drängt.
          Es hängt damit zusammen, wieviel es davon hat und wieviel jeweils aktiv ist."
       Herde (kennt kein Morgen):
-        "Mähins, meins, meins, meins, ...." (Wiese weg, alles total braun)
+        "Mäins, meins, meins, meins, ...." (Wiese weg, alles total braun)
       Schwarzes Schaf (wird Journalist):
         "Shit!"
 
