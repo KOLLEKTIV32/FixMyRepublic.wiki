@@ -18,7 +18,7 @@ Dazu eine kleine Kurzgeschichte:
 
      "Begebenheit auf einer grünen Wiese"
 
-     Sehr viele Schafe stehen in privilegierten Klüngelbünden auf der grünen Wiese
+     Sehr viele Schafe stehen in privilegierten Klüngelbünden auf einem Feld
      und behaupten, das Wesen des Republik-Standards würde sich
      (mit Gottes Hilfe) dem Gemeinwohl widmen und sich selbstorganisieren.
 
@@ -31,7 +31,7 @@ Dazu eine kleine Kurzgeschichte:
          Es hängt damit zusammen, wieviel es davon hat und wieviel jeweils aktiv ist."
       Herde (kennt kein Morgen):
         "Meins, meins, meins, meins, ...." (Wiese weg, alles braun)
-      Schwarzes Schaf (hungrig):
+      Schwarzes Schaf (wird zum Journalist):
         "Shit!"
 
 F!xMyRepublic soll zum Wohle aller Wesen mit Kopf den aktuellen Republik-Standard mit substantiell mehr Hirn, Empathie und Bewusstsein ausstatten. Wir erweitern dafür den Republik-Standard um verbessertes [Systemisches Konsensierens](http://www.sk-prinzip.eu/) und wollen damit die Qualität von Information, Diskussion und politischen Entscheidungen direkt in Richtung mehr Demokratie, Gemeinwohl und Menschenrechte verbessern.
