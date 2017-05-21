@@ -33,8 +33,8 @@ Dazu eine kleine Kurzgeschichte von Jano:
         "Wie wirklich ist die Wirklichkeit?
          Warum ist die Wiese grün?"
       Antwort von oben (amüsiert):
-        "So wirklich, wie sie sich durch jeweils durch Darm und Gehirn drängt.
-         Es hängt damit zusammen, wieviel es davon hat und wieviel jeweils aktiv ist."
+        "So wirklich, wie sie sich jeweils durch Darm und Gehirn drängt.
+         Es hängt damit zusammen, wieviel es hat und wieviel davon jeweils aktiv ist."
       Herde (kennt kein Morgen):
         "Mäins, meins, meins, meins, ...." (Wiese weg, alles total braun)
       Schwarzes Schaf (hungrig, wird Journalist):
