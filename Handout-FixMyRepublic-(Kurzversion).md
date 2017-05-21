@@ -30,7 +30,7 @@ Dazu eine kleine Kurzgeschichte:
 ![Schafe und Mehrheiten](http://www.bilder-hochladen.net/files/big/m0ha-h-2bdf.jpg)
 
       Schwarzes Schaf (nachdenklich in den Himmel schauend):
-        "Warum ist die Wiese grün? Wie wirklich ist die Wirklichkeit"?
+        "Wie wirklich ist die Wirklichkeit" "Warum ist die Wiese grün?"
       Antwort von Gott (amüsiert):
         "So wirklich, wie sie sich durch den Darm oder das Gehirn drängt.
          Es hängt damit zusammen, wieviel es davon hat und wieviel jeweils aktiv ist."
@@ -39,7 +39,7 @@ Dazu eine kleine Kurzgeschichte:
       Schwarzes Schaf (hungrig, wird Journalist):
         "Shit!"
 
-F!xMyRepublic soll zum Wohle aller Wesen mit Kopf den aktuellen Republik-Standard mit substantiell mehr Hirnfunktionen, d.h. mehr Teilhabe, Weitsicht, Empathie und [Bewusstsein](http://flexikon.doccheck.com/de/Koh%C3%A4renzsinn) ausstatten. Wir erweitern dafür den Republik-Standard um verbessertes [Systemisches Konsensierens](http://www.sk-prinzip.eu/) und wollen die Qualität von Information, Diskussion und politischen Entscheidungen direkt in Richtung mehr Demokratie, Gemeinwohl und Menschenrechte verbessern.
+F!xMyRepublic soll zum Wohle aller Wesen mit Kopf den aktuellen Republik-Standard mit substantiell mehr Hirnfunktionen, d.h. mehr Teilhabe, Weitsicht, Empathie und [Bewusstsein](http://flexikon.doccheck.com/de/Koh%C3%A4renzsinn) ausstatten. Wir erweitern dafür den Republik-Standard um verbessertes Feedback und [Systemisches Konsensierens](http://www.sk-prinzip.eu/) und wollen damit die Qualität von Information, Diskussion und politischen Entscheidungen direkt in Richtung mehr Demokratie, Gemeinwohl und Menschenrechte verbessern.
 
 F!xMyRepublic bildet auf einer virtuellen Leinwand genau die sensible Phase einer freien und gewissenhaften Meinungs- und Willensbildung ab, die beim aktuellen Republik-Standard intransparent "im Dunkeln" abläuft (siehe Eisbergteil unter Wasser). 
 
@@ -51,7 +51,7 @@ Für eine intelligente Selbstorganisation und nachhaltiges Handeln sowie zur Bew
 
 Mit zunehmend intensiver, transparent formalisierter Willensbildung (bottom up, d.h. von.. unten nach oben, der Wurzel ausgehend) nimmt dabei transparent die Bürgernähe, Bedarfsorientierung und die Anzahl der kollektiven, geistigen Umdrehungen ("Stille Revolution") vor einer Entscheidung zu.
 
-Bei F!xMyRepublic wird die Qualität von Informationen, Vorschlägen und Argumenten mit der Tiefe des Eisbergs zunehmend intensiv mittels Vernunftskriterien, wie Priorität, Prägnanz und Passung bewertet und optimiert, die wiederum 2 Dimensionen des Gemeinwohls (G.) zugeordnet werden: P+ (Wohlsein/Glück) und P- (Unwohlsein/Schmerz). Die Eignung von Personen (P5) wird in der ersten Prototyp-Version von F!xMyRepublic noch nicht erfasst.
+Bei F!xMyRepublic wird die Qualität von Informationen, Vorschlägen und Argumenten (in der Tiefe des Eisbergs) zunehmend differenziert nach Vernunftskriterien wie Priorität, Prägnanz und Passung bewertet und optimiert, die wiederum 2 Dimensionen des Gemeinwohls (G.) zugeordnet werden: P+ (Wohlsein/Glück) und P- (Unwohlsein/Schmerz). Die Eignung von Personen (P5) wird in der ersten Prototyp-Version von F!xMyRepublic noch nicht erfasst.
 
 _Modell und Fragen zur Messung von Vernunft (iP7) & Gemeinwohl (P+/P-)_
 
