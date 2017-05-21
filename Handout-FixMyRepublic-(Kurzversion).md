@@ -32,7 +32,7 @@ Jedoch sehr viele Schafe, die in privilegierten Klüngel-Gründen auf der grüne
 
 F!xMyRepublic soll zum Wohle aller Wesen mit Kopf den aktuellen Republik-Standard mit substantiell mehr Hirn, Empathie und Bewusstsein ausstatten. Wir erweitern dafür den Republik-Standard um verbessertes [Systemisches Konsensierens](http://www.sk-prinzip.eu/) und wollen damit die Qualität von Information, Diskussion und politischen Entscheidungen direkt in Richtung mehr Demokratie, Gemeinwohl und Menschenrechte verbessern.
 
-F!xMyRepublic bildet auf einer virtuellen Leindwand genau die sensible Phase einer freien und gewissenhaften Meinungs- und Willensbildung ab, die beim aktuellen Republik-Standard intransparent "im Dunkeln" abläuft (siehe Eisbergteil unter Wasser). 
+F!xMyRepublic bildet auf einer virtuellen Leinwand genau die sensible Phase einer freien und gewissenhaften Meinungs- und Willensbildung ab, die beim aktuellen Republik-Standard intransparent "im Dunkeln" abläuft (siehe Eisbergteil unter Wasser). 
 
 _Eisberg-Modell cc by Janonymous & Bestenfalls_
 
