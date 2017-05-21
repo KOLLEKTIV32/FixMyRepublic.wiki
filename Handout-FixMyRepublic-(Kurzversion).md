@@ -17,9 +17,9 @@ Die bisher transparenten und formalisierten Entscheidungsprozesse des aktuellen 
 
 Der Kohärenzsinn ist die Fähigkeit des Menschen, mit sich, seiner Umwelt und der Natur im Einklang (d.h. bedarfsorientiert, passgenau und vorausschauend) zu handeln. Im aktuellen Republik-Standard ohne Kohärenzsinn (marktkonforme Demonkratie) wird der Mensch jedoch zwangsläufig auf niedere, instrumentelle Steuerungsebenen degradiert (d.h. lernt eher machtgetriebenes oder reflexartiges, durch Belohnung und Bestrafung affektkonditioniertes Verhalten).
 
-Dazu eine kleine Kurzgeschichte:
+Dazu eine kleine Kurzgeschichte von Jano:
 
-     "Begebenheit auf einer grünen Wiese"
+     "Begebenheit auf einer grünen Wiese
 
      Mehrere Schafe stehen fressend in privilegierten Klüngelbünden
      auf einem bürokratiezerfurchten Feldabschnitt und behaupten,
@@ -33,7 +33,7 @@ Dazu eine kleine Kurzgeschichte:
         "Wie wirklich ist die Wirklichkeit?
          Warum ist die Wiese grün?"
       Antwort von oben (amüsiert):
-        "So wirklich, wie sie sich durch jeweils durch Darm oder Gehirn drängt.
+        "So wirklich, wie sie sich durch jeweils durch Darm und Gehirn drängt.
          Es hängt damit zusammen, wieviel es davon hat und wieviel jeweils aktiv ist."
       Herde (kennt kein Morgen):
         "Mäins, meins, meins, meins, ...." (Wiese weg, alles total braun)
