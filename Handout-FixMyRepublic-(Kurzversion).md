@@ -2,7 +2,7 @@
 ## Über die Stille Revolution der kollektiven Intelligenz
 d!sco ontology network / K32
 
-**- Kurzversion -**
+**- Kurzversion [mit Musik](https://www.youtube.com/watch?v=BydBT6pEqz4&list=RDL-I1x5Ic9Dw&index=5) -**
 
 Die bisher transparenten und formalisierten Entscheidungsprozesse des aktuellen Republik-Standards, d.h. ...
 
