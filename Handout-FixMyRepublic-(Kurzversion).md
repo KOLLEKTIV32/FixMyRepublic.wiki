@@ -32,7 +32,7 @@ Dazu eine kleine Kurzgeschichte:
       Schwarzes Schaf (nachdenklich in den Himmel schauend):
         "Wie wirklich ist die Wirklichkeit?
          Warum ist die Wiese grün?"
-      Antwort von oben (amüsiert):
+      Antwort von Gott (amüsiert):
         "So wirklich, wie sie sich jeweils durch Darm und Gehirn drängt.
          Es hängt damit zusammen, wieviel es hat und wieviel davon jeweils aktiv ist."
       Herde (kennt kein Morgen):
@@ -40,7 +40,7 @@ Dazu eine kleine Kurzgeschichte:
       Schwarzes Schaf (wird Journalist):
         "Shit!"
 
-F!xMyRepublic soll zum Wohle aller Wesen mit Kopf den aktuellen Republik-Standard mit substantiell mehr Hirnfunktionen, d.h. mehr Teilhabe, Weitsicht, Empathie und [Bewusstsein](http://flexikon.doccheck.com/de/Koh%C3%A4renzsinn) ausstatten. Wir erweitern dafür den Republik-Standard um verbessertes Feedback und [Systemisches Konsensierens](http://www.sk-prinzip.eu/) und wollen damit die Qualität von Information, Diskussion und politischen Entscheidungen direkt in Richtung mehr Demokratie, Gemeinwohl und Menschenrechte verbessern.
+F!xMyRepublic soll zum Wohle aller Wesen mit Kopf den aktuellen Republik-Standard mit substantiell mehr Teilhabe und Hirnfunktionen, d.h. mehr Weitsicht, Empathie und [Kohärenzsinn](http://flexikon.doccheck.com/de/Koh%C3%A4renzsinn) ausstatten. Dafür erweitern wir den Republik-Standard um verbessertes Feedback und [Systemisches Konsensierens](http://www.sk-prinzip.eu/) und wollen damit die Qualität von Information, Diskussion und politischen Entscheidungen direkt in Richtung mehr Demokratie, Gemeinwohl und Menschenrechte verbessern.
 
 F!xMyRepublic bildet auf einer virtuellen Leinwand genau die sensible Phase einer freien und gewissenhaften Meinungs- und Willensbildung ab, die beim aktuellen Republik-Standard intransparent "im Dunkeln" abläuft (siehe Eisbergteil unter Wasser). 
 
