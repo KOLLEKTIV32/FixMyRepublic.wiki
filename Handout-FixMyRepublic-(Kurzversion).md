@@ -5,7 +5,7 @@ d!sco ontology network / K32
 **- Kurzversion -**
 
 
-Die bisher transparenten und formalisierten Entscheidungsprozesse des aktuellen Republik-Standards, d.h. ...
+Die transparenten und formalisierten Entscheidungsprozesse des aktuellen Republik-Standards, kennzeichnen sich durch ...
 
 * intransparente und ungenaue Gewichtung von Problemen und Prioritäten
 * mit zusätzlich von oben intransparent herbeigeführter Reduktion der Lösungen
