@@ -16,17 +16,17 @@ Die bisher transparenten und formalisierten Entscheidungsprozesse des aktuellen 
 
 Jedoch sehr viele Schafe, die in privilegierten Klüngel-Gründen auf der grünen Wiese stehen, behaupten, ES - also das Wesen des Republik-Standards - würde sich (mit Gottes Hilfe) dem Gemeinwohl widmen, aus Fehlern lernen, sich werteorientiert selbstregulieren und ein freies und friedliches, plurales Miteinander für jeden ermöglichen...
     
-      Kurzgeschichte zu einer Begebenheit auf einer grünen Wiese:
+      Kurzgeschichte "Begebenheit auf einer grünen Wiese":
 
       Schwarzes Schaf (nachdenklich in den Himmel schauend):
-           "Warum ist die Wiese grün? Wie wirklich ist die Wirklichkeit"?
+        "Warum ist die Wiese grün? Wie wirklich ist die Wirklichkeit"?
       Antwort von Gott:
-           "So wirklich, wie sie sich durch deinen Darm oder dein Gehirn drängt.
-            Es hängt davon ab, wieviel man jeweils von beidem hat und wieviel davon aktiv ist."
+        "So wirklich, wie sie sich durch deinen Darm oder dein Gehirn drängt.
+        Es hängt damit zusammen, wieviel man jeweils davon hat und wieviel aktiv ist."
       Herde:
-           "Meins, meins, meins, meins, ...." (Wiese weg, alles braun)
+        "Meins, meins, meins, meins, ...." (Wiese weg, alles braun)
       Schwarzes Schaf:
-           "Shit"
+        "Shit"
 
 ![Schafe und Mehrheiten](http://www.bilder-hochladen.net/files/big/m0ha-h-2bdf.jpg)
 
