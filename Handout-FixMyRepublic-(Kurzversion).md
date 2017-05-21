@@ -20,7 +20,7 @@ Dazu eine kleine Kurzgeschichte:
 
      Sehr viele Schafe stehen in privilegierten Klüngelbünden auf einem Feld
      und behaupten, das Wesen des Republik-Standards würde sich
-     (mit Gottes Hilfe) dem Gemeinwohl widmen und sich selbstorganisieren.
+     (mit Gottes Hilfe) dem Gemeinwohl aller widmen und sich vorausschauend selbst steuern.
 
 ![Schafe und Mehrheiten](http://www.bilder-hochladen.net/files/big/m0ha-h-2bdf.jpg)
 
@@ -30,8 +30,8 @@ Dazu eine kleine Kurzgeschichte:
         "So wirklich, wie sie sich durch Darm oder Gehirn drängt.
          Es hängt damit zusammen, wieviel es davon hat und wieviel jeweils aktiv ist."
       Herde (kennt kein Morgen):
-        "Meins, meins, meins, meins, ...." (Wiese weg, alles braun)
-      Schwarzes Schaf (wird zum Journalist):
+        "Mähins, meins, meins, meins, ...." (Wiese weg, alles total braun)
+      Schwarzes Schaf (wird Journalist):
         "Shit!"
 
 F!xMyRepublic soll zum Wohle aller Wesen mit Kopf den aktuellen Republik-Standard mit substantiell mehr Hirn, Empathie und Bewusstsein ausstatten. Wir erweitern dafür den Republik-Standard um verbessertes [Systemisches Konsensierens](http://www.sk-prinzip.eu/) und wollen damit die Qualität von Information, Diskussion und politischen Entscheidungen direkt in Richtung mehr Demokratie, Gemeinwohl und Menschenrechte verbessern.
