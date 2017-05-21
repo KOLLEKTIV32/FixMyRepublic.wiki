@@ -23,7 +23,7 @@ Dazu eine kleine Kurzgeschichte:
 
      Mährere Schafe stehen fressend in privilegierten Klüngelbünden
      auf einem bürokratiezerfurchten Feldabschnitt
-     und behaupten, der Republik-Standard würde durch Gottes Hilfe
+     und behaupten, der Republik-Standard würde mit Gottes Hilfe
      der Allmende, der Vielfalt und dem Gemeinwohl dienen
      und sich vorausschauend selbstorganisieren...
 
@@ -32,8 +32,8 @@ Dazu eine kleine Kurzgeschichte:
       Schwarzes Schaf (nachdenklich in den Himmel schauend):
         "Wie wirklich ist die Wirklichkeit?
          Warum ist die Wiese grün?"
-      Antwort von G. (amüsiert):
-        "So wirklich, wie sie sich jeweils durch Darm und Gehirn drängt.
+      Antwort von G. (höheres Selbst):
+        "So wirklich, wie es sich jeweils durch Magen-Darm oder das Gehirn drängt.
          Es hängt damit zusammen, wieviel es hat und wieviel davon jeweils aktiv ist."
       Herde (kennt kein Morgen):
         "Mäins, meins, meins, meins, ...." (Wiese weg, alles total braun)
