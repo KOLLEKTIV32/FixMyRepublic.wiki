@@ -7,12 +7,13 @@ d!sco ontology network / K32
 
 Die bisher transparenten und formalisierten Entscheidungsprozesse des aktuellen Republik-Standards, d.h. ...
 
-* intransparente, nicht konsensierte Probleme und Prioritäten,
+* intransparente, nicht basisorientierte Gewichtung von Problemen und Prioritäten,
 * von oben intransparent herbeigeführte Reduktion der Lösungen,
-* Entweder-Oder-Fragen (= oft mit Zwang in [falsche Dilemmata](https://de.wikipedia.org/wiki/Falsches_Dilemma)) und
+* geschlossene bzw. Entweder-Oder-Fragen (= oft mit Zwang in [falsche Dilemmata](https://de.wikipedia.org/wiki/Falsches_Dilemma)) und
 * Entscheidungen anhand "Hat die Haare schön" mit Zwang in qualitätsunspezifisches "Quak" (Ja) oder Nicht Quak" (Nein), siehe auch "[Sei kein Frosch](https://github.com/KOLLEKTIV32/FixMyRepublic/wiki/Sei-kein-Frosch)"
+* ohne skalierbares Feedback über die bedarfs- und werteorientierte Qualität einer Idee oder Handlung
 
-... ergeben übertragenermaßen ein Wesen ohne Kopf, das in seiner Logik nur eine Wahrheit, Gegeneinander und Kampf kennt und das weder Glück noch Schmerz empfindet.
+... sind übertragenermaßen ein Wesen ohne Kopf, das in seiner Logik nur eine Wahrheit, Gegeneinander und Kampf kennt und das weder Glück noch Schmerz empfindet.
 
 Dazu eine kleine Kurzgeschichte:
 
@@ -20,15 +21,16 @@ Dazu eine kleine Kurzgeschichte:
 
      Einige Schafe stehen in privilegierten Klüngelbünden
      auf einem bürokratiezerfurchten Feld und behaupten,
-     das Wesen des Republik-Standards würde sich mit Gottes Hilfe
-     dem Gemeinwohl aller widmen und sich vorausschauend selbststeuern.
+     das Wesen des Republik-Standards würde sich "mit Gottes Hilfe"
+     der Vielfalt und dem Gemeinwohl aller widmen
+     und sich vorausschauend selbstorganisieren.
 
 ![Schafe und Mehrheiten](http://www.bilder-hochladen.net/files/big/m0ha-h-2bdf.jpg)
 
       Schwarzes Schaf (nachdenklich in den Himmel schauend):
         "Warum ist die Wiese grün? Wie wirklich ist die Wirklichkeit"?
       Antwort von Gott (amüsiert):
-        "So wirklich, wie sie sich durch den Darm oder das Gehirn drängt.
+        "So wirklich, wie sie sich durch den Darm und das Gehirn drängt.
          Es hängt damit zusammen, wieviel es davon hat und wieviel jeweils aktiv ist."
       Herde (kennt kein Morgen):
         "Mäins, meins, meins, meins, ...." (Wiese weg, alles total braun)
