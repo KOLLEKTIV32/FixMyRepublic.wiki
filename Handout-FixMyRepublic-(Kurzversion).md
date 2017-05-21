@@ -13,9 +13,9 @@ Die transparenten und formalisierten Entscheidungsprozesse des aktuellen Republi
 * Entscheidungen anhand "Hat die Haare schön" mit Zwang in qualitätsunspezifisches "Quak" (Ja) oder Nicht Quak" (Nein) getroffen werden, siehe auch "[Sei kein Frosch](https://github.com/KOLLEKTIV32/FixMyRepublic/wiki/Sei-kein-Frosch)"
 * ohne skalierbares Feedback über die bedarfs- und werteorientierte Qualität einer Idee oder Handlung
 
-..., sind übertragenermaßen wie ein Wesen ohne Kopf, das in seiner Logik nur eine Wahrheit, These, Antithese und Kampf kennt, das weder Glück noch Schmerz empfindet und auch keinen [Kohärenzsinn](http://flexikon.doccheck.com/de/Koh%C3%A4renzsinn) hat.
+..., sind übertragenermaßen wie ein Wesen ohne Kopf, das in seiner Logik nur eine Wahrheit, These, Antithese und Kampf kennt, das weder Glück noch Schmerz empfindet, nicht lernen kann und auch keinen [Kohärenzsinn](http://flexikon.doccheck.com/de/Koh%C3%A4renzsinn) hat.
 
-Der Kohärenzsinn ist die Fähigkeit des Menschen, mit sich, seiner Umwelt und der Natur im Einklang (d.h. bedarfsorientiert, passgenau und vorausschauend) - man könnte auch sagen: "repräsentativ" zu handeln. Im aktuellen Republik-Standard ohne Kohärenzsinn (marktkonforme Demonkratie) wird der Mensch jedoch zwangsläufig auf niedere, instrumentelle Steuerungsebenen degradiert, d.h. er lernt eher machtgetriebenes oder reflexartiges, durch Belohnung und Bestrafung affektkonditioniertes Verhalten.
+Der Kohärenzsinn ist die Fähigkeit des Menschen, mit sich, seiner Umwelt und der Natur im Einklang (d.h. bedarfsorientiert, passgenau und vorausschauend) - man könnte auch sagen: "repräsentativ" zu handeln. Im aktuellen Republik-Standard ohne Kohärenzsinn (marktkonforme Demonkratie) wird der Mensch jedoch zwangsläufig auf niedere, instrumentelle Steuerungsebenen degradiert, d.h. er lernt vor allem machtgetriebenes oder reflexartiges, durch Belohnung und Bestrafung affektkonditioniertes Verhalten in zudem zum Teil pervertierten Belohnungssystemen.
 
 Dazu eine kleine Kurzgeschichte:
 
@@ -32,7 +32,7 @@ Dazu eine kleine Kurzgeschichte:
       Schwarzes Schaf (nachdenklich in den Himmel schauend):
         "Wie wirklich ist die Wirklichkeit?
          Warum ist die Wiese grün?"
-      Antwort vom G. (amüsiert):
+      Antwort von G. (amüsiert):
         "So wirklich, wie sie sich jeweils durch Darm und Gehirn drängt.
          Es hängt damit zusammen, wieviel es hat und wieviel davon jeweils aktiv ist."
       Herde (kennt kein Morgen):
@@ -40,7 +40,7 @@ Dazu eine kleine Kurzgeschichte:
       Schwarzes Schaf (wird Journalist):
         "Shit!"
 
-F!xMyRepublic soll zum Wohle aller Wesen mit Kopf den aktuellen Republik-Standard mit substantiell mehr Teilhabe und Hirnfunktionen, d.h. mehr selbstgesteuertes Lernen, Faktenkontrolle, Weitsicht, Empathie und [Kohärenzsinn](http://flexikon.doccheck.com/de/Koh%C3%A4renzsinn) ausstatten. Dafür erweitern wir den Republik-Standard um verbessertes Feedback und [Systemisches Konsensierens](http://www.sk-prinzip.eu/) und wollen damit die Qualität von Information, Diskussion und politischen Entscheidungen direkt in Richtung mehr Demokratie, Gemeinwohl und Menschenrechte verbessern.
+F!xMyRepublic soll zum Wohle aller Wesen mit Kopf den aktuellen Republik-Standard mit substantiell mehr Teilhabe und Hirnfunktionen, d.h. mehr selbstgesteuertes Lernen, Faktenkontrolle, Weitsicht, Empathie, Kreativität und [Kohärenzsinn](http://flexikon.doccheck.com/de/Koh%C3%A4renzsinn) ausstatten. Dafür erweitern wir den Republik-Standard um verbessertes Feedback und [Systemisches Konsensierens](http://www.sk-prinzip.eu/) und wollen damit die Qualität von Information, Diskussion und politischen Entscheidungen direkt in Richtung mehr Demokratie, Gemeinwohl und Menschenrechte verbessern.
 
 F!xMyRepublic bildet auf einer virtuellen Leinwand genau die sensible Phase einer freien und gewissenhaften Meinungs- und Willensbildung ab, die beim aktuellen Republik-Standard intransparent "im Dunkeln" abläuft (siehe Eisbergteil unter Wasser). 
 
