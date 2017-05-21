@@ -13,7 +13,9 @@ Die bisher transparenten und formalisierten Entscheidungsprozesse des aktuellen 
 * Entscheidungen anhand "Hat die Haare schön" mit Zwang in qualitätsunspezifisches "Quak" (Ja) oder Nicht Quak" (Nein) getroffen werden, siehe auch "[Sei kein Frosch](https://github.com/KOLLEKTIV32/FixMyRepublic/wiki/Sei-kein-Frosch)"
 * ohne skalierbares Feedback über die bedarfs- und werteorientierte Qualität einer Idee oder Handlung
 
-..., sind übertragenermaßen wie ein Wesen ohne Kopf, das in seiner Logik nur eine Wahrheit, These-Antithese und Kampf kennt und das weder Glück noch Schmerz empfindet, geschweige denn einen [Kohärenzsinn](http://flexikon.doccheck.com/de/Koh%C3%A4renzsinn) hat, wodurch der Mensch in seinem geistigen Potential zwangsläufig auf niedere, instrumentelle Steuerungsebenen (z.B. triebhaftes oder durch Belohnung und Bestrafung konditioniertes Verhalten) degradiert wird.
+..., sind übertragenermaßen wie ein Wesen ohne Kopf, das in seiner Logik nur eine Wahrheit, These, Antithese und Kampf kennt, das weder Glück noch Schmerz empfindet und auch keinen [Kohärenzsinn](http://flexikon.doccheck.com/de/Koh%C3%A4renzsinn) hat.
+
+Der Kohärenzsinn ist die Fähigkeit des Menschen, mit sich, seiner Umwelt und der Natur im Einklang (passgenau) zu handeln. Im aktuellen Republik-Standard wird der Mensch jedoch zwangsläufig auf niedere, instrumentelle Steuerungsebenen (z.B. monetär triebhaftes oder durch Belohnung und Bestrafung konditioniertes Verhalten) degradiert.
 
 Dazu eine kleine Kurzgeschichte:
 
