@@ -37,7 +37,7 @@ Dazu eine kleine Kurzgeschichte:
          Es hängt damit zusammen, wieviel es hat und wieviel davon jeweils aktiv ist."
       Herde (kennt kein Morgen):
         "Mäins, meins, meins, meins, ...." (Wiese weg, alles total braun)
-      Schwarzes Schaf (wird Journalist):
+      Schwarzes Schaf (wird teilnehmender Beobachter):
         "Shit!"
 
 F!xMyRepublic soll zum Wohle aller Wesen mit Kopf den aktuellen Republik-Standard mit substantiell mehr Teilhabe und Hirnfunktionen, d.h. mehr Faktenkontrolle, Weitsicht, Empathie und [Kohärenzsinn](http://flexikon.doccheck.com/de/Koh%C3%A4renzsinn) ausstatten. Dafür erweitern wir den Republik-Standard um verbessertes Feedback und [Systemisches Konsensierens](http://www.sk-prinzip.eu/) und wollen damit die Qualität von Information, Diskussion und politischen Entscheidungen direkt in Richtung mehr Demokratie, Gemeinwohl und Menschenrechte verbessern.
