@@ -22,15 +22,16 @@ Dazu eine kleine Kurzgeschichte:
      "Begebenheit auf einer grünen Wiese"
 
      Mehrere Schafe stehen fressend in privilegierten Klüngelbünden
-     auf einem bürokratiezerfurchten Feld und behaupten,
-     das Wesen des Republik-Standards würde sich "mit Gottes Hilfe"
-     der Vielfalt und dem Gemeinwohl aller widmen
-     und sich vorausschauend selbstorganisieren.
+     auf einem bürokratiezerfurchten Feldabschnitt und behaupten,
+     das Wesen des Republik-Standards würde sich mit "Gottes Hilfe"
+     der Allmende, Vielfalt und dem Gemeinwohl widmen
+     und sich vorausschauend selbstorganisieren...
 
 ![Schafe und Mehrheiten](http://www.bilder-hochladen.net/files/big/m0ha-h-2bdf.jpg)
 
       Schwarzes Schaf (nachdenklich in den Himmel schauend):
-        "Wie wirklich ist die Wirklichkeit? Warum ist die Wiese grün?"
+        "Wie wirklich ist die Wirklichkeit?
+         Warum ist die Wiese grün?"
       Antwort von Gott (amüsiert):
         "So wirklich, wie sie sich durch jeweils durch Darm oder Gehirn drängt.
          Es hängt damit zusammen, wieviel es davon hat und wieviel jeweils aktiv ist."
