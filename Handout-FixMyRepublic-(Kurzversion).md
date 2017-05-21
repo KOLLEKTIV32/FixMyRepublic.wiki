@@ -14,7 +14,7 @@ Die bisher transparenten und formalisierten Entscheidungsprozesse des aktuellen 
 
 ... sind übertragenermaßen wie ein Wesen ohne Kopf, das in seiner Logik nur eine Wahrheit, Gegeneinander und Kampf kennt und das weder Glück noch Schmerz empfindet!
 
-Jedoch sehr viele Schafe, die in privilegierten Klüngel-Gründen auf der grünen Wiese stehen, behaupten, ES - also das Wesen des Republik-Standards - würde sich (mit Gottes Hilfe) dem Gemeinwohl widmen, aus Fehlern lernen, sich werteorientiert selbstregulieren und ein freies, friedliches und plurales Miteinander für jeden ermöglichen. Dazu eine kleine Kurzgeschichte:
+Jedoch sehr viele Schafe, die in privilegierten Klüngelbünden auf der grünen Wiese stehen, behaupten, ES - also das Wesen des Republik-Standards - würde sich (mit Gottes Hilfe) dem Gemeinwohl widmen und sich werteorientiert selbstregulieren. Dazu eine kleine Kurzgeschichte:
     
       "Begebenheit auf einer grünen Wiese":
 
