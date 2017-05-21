@@ -21,7 +21,7 @@ Dazu eine kleine Kurzgeschichte:
 
      "Begebenheit auf einer grünen Wiese"
 
-     Mehrere Schafe stehen in privilegierten Klüngelbünden
+     Mehrere Schafe stehen fressend in privilegierten Klüngelbünden
      auf einem bürokratiezerfurchten Feld und behaupten,
      das Wesen des Republik-Standards würde sich "mit Gottes Hilfe"
      der Vielfalt und dem Gemeinwohl aller widmen
