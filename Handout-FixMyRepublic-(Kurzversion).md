@@ -21,7 +21,7 @@ Dazu eine kleine Kurzgeschichte:
 
      "Begebenheit auf einer grünen Wiese"
 
-     Einige Schafe stehen in privilegierten Klüngelbünden
+     Mehrere Schafe stehen in privilegierten Klüngelbünden
      auf einem bürokratiezerfurchten Feld und behaupten,
      das Wesen des Republik-Standards würde sich "mit Gottes Hilfe"
      der Vielfalt und dem Gemeinwohl aller widmen
@@ -30,7 +30,7 @@ Dazu eine kleine Kurzgeschichte:
 ![Schafe und Mehrheiten](http://www.bilder-hochladen.net/files/big/m0ha-h-2bdf.jpg)
 
       Schwarzes Schaf (nachdenklich in den Himmel schauend):
-        "Wie wirklich ist die Wirklichkeit" "Warum ist die Wiese grün?"
+        "Wie wirklich ist die Wirklichkeit? Warum ist die Wiese grün?"
       Antwort von Gott (amüsiert):
         "So wirklich, wie sie sich durch den Darm oder das Gehirn drängt.
          Es hängt damit zusammen, wieviel es davon hat und wieviel jeweils aktiv ist."
