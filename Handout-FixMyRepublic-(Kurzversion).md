@@ -15,7 +15,7 @@ Die bisher transparenten und formalisierten Entscheidungsprozesse des aktuellen 
 
 ..., sind übertragenermaßen wie ein Wesen ohne Kopf, das in seiner Logik nur eine Wahrheit, These, Antithese und Kampf kennt, das weder Glück noch Schmerz empfindet und auch keinen [Kohärenzsinn](http://flexikon.doccheck.com/de/Koh%C3%A4renzsinn) hat.
 
-Der Kohärenzsinn ist die Fähigkeit des Menschen, mit sich, seiner Umwelt und der Natur im Einklang (d.h. bedarfsorientiert und passgenau) zu handeln. Im aktuellen Republik-Standard wird der Mensch jedoch zwangsläufig auf niedere, instrumentelle Steuerungsebenen (z.B. monetär triebhaftes oder reflexartiges durch Belohnung und Bestrafung konditioniertes, affektives Verhalten) degradiert.
+Der Kohärenzsinn ist die Fähigkeit des Menschen, mit sich, seiner Umwelt und der Natur im Einklang (d.h. bedarfsorientiert und passgenau) zu handeln. Im aktuellen Republik-Standard ohne Kohärenzsinn (marktkonforme Demonkratie) wird der Mensch jedoch zwangsläufig auf niedere, instrumentelle Steuerungsebenen degradiert (d.h. eher machtgetriebenes oder reflexartiges, durch Belohnung und Bestrafung affektkonditioniertes Verhalten).
 
 Dazu eine kleine Kurzgeschichte:
 
