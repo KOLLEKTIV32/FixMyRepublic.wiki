@@ -26,10 +26,10 @@ Dazu eine kleine Kurzgeschichte:
 
       Schwarzes Schaf (nachdenklich in den Himmel schauend):
         "Warum ist die Wiese grün? Wie wirklich ist die Wirklichkeit"?
-      Antwort von Gott:
+      Antwort von Gott (amüsiert):
         "So wirklich, wie sie sich durch Darm oder Gehirn drängt.
          Es hängt damit zusammen, wieviel es davon hat und wieviel jeweils aktiv ist."
-      Herde:
+      Herde (kennt kein Morgen):
         "Meins, meins, meins, meins, ...." (Wiese weg, alles braun)
       Schwarzes Schaf (hungrig):
         "Shit!"
