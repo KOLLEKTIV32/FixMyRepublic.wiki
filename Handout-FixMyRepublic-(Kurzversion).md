@@ -34,8 +34,8 @@ Dazu eine kleine Kurzgeschichte:
          Warum ist die Wiese grün?"
       Antwort von G. (höheres Selbst):
         "So wirklich, wie es sich jeweils durch Magen-Darm oder das Gehirn drängt.
-         Es hängt damit zusammen, wieviel es hat und wieviel davon jeweils aktiv ist."
-      Herde (kennt kein Morgen):
+         Es hängt damit zusammen, wieviel man hat und wieviel davon jeweils aktiv ist."
+      Herde derweil massig am Privatisieren (kennt kein Morgen):
         "Mäins, meins, meins, meins, ...." (Wiese weg, alles total braun)
       Schwarzes Schaf (wird Journalist):
         "Shit!"
