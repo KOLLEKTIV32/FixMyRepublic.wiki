@@ -32,7 +32,7 @@ Dazu eine kleine Kurzgeschichte:
       Schwarzes Schaf (nachdenklich in den Himmel schauend):
         "Wie wirklich ist die Wirklichkeit?
          Warum ist die Wiese grün?"
-      Antwort von Gott (amüsiert):
+      Antwort vom G. (amüsiert):
         "So wirklich, wie sie sich jeweils durch Darm und Gehirn drängt.
          Es hängt damit zusammen, wieviel es hat und wieviel davon jeweils aktiv ist."
       Herde (kennt kein Morgen):
