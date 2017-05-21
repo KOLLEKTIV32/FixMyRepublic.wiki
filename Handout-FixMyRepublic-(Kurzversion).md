@@ -13,15 +13,15 @@ Die bisher transparenten und formalisierten Entscheidungsprozesse des aktuellen 
 
 ... sind übertragenermaßen wie ein Wesen ohne Kopf, das in seiner Logik nur eine Wahrheit, Gegeneinander und Kampf kennt und das weder Glück noch Schmerz empfindet!
 
-Jedoch sehr viele Schafe, die in privilegierten Klüngel-Gründen auf der grünen Wiese stehen, behaupten, ES - also das Wesen des Republik-Standards - würde sich (mit Gottes Hilfe) dem Gemeinwohl widmen, aus Fehlern lernen, sich werteorientiert selbstregulieren und ein freies und friedliches, plurales Miteinander ermöglichen...
+Jedoch sehr viele Schafe, die in privilegierten Klüngel-Gründen auf der grünen Wiese stehen, behaupten, ES - also das Wesen des Republik-Standards - würde sich (mit Gottes Hilfe) dem Gemeinwohl widmen, aus Fehlern lernen, sich werteorientiert selbstregulieren und ein freies und friedliches, plurales Miteinander für jeden ermöglichen...
     
-      Begebenheit auf einer grünen Wiese:
+      Dazu eine Begebenheit auf einer grünen Wiese:
 
       Schwarzes Schaf (in den Himmel schauend):
-           "Wie wirklich ist die Wirklichkeit"?
+           "Warum ist die Wiese grün? Wie wirklich ist die Wirklichkeit"?
       Antwort von Gott:
            "So wirklich, wie sie sich durch deinen Darm oder dein Gehirn drängt.
-            Es kommt darauf an, wieviel man jeweils darin hat."
+            Es hängt davon ab, wieviel man jeweils darin hat."
       Herde:
            "Meins, meins, meins, meins, ...." (Gras weg, alles braun)
       Schwarzes Schaf:
@@ -31,17 +31,17 @@ Jedoch sehr viele Schafe, die in privilegierten Klüngel-Gründen auf der grüne
 
 F!xMyRepublic soll zum Wohle aller Wesen mit Kopf den aktuellen Republik-Standard mit substantiell mehr Hirn, Empathie und Bewusstsein ausstatten. Wir erweitern dafür den Republik-Standard um verbessertes [Systemisches Konsensierens](http://www.sk-prinzip.eu/) und wollen damit die Qualität von Information, Diskussion und politischen Entscheidungen direkt in Richtung mehr Demokratie, Gemeinwohl und Menschenrechte verbessern.
 
-F!xMyRepublic bildet genau die sensible Phase einer freien und gewissenhaften Meinungs- und Willensbildung ab, die beim aktuellen Republik-Standard intransparent "im Dunkeln" abläuft (siehe Eisbergteil unter Wasser). 
+F!xMyRepublic bildet auf einer virtuellen Leindwand genau die sensible Phase einer freien und gewissenhaften Meinungs- und Willensbildung ab, die beim aktuellen Republik-Standard intransparent "im Dunkeln" abläuft (siehe Eisbergteil unter Wasser). 
 
 _Eisberg-Modell cc by Janonymous & Bestenfalls_
 
 ![Grafik Eisberg-Modell cc by janonymous & bestenfalls](http://www.bilder-hochladen.net/files/big/m0ha-6-0ff0.jpg)
 
-Mit zunehmend intensiver, transparent formalisierter Willensbildung (bottom up, d.h. von.. unten nach oben, der Wurzel ausgehend) nimmt dabei transparent die Bedarfsorientierung und die Anzahl der kollektiven, geistigen Umdrehungen ("Stille Revolution") vor einer Entscheidung zu.
+Mit zunehmend intensiver, transparent formalisierter Willensbildung (bottom up, d.h. von.. unten nach oben, der Wurzel ausgehend) nimmt dabei transparent die Bürgernähe, Bedarfsorientierung und die Anzahl der kollektiven, geistigen Umdrehungen ("Stille Revolution") vor einer Entscheidung zu.
 
 Für eine intelligente Selbstorganisation und nachhaltiges Handeln sowie zur Bewusstwerdung des Dunkelfelds – der Eisbergfläche unter Wasser – bedarf es einer virtuellen Leinwand für Vernunft und Gemeinwohl, die sensibel die wichtigsten Bedürfnisse, Problemmerkmale sowie Ziele und Werte der Basis abbildet und mit der man Lösungen transparent anhand ihrer problem- und zielspezifischen Passung diskutieren, optimieren und abstimmen kann.
 
-Bei F!xMyRepublic wird die Qualität von Informationen, Vorschlägen und Argumenten anhand von 6+i Vernunftskriterien erfragt, gemessen und optimiert, die wiederum 2 Dimensionen des Gemeinwohls (G.) zugeordnet werden: P+ (Wohlsein/Glück) und P- (Unwohlsein/Schmerz). Die Eignung von Personen (P5) wird in der ersten Prototyp-Version von F!xMyRepublic noch nicht erfasst.
+Bei F!xMyRepublic wird die Qualität von Informationen, Vorschlägen und Argumenten anhand von Vernunftskriterien, wie Priorität, Prägnanz und Passung erfragt, gemessen und optimiert, die wiederum 2 Dimensionen des Gemeinwohls (G.) zugeordnet werden: P+ (Wohlsein/Glück) und P- (Unwohlsein/Schmerz). Die Eignung von Personen (P5) wird in der ersten Prototyp-Version von F!xMyRepublic noch nicht erfasst.
 
 _Modell und Fragen zur Messung von Vernunft (iP7) & Gemeinwohl (P+/P-)_
 
