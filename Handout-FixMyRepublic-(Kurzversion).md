@@ -7,13 +7,13 @@ d!sco ontology network / K32
 
 Die bisher transparenten und formalisierten Entscheidungsprozesse des aktuellen Republik-Standards, d.h. ...
 
-* intransparente, nicht basisorientierte Gewichtung von Problemen und Prioritäten,
-* von oben intransparent herbeigeführte Reduktion der Lösungen,
-* geschlossene bzw. Entweder-Oder-Fragen (= oft mit Zwang in [falsche Dilemmata](https://de.wikipedia.org/wiki/Falsches_Dilemma)) und
-* Entscheidungen anhand "Hat die Haare schön" mit Zwang in qualitätsunspezifisches "Quak" (Ja) oder Nicht Quak" (Nein), siehe auch "[Sei kein Frosch](https://github.com/KOLLEKTIV32/FixMyRepublic/wiki/Sei-kein-Frosch)"
+* intransparente und ungenaue Gewichtung von Problemen und Prioritäten
+* mit zusätzlich von oben intransparent herbeigeführter Reduktion der Lösungen
+* und geschlossenen bzw. Entweder-Oder-Fragen (= oft mit Zwang in [falsche Dilemmata](https://de.wikipedia.org/wiki/Falsches_Dilemma)) wobei
+* Entscheidungen anhand "Hat die Haare schön" mit Zwang in qualitätsunspezifisches "Quak" (Ja) oder Nicht Quak" (Nein) getroffen werden, siehe auch "[Sei kein Frosch](https://github.com/KOLLEKTIV32/FixMyRepublic/wiki/Sei-kein-Frosch)"
 * ohne skalierbares Feedback über die bedarfs- und werteorientierte Qualität einer Idee oder Handlung
 
-... sind übertragenermaßen ein Wesen ohne Kopf, das in seiner Logik nur eine Wahrheit, Gegeneinander und Kampf kennt und das weder Glück noch Schmerz empfindet.
+..., sind übertragenermaßen wie ein Wesen ohne Kopf, das in seiner Logik nur eine Wahrheit, These-Antithese und Kampf kennt und das weder Glück noch Schmerz empfindet, geschweige denn einen [Kohärenzsinn](http://flexikon.doccheck.com/de/Koh%C3%A4renzsinn) hat, wodurch der Mensch in seinem geistigen Potential zwangsläufig auf niedere, instrumentelle Steuerungsebenen (z.B. triebhaftes oder durch Belohnung und Bestrafung konditioniertes Verhalten) degradiert wird.
 
 Dazu eine kleine Kurzgeschichte:
 
