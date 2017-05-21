@@ -14,10 +14,22 @@ Die bisher transparenten und formalisierten Entscheidungsprozesse des aktuellen 
 ...sind übertragenermaßen wie ein Wesen ohne Kopf, das in seiner Logik nur Gegeneinander und Kampf kennt und dass weder Glück noch Schmerz empfinden kann.
 
 Jedoch sehr viele Schafe, die in privilegierten Klüngel-Gründen auf der grünen Wiese stehen, behaupten, ES - also das Wesen des Republik-Standards - würde sich (mit Gottes Hilfe) dem Gemeinwohl widmen, aus Fehlern lernen, sich werteorientiert selbstregulieren und ein freies und friedliches, plurales Miteinander ermöglichen...
+    
+      Begebenheit auf einer grünen Wiese:
+
+      Schwarzes Schaf (in den Himmel schauend):
+           "Wie wirklich ist die Wirklichkeit"?
+      Antwort von Gott:
+           "So wirklich, wie sie sich durch deinen Darm oder dein Gehirn drängt.
+            Es kommt darauf an, wieviel man jeweils davon hat."
+      Herde:
+           "Meins, meins, meins, meins, ...." (Gras weg, alles braun)
+      Schwarzes Schaf:
+           "Shit!"
 
 ![Schafe und Mehrheiten](http://www.bilder-hochladen.net/files/big/m0ha-h-2bdf.jpg)
 
-F!xMyRepublic soll den aktuellen Republik-Standard zum Wohle aller Wesen mit Kopf mit substantiell mehr Hirn, Empathie und Bewusstsein ausstatten. Wir erweitern dafür den Republik-Standard um neue partizipative Konsensverfahren und wollen damit die Qualität von Information, Diskussion und Entscheidungen verbessern.
+F!xMyRepublic soll zum Wohle aller Wesen mit Kopf den aktuellen Republik-Standard mit substantiell mehr Hirn, Empathie und Bewusstsein ausstatten. Wir erweitern dafür den Republik-Standard um verbessertes Systemisches Konsensieren und wollen damit die Qualität von Information, Diskussion und Entscheidungen verbessern.
 
 Wir erweitern die Methode des [Systemischen Konsensierens](http://www.sk-prinzip.eu/), die ihrerseits eine Erweiterung des Republik-Standards ist (siehe Abb.1). Mit zunehmend intensiver, transparent formalisierter Bottom-Up-Konsensverfahren (von.. unten nach oben, der Wurzel ausgehend) nimmt dabei transparent die Anzahl der kollektiven, geistigen Umdrehungen ("Stille Revolution") vor einer Entscheidung zu.
 
