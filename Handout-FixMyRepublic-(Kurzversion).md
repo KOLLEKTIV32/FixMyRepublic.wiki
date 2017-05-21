@@ -29,7 +29,7 @@ Jedoch sehr viele Schafe, die in privilegierten Klüngel-Gründen auf der grüne
 
 ![Schafe und Mehrheiten](http://www.bilder-hochladen.net/files/big/m0ha-h-2bdf.jpg)
 
-F!xMyRepublic soll zum Wohle aller Wesen mit Kopf den aktuellen Republik-Standard mit substantiell mehr Hirn, Empathie und Bewusstsein ausstatten. Wir erweitern dafür den Republik-Standard um verbessertes Systemisches Konsensieren und wollen damit die Qualität von Information, Diskussion und Entscheidungen verbessern.
+F!xMyRepublic soll zum Wohle aller Wesen mit Kopf den aktuellen Republik-Standard mit substantiell mehr Hirn, Empathie und Bewusstsein ausstatten. Wir erweitern dafür den Republik-Standard um verbessertes Systemisches Konsensieren und wollen damit die Qualität von Information, Diskussion und politischen Entscheidungen direkt in Richtung mehr Demokratie, Gemeinwohl und Menschenrechte verbessern.
 
 Wir erweitern die Methode des [Systemischen Konsensierens](http://www.sk-prinzip.eu/), die ihrerseits eine Erweiterung des Republik-Standards ist (siehe Abb.1). Mit zunehmend intensiver, transparent formalisierter Bottom-Up-Konsensverfahren (von.. unten nach oben, der Wurzel ausgehend) nimmt dabei transparent die Anzahl der kollektiven, geistigen Umdrehungen ("Stille Revolution") vor einer Entscheidung zu.
 
@@ -37,7 +37,7 @@ _Abbildung 1: Eisberg-Modell cc by Janonymous & Bestenfalls_
 
 ![Abb. 1: Grafik Eisberg-Modell cc by janonymous & bestenfalls](http://www.bilder-hochladen.net/files/big/m0ha-6-0ff0.jpg)
 
-**F!xMyRepublic** bildet genau die sensible Phase einer freien Meinungs- und Willensbildung ab, die beim aktuellen Republik-Standard intransparent "im Dunkeln" abläuft (siehe Abb. 1 Eisbergteil unter Wasser). 
+**F!xMyRepublic** bildet genau die sensible Phase einer freien und gewissenhaften Meinungs- und Willensbildung ab, die beim aktuellen Republik-Standard intransparent "im Dunkeln" abläuft (siehe Abb. 1 Eisbergteil unter Wasser). 
 
 Für eine intelligente Selbstorganisation und nachhaltiges Handeln sowie zur Bewusstwerdung des Dunkelfelds – der Eisbergfläche unter Wasser – bedarf es einer virtuellen Leinwand für Vernunft und Gemeinwohl, die sensibel die wichtigsten Bedürfnisse, Problemmerkmale sowie Ziele und Werte der Basis abbildet und mit der man Lösungen transparent anhand ihrer problem- und zielspezifischen Passung diskutieren, optimieren und abstimmen kann.
 
