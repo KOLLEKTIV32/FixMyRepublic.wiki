@@ -23,8 +23,8 @@ Dazu eine kleine Kurzgeschichte:
 
      Mährere Schafe stehen fressend in privilegierten Klüngelbünden
      auf einem bürokratiezerfurchten Feldabschnitt
-     und behaupten, der Republik-Standard würde sich mit "Gottes Hilfe"
-     der Allmende, Vielfalt und dem Gemeinwohl widmen
+     und behaupten, der Republik-Standard würde durch Gottes Hilfe
+     der Allmende, der Vielfalt und dem Gemeinwohl dienen
      und sich vorausschauend selbstorganisieren...
 
 ![Schafe und Mehrheiten](http://www.bilder-hochladen.net/files/big/m0ha-h-2bdf.jpg)
@@ -37,7 +37,7 @@ Dazu eine kleine Kurzgeschichte:
          Es hängt damit zusammen, wieviel es hat und wieviel davon jeweils aktiv ist."
       Herde (kennt kein Morgen):
         "Mäins, meins, meins, meins, ...." (Wiese weg, alles total braun)
-      Schwarzes Schaf (hungrig, wird Journalist):
+      Schwarzes Schaf (wird Journalist):
         "Shit!"
 
 F!xMyRepublic soll zum Wohle aller Wesen mit Kopf den aktuellen Republik-Standard mit substantiell mehr Hirnfunktionen, d.h. mehr Teilhabe, Weitsicht, Empathie und [Bewusstsein](http://flexikon.doccheck.com/de/Koh%C3%A4renzsinn) ausstatten. Wir erweitern dafür den Republik-Standard um verbessertes Feedback und [Systemisches Konsensierens](http://www.sk-prinzip.eu/) und wollen damit die Qualität von Information, Diskussion und politischen Entscheidungen direkt in Richtung mehr Demokratie, Gemeinwohl und Menschenrechte verbessern.
