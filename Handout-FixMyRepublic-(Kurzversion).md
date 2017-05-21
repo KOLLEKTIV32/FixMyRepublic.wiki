@@ -51,7 +51,7 @@ Für eine intelligente Selbstorganisation und nachhaltiges Handeln sowie zur Bew
 
 Mit zunehmend intensiver, transparent formalisierter Willensbildung (bottom up, d.h. von.. unten nach oben, der Wurzel ausgehend) nimmt dabei transparent die Bürgernähe, Bedarfsorientierung und die Anzahl der kollektiven, geistigen Umdrehungen ("Stille Revolution") vor einer Entscheidung zu.
 
-Bei F!xMyRepublic wird die Qualität von Informationen, Vorschlägen und Argumenten anhand von Vernunftskriterien, wie Priorität, Prägnanz und Passung erfragt, gemessen und optimiert, die wiederum 2 Dimensionen des Gemeinwohls (G.) zugeordnet werden: P+ (Wohlsein/Glück) und P- (Unwohlsein/Schmerz). Die Eignung von Personen (P5) wird in der ersten Prototyp-Version von F!xMyRepublic noch nicht erfasst.
+Bei F!xMyRepublic wird die Qualität von Informationen, Vorschlägen und Argumenten mit der Tiefe des Eisbergs zunehmend intensiv mittels Vernunftskriterien, wie Priorität, Prägnanz und Passung bewertet und optimiert, die wiederum 2 Dimensionen des Gemeinwohls (G.) zugeordnet werden: P+ (Wohlsein/Glück) und P- (Unwohlsein/Schmerz). Die Eignung von Personen (P5) wird in der ersten Prototyp-Version von F!xMyRepublic noch nicht erfasst.
 
 _Modell und Fragen zur Messung von Vernunft (iP7) & Gemeinwohl (P+/P-)_
 
