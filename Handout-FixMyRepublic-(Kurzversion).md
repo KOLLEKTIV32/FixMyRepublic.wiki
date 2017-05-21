@@ -14,19 +14,19 @@ Die bisher transparenten und formalisierten Entscheidungsprozesse des aktuellen 
 
 ... sind übertragenermaßen wie ein Wesen ohne Kopf, das in seiner Logik nur eine Wahrheit, Gegeneinander und Kampf kennt und das weder Glück noch Schmerz empfindet!
 
-Jedoch sehr viele Schafe, die in privilegierten Klüngel-Gründen auf der grünen Wiese stehen, behaupten, ES - also das Wesen des Republik-Standards - würde sich (mit Gottes Hilfe) dem Gemeinwohl widmen, aus Fehlern lernen, sich werteorientiert selbstregulieren und ein würdiges, friedliches und plurales Miteinander für jeden ermöglichen...
+Jedoch sehr viele Schafe, die in privilegierten Klüngel-Gründen auf der grünen Wiese stehen, behaupten, ES - also das Wesen des Republik-Standards - würde sich (Schwur auf Gottes Hilfe) dem Gemeinwohl widmen, aus Fehlern lernen, sich werteorientiert selbstregulieren und ein freies, friedliches und plurales Miteinander für jeden ermöglichen. Dazu eine kleine Kurzgeschichte:
     
-      Kurzgeschichte "Begebenheit auf einer grünen Wiese":
+      "Begebenheit auf einer grünen Wiese":
 
       Schwarzes Schaf (nachdenklich in den Himmel schauend):
         "Warum ist die Wiese grün? Wie wirklich ist die Wirklichkeit"?
       Antwort von Gott:
-        "So wirklich, wie sie sich durch deinen Darm oder dein Gehirn drängt.
-        Es hängt damit zusammen, wieviel man jeweils davon hat und wieviel aktiv ist."
+        "So wirklich, wie sie sich durch Darm oder Gehirn drängt.
+         Es hängt damit zusammen, wieviel es davon hat und wieviel jeweils aktiv ist."
       Herde:
         "Meins, meins, meins, meins, ...." (Wiese weg, alles braun)
-      Schwarzes Schaf:
-        "Shit"
+      Schwarzes Schaf (hungrig):
+        "Shit!"
 
 ![Schafe und Mehrheiten](http://www.bilder-hochladen.net/files/big/m0ha-h-2bdf.jpg)
 
