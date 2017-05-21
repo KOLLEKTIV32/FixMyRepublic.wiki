@@ -11,7 +11,7 @@ Die bisher transparenten und formalisierten Entscheidungsprozesse des aktuellen 
 * Entweder-Oder-Fragen (= oft mit Zwang in [falsche Dilemmata](https://de.wikipedia.org/wiki/Falsches_Dilemma)) und
 * Entscheidungen anhand "Hat die Haare schön" mit Zwang in qualitätsunspezifisches "Quak" oder Nicht Quak"
 
-... sind übertragenermaßen wie ein Wesen ohne Kopf, das in seiner Logik nur Gegeneinander und Kampf kennt und dass weder Glück noch Schmerz empfindet!
+... sind übertragenermaßen wie ein Wesen ohne Kopf, das in seiner Logik nur Gegeneinander und Kampf kennt und das weder Glück noch Schmerz empfindet!
 
 Jedoch sehr viele Schafe, die in privilegierten Klüngel-Gründen auf der grünen Wiese stehen, behaupten, ES - also das Wesen des Republik-Standards - würde sich (mit Gottes Hilfe) dem Gemeinwohl widmen, aus Fehlern lernen, sich werteorientiert selbstregulieren und ein freies und friedliches, plurales Miteinander ermöglichen...
     
