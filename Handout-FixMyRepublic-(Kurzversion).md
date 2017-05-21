@@ -4,6 +4,7 @@ d!sco ontology network / K32
 
 **- Kurzversion [mit Musik](https://www.youtube.com/watch?v=BydBT6pEqz4&list=RDL-I1x5Ic9Dw&index=5) -**
 
+
 Die bisher transparenten und formalisierten Entscheidungsprozesse des aktuellen Republik-Standards, d.h. ...
 
 * intransparente, nicht konsensierte Probleme und Prioritäten,
@@ -15,7 +16,7 @@ Die bisher transparenten und formalisierten Entscheidungsprozesse des aktuellen 
 
 Jedoch sehr viele Schafe, die in privilegierten Klüngel-Gründen auf der grünen Wiese stehen, behaupten, ES - also das Wesen des Republik-Standards - würde sich (mit Gottes Hilfe) dem Gemeinwohl widmen, aus Fehlern lernen, sich werteorientiert selbstregulieren und ein freies und friedliches, plurales Miteinander für jeden ermöglichen...
     
-      Dazu eine Begebenheit auf einer grünen Wiese:
+      Kurzgeschichte zu einer Begebenheit auf einer grünen Wiese:
 
       Schwarzes Schaf (in den Himmel schauend):
            "Warum ist die Wiese grün? Wie wirklich ist die Wirklichkeit"?
@@ -23,7 +24,7 @@ Jedoch sehr viele Schafe, die in privilegierten Klüngel-Gründen auf der grüne
            "So wirklich, wie sie sich durch deinen Darm oder dein Gehirn drängt.
             Es hängt davon ab, wieviel man jeweils darin hat."
       Herde:
-           "Meins, meins, meins, meins, ...." (Gras weg, alles braun)
+           "Meins, meins, meins, meins, ...." (Gras total weg, alles braun)
       Schwarzes Schaf:
            "Shit!"
 
