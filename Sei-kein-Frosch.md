@@ -1,4 +1,4 @@
-### Wie der Souverän im aktuellen Republik-Standard fremdgesteuert wird
+### Wie der Souverän im aktuellen Republik-Standard entmündigt wird
 
 Die Entscheidungsfindung erfolgt im aktuellen Republik-Standard nicht transparent nach Eignung, Bedarf/Priorität und Passung mit unseren Grundwerten, sondern in qualitätsunspezifischem Schwarz-Weiß anhand qualitätsunanhängiger Mehrheiten. Der aktuelle Republik-Standard eignet sich nicht dazu, um realitätsorientiert, transparent, valide und zuverlässig die wichtigsten Probleme und passgenaue Lösungen der Basis zu erkennen, geschweige denn diese in Echtzeit zu kontrollieren (was die menschliche, individuelle Intelligenz ausmacht).
 
