@@ -15,7 +15,7 @@ Die transparenten und sensitiv formalisierten Entscheidungsprozesse des aktuelle
 
 ... und sind übertragenermaßen wie ein Wesen ohne Kopf, das in seiner Logik nur eine Wahrheit, These, Antithese und Kampf kennt, das weder Glück noch Schmerz empfindet, nicht lernen kann und auch keinen [Kohärenzsinn](http://flexikon.doccheck.com/de/Koh%C3%A4renzsinn) hat.
 
-Der Kohärenzsinn ist die Fähigkeit des Menschen, mit sich, seiner Umwelt und der Natur im Einklang (d.h. bedarfsorientiert, passgenau und vorausschauend) - man könnte auch sagen: "repräsentativ" zu handeln. Im aktuellen Republik-Standard ohne Kohärenzsinn (marktkonforme Demonkratie mit zunehmendem ökonomischem Rationalismus) wird der Mensch jedoch zwangsläufig auf niedere, instrumentelle Steuerungsebenen degradiert. Dabei lernt er vor allem machtgetriebenes und reflexartiges, durch Belohnung und Bestrafung affektkonditioniertes Verhalten in zum Teil noch pervertierten Belohnungssystemen.
+Der Kohärenzsinn ist die Fähigkeit des Menschen, mit sich, seiner Umwelt und der Natur im Einklang (d.h. bedarfsorientiert, passgenau und vorausschauend) - man könnte auch sagen: "repräsentativ" zu handeln. Im aktuellen Republik-Standard ohne Kohärenzsinn (marktkonforme Demonkratie mit zunehmendem [ökonomischem Rationalismus](http://www.jstor.org/tc/accept?origin=/stable/pdf/j.ctt13www0c.15.pdf?refreqid=search%3A224aa422dd822dffb0b6654bb9528edf)) wird der Mensch jedoch zwangsläufig auf niedere, instrumentelle Steuerungsebenen degradiert. Dabei lernt er vor allem machtgetriebenes und reflexartiges, durch Belohnung und Bestrafung affektkonditioniertes Verhalten in zum Teil noch pervertierten Belohnungssystemen.
 
 Dazu eine kleine Kurzgeschichte:
 
