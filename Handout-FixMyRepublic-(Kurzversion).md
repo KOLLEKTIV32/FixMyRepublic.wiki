@@ -5,13 +5,13 @@ d!sco ontology network / K32
 **- Kurzversion -**
 
 
-Die transparenten und formalisierten Entscheidungsprozesse des aktuellen Republik-Standards kennzeichnen sich durch ...
+Die transparenten und sensitiv formalisierten Entscheidungsprozesse des aktuellen Republik-Standards kennzeichnen sich durch ...
 
 * intransparente und ungenaue Gewichtung von Problemen und Prioritäten
 * mit zusätzlich von oben intransparent herbeigeführter Reduktion der Lösungen
 * und geschlossenen bzw. Entweder-Oder-Fragen (= oft mit Zwang in [falsche Dilemmata](https://de.wikipedia.org/wiki/Falsches_Dilemma)) wobei
 * Entscheidungen anhand "Hat die Haare schön" getroffen werden mit Zwang in qualitätsunspezifisches "Quak" (Ja) oder Nicht Quak" (Nein), siehe auch "[Sei kein Frosch](https://github.com/KOLLEKTIV32/FixMyRepublic/wiki/Sei-kein-Frosch)"
-* ohne skalierbares Feedback über die bedarfs- und werteorientierte Qualität einer Idee oder Handlung
+* ohne skalierbares, wertschätzendes Feedback über die bedarfs- und werteorientierte Qualität einer Idee oder Handlung
 
 ... und sind übertragenermaßen wie ein Wesen ohne Kopf, das in seiner Logik nur eine Wahrheit, These, Antithese und Kampf kennt, das weder Glück noch Schmerz empfindet, nicht lernen kann und auch keinen [Kohärenzsinn](http://flexikon.doccheck.com/de/Koh%C3%A4renzsinn) hat.
 
