@@ -25,7 +25,7 @@ Dazu eine kleine Kurzgeschichte:
      auf einem bürokratiezerfurchten Feldabschnitt
      und behaupten, der Republik-Standard würde mit Gottes Hilfe
      der Allmende, der Vielfalt und dem Gemeinwohl dienen
-     und sich vorausschauend selbstorganisieren...
+     und sich vorausschauend selbstregulieren...
 
 ![Schafe und Mehrheiten](http://www.bilder-hochladen.net/files/big/m0ha-h-2bdf.jpg)
 
