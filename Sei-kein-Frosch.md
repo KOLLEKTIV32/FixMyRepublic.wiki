@@ -1,6 +1,6 @@
 ### Wie der Souverän im aktuellen Republik-Standard entmündigt wird
 
-Die Entscheidungsfindung erfolgt im aktuellen Republik-Standard nicht transparent, sensitiv und formal nach Eignung, Bedarf/Priorität und Passung mit unseren Grundwerten, sondern in qualitätsunspezifischem Schwarz-Weiß anhand qualitätsunanhängiger Mehrheiten. Der aktuelle Republik-Standard eignet sich nicht dazu, um realitätsorientiert, transparent, valide und zuverlässig die wichtigsten Probleme und passgenaue Lösungen der Basis zu erkennen, geschweige denn diese in Echtzeit zu kontrollieren (was die menschliche, individuelle Intelligenz ausmacht).
+Die Entscheidungsfindung erfolgt im aktuellen Republik-Standard nicht transparent, sensitiv und formal nach Eignung, Bedarf/Priorität und Passung mit unseren Grundwerten, sondern in qualitätsunspezifischem Schwarz-Weiß anhand qualitätsunanhängiger Mehrheiten. Der aktuelle Republik-Standard eignet sich nicht dazu, um transparent, valide und zuverlässig die wichtigsten Probleme, die Realität und passgenaue Lösungen zu erkennen bzw. deren Qualität rückzumelden, geschweige denn diese in Echtzeit zu kontrollieren (was die menschliche, individuelle Intelligenz zur Selbst- und [Kohärenzregulation](http://www.salutogenese-zentrum.de/cms/fileadmin/user_upload/Petzold-Theorie-1211-Salutogenese.pdf) ausmacht).
 
 Um dies zu verdeutlichen, ein kleines Gedankenexperiment:
 
