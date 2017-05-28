@@ -62,6 +62,6 @@ Das Modell für's Gemeinwohl in F!xMyRepublic enthält auch eine Glücksformel u
 
 _„Glück entsteht aus einem Meer der Möglichkeiten (P6) durch Selbstaktualisierung (i) von konkretem (P1) Fortschritt (P2) in selbstrelevanter (P3), selbstähnlicher (P4) Kraft (P5).“_
 
-Dem zugrunde liegt ein ganzheitlicher Rational-Choice-Ansatz und ein allgemein humanistisches Verständnis von Mensch, Demokratie und Gemeinwohl:
+Dem zugrunde liegt ein ganzheitlicher, [salutogenetischer](http://www.salutogenese-zentrum.de/cms/main/wissenschaft/glossar.html) Rational-Choice-Ansatz und ein allgemein humanistisches Verständnis von Mensch, Demokratie und Gemeinwohl:
 
 _"In einer echten Demokratie strebt der Mensch gleichberechtigt, frei und solidarisch danach, Schmerz zu vermeiden und Glück zu vermehren."_
