@@ -40,7 +40,7 @@ Dazu eine kleine Kurzgeschichte:
       Schwarzes Schaf (wird Journalist):
         "Shit!"
 
-F!xMyRepublic soll zum Wohle aller Wesen mit Kopf den aktuellen Republik-Standard mit substantiell mehr Teilhabe- und Hirnfunktionen für mehr selbstgesteuertes Lernen, Faktenkontrolle, Weitsicht, Empathie, Kreativität und [Kohärenzsinn](http://flexikon.doccheck.com/de/Koh%C3%A4renzsinn) ausstatten. Dafür erweitern wir den Republik-Standard um verbessertes Feedback und die Best Practise der partizipativen Entscheidungsfindung [z.B. Systemisches Konsensieren](http://www.sk-prinzip.eu/) und wollen damit die Qualität von Information, Diskussion und politischen Entscheidungen direkt in Richtung mehr Demokratie, Gemeinwohl und Menschenrechte verbessern.
+F!xMyRepublic soll zum Wohle aller Wesen mit Kopf den aktuellen Republik-Standard mit substantiell mehr Teilhabe- und Hirnfunktionen für mehr selbstgesteuertes Lernen, Faktenkontrolle, Weitsicht, Empathie, Kreativität und [Kohärenzsinn](http://flexikon.doccheck.com/de/Koh%C3%A4renzsinn) ausstatten. Dafür erweitern wir den Republik-Standard um verbessertes Feedback und die Best Practise der partizipativen Entscheidungsfindung, wie optimiertes [Systemisches Konsensieren](http://www.sk-prinzip.eu/) und wollen damit die Qualität von Information, Diskussion und politischen Entscheidungen direkt in Richtung mehr Demokratie, Gemeinwohl und Menschenrechte verbessern.
 
 F!xMyRepublic bildet auf einer virtuellen Leinwand genau die sensible Phase einer freien und gewissenhaften Meinungs- und Willensbildung ab, die beim aktuellen Republik-Standard intransparent "im Dunkeln" abläuft (siehe Eisbergteil unter Wasser). 
 
