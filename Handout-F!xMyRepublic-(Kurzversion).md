@@ -1,11 +1,11 @@
 # Projekt F!xMyRepublic
-## Über die Stille Revolution der kollektiven Intelligenz
+## Über die Stille rEevolution der kollektiven Intelligenz
 d!sco ontology network / K32
 
 **- Kurzversion -**
 
 
-Die transparenten und sensitiv formalisierten Entscheidungsprozesse des aktuellen Republik-Standards kennzeichnen sich durch ...
+Die formalen Entscheidungsprozesse des aktuellen Republik-Standards kennzeichnen sich durch ...
 
 * intransparente und ungenaue Gewichtung von Problemen und Prioritäten
 * mit zusätzlich von oben intransparent herbeigeführter Reduktion der Lösungen
