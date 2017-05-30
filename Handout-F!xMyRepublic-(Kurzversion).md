@@ -1,6 +1,6 @@
 # Projekt F!xMyRepublic
 ## Über die Stille rEevolution der kollektiven Intelligenz
-d!sco ontology network / K32
+d!sco ontology network, K32, [Aktion Freiheit statt Angst](https://www.aktion-freiheitstattangst.org/events/2027-20170620.htm)
 
 **- Kurzversion -**
 
