@@ -21,9 +21,9 @@ Dazu eine kleine Kurzgeschichte:
 
      "Begebenheit auf einer grünen Wiese
 
-     Mährere Schafe stehen fressend in privilegierten Klüngelbünden
+     Eine Mährheit Schafe steht fressend in privilegierten Klüngelbünden
      auf einem bürokratiezerfurchten Feldabschnitt
-     und behaupten, der Republik-Standard würde mit Gottes Hilfe
+     und behauptet, der Republik-Standard würde mit Gottes Hilfe
      der Allmende, der Vielfalt und dem Gemeinwohl dienen
      und sich vorausschauend selbstregulieren...
 
