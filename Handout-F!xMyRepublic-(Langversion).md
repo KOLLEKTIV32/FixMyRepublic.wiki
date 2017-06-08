@@ -204,9 +204,9 @@ Ein zentrales Merkmal der Infophase ist, dass besonderer Wert auf eine möglichs
 
 Problemlösungen, Pros und Cons und Formulierungs­vorschläge, die als unpassend, falsch oder pervertiert wahrgenommen werden, können in der Info­phase mittels aktivem Zuhören vorerst (nach außen wertfrei) idenfiziert und markiert und im nächsten Schritt in der Diskussionsphase eines Items mitgeteilt und diskutiert werden. Zuletzt wird beim P-Auswahlkonsensieren und vertieften P-Konsensieren in der Infophase die Informationsqualität abgefragt. Liegt diese unter Null, wird die Infophase item- oder personenbezogen ggf. in Richtung bottom-up vertieft.
 
+**II. Diskussionsphase**
 Die Diskussionsphase kann je nach Tiefe der Konsensverfahren 2 bis 5 Stationen haben, die beim vertieften Konsensieren2 auch die Diskussion und Optimierung von Unterargumenten ermöglichen.
 
-**II. Diskussionsphase**
 * ggf. Vorschläge und Argumente sortieren (z.B. nach Un-/Ähnlichkeit)
 * Diskussion: Vorschlag / Vorschläge abstimmen (Priorität/Passung)
 * o. Diskussion': Vorschlagsformulierung bewerten, optimieren, dann abstimmen
