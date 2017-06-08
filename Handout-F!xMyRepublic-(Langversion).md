@@ -53,7 +53,7 @@ Zur Verbesserung des Republik-Standards hin zu mehr Demokratie, freier Willensbi
 
 2. eines kooperativen, kreativen und lösungsorientierten Umgang mit Gegensätzen und Widerstand sowie
 
-3. einer werteorientierten Echtzeitkontrolle der Qualität von Information, Diskussion und Entscheidungen mittels Kriterien für Vernunft und Gemeinwohl.
+3. einer werteorientierten Echtzeitkontrolle der Qualität von Information, Diskussion und Entscheidungen mittels universeller Kriterien für Vernunft und Gemeinwohl.
 
 ## 3. Systemisches Konsensieren
 ### Das Systemische Konsensprinzip
