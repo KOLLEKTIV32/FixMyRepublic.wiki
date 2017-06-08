@@ -47,7 +47,7 @@ Das Mehrheitsprinzip sowie Diskussionen und Abstimmungen anhand qualitätsunspez
 
 * Politikverdrossenheit kann auch daher kommen, dass Meinungsfreiheit, Chancen­gleich­heit der Ideen, Gerechtigkeit, Gemeinwohlorientierung und Bürger­nähe mit dem aktuellen Republik-Standard nicht umfassend realisierbar sind, Qualität nicht belohnt wird und kein Echtzeitschutz vor der Pervertierung zentraler, persönlicher Werte besteht.
 
-Zur Verbesserung des Republik-Standards hin zu mehr Demokratie und transparenter, basisdemokratischer Selbstorganiation (SOLL) bedarf es daher...
+Zur Verbesserung des Republik-Standards hin zu mehr Demokratie, freier Willensbildung und transparenter, demokratischer Selbstorganiation (SOLL) bedarf es daher...
 
 1. mehr bottom-up-Verfahren wie das Systemische Konsensieren mit offenen W-Fra­gen, offener Vorschlagssammlung und metrischer Widerstands­messung (in Grau­stufen),
 
