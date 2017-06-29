@@ -4,13 +4,13 @@ Die Entscheidungsfindung erfolgt im aktuellen Republik-Standard nicht transparen
 
 Um dies zu verdeutlichen, ein kleines Gedankenexperiment:
 
-Stelle dir eine stark veraltete Kamera vor, die nur komplett weiße oder schwarze Bilder von einem komplexeren Naturmotiv machen kann - nennen wir es sinnbildlich "absterbender Baum der (Selbst-) Erkenntnis".
+Stelle dir eine stark veraltete Kamera vor, die nur komplett weiße oder schwarze 1-Pixel-Bilder von einem komplexeren Naturmotiv machen kann - nennen wir es sinnbildlich "absterbender Baum der (Selbst-) Erkenntnis".
 
 ![Baume im Mondschein](http://www.bilder-hochladen.net/files/big/m0ha-g-cd8e.jpg)
 
 _Sinnbild vom Baum der Erkenntnis. cc, Quelle s.u._
 
-Mit dieser Kamera werden (sinnbildlich für 100 Abstimmende) 100 Bilder vom Baum der Selbsterkenntnis gemacht, die jedoch je nach Lichteinfall entweder absolut schwarz oder absolut weiß sind. Diese 100 Bilder werden anschließend für das Gesamtergebnis übereinander gelegt bzw. aufaddiert. Heraus kommt ein graues Bild, auf dem das ursprüngliche Motiv oder die Realität völlig entfremdet und nachträglich in seiner Qualität nicht mehr zu erkennen ist. Das etwa kommt sinnbildlich beim aktuellen Republik-Standard dabei heraus:
+Mit dieser Kamera werden (sinnbildlich für 100 Abstimmende) 100 Bilder vom Baum der Erkenntnis gemacht, die jedoch je nach Lichteinfall entweder absolut schwarz oder absolut weiß sind. Diese 100 Bilder werden anschließend für das Gesamtergebnis übereinander gelegt bzw. aufaddiert. Heraus kommt ein graues Bild, auf dem das ursprüngliche Motiv oder die Realität völlig entfremdet und nachträglich in seiner Qualität nicht mehr zu erkennen ist. Das etwa kommt sinnbildlich beim aktuellen Republik-Standard dabei heraus:
 
 ![grau](http://www.bilder-hochladen.net/files/big/m0ha-f-b885.png)
 
