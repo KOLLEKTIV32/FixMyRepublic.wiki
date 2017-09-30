@@ -2,6 +2,8 @@
 
 ![Gehirn als App](http://www.bilder-hochladen.net/files/m0ha-b-166b.jpg)
 
+[Mehr Infos zum Projekt F!xMyRepublic, siehe Videobeschreibung](https://www.youtube.com/watch?v=m1IyD6zatZk ))
+
 ### Ein kleines Vorwort zur Meinungs- und Willensfreiheit
 
 Meinungsfreiheit wird historisch mit dem Recht übersetzt, seine Meinung frei äußern zu dürfen, setzt aber auch voraus, dass diese frei gebildet wurde. MEINungsfreiheit beruht darauf, dass sich ein Mensch etwas zu Eigen macht und sowohl Entwicklung als auch Ausdruck der Meinung frei, d.h. selbstgesteuert und nicht durch (Konformitäts-) Zwang, Vorurteile, Automatismen und konditionierte Reflexe zustande kam (vgl. Kuhl & Quirin 2011). 
