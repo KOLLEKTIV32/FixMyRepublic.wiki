@@ -2,7 +2,7 @@
 
 ![Gehirn als App](http://www.bilder-hochladen.net/files/m0ha-b-166b.jpg)
 
-[Mehr Infos zum Projekt F!xMyRepublic, siehe Videobeschreibung](https://www.youtube.com/watch?v=m1IyD6zatZk ))
+[Mehr Infos zum Projekt F!xMyRepublic, siehe Videobeschreibung](https://www.youtube.com/watch?v=m1IyD6zatZk )
 
 ### Ein kleines Vorwort zur Meinungs- und Willensfreiheit
 
